@@ -1,0 +1,801 @@
+employee_id,team,role,experience_years,ai_tool_used,ai_usage_hours_per_week,tasks_completed_before,avg_task_quality_before,work_hours_before,tasks_completed_after,avg_task_quality_after,work_hours_after,ai_tool_clean,ai_tool_cost_per_month
+1,Sales,Executive,,ChatGPT,-2,56,7,36,66,6.7,33,chatgpt,20
+2,Finance,Executive,6,GitHub Copilot,1,58,8.3,39,57,8.8,34,github copilot,10
+3,HR,Executive,1,Midjourney,10,25,5.8,44,19,6.4,43,midjourney,30
+4,Finance,Developer,12,chatgpt,32,26,9.1,48,21,9.3,44,chatgpt,20
+5,Finance,Developer,13,Copilot,22,57,,36,54,8.3,31,copilot,10
+6,Marketing,Manager,16,Midjourney,6,37,9.3,47,39,9.2,48,midjourney,30
+7,HR,Analyst,8,ChatGPT,6,36,8.7,49,34,8.8,49,chatgpt,20
+8,HR,Executive,16,Notion AI,6,44,7.7,46,39,8.5,44,notion ai,10
+9,HR,Analyst,7,ChatGPT,12,49,6.4,37,44,7.2,31,chatgpt,20
+10,Finance,Analyst,1,None ,0,24,6,44,22,6.3,36,none,0
+11,Sales,Manager,12,Copilot,8,41,6.8,51,51,7.5,47,copilot,10
+12,HR,Executive,2,ChatGPT,1,53,,37,55,8,38,chatgpt,20
+13,Support,Executive,15,GitHub Copilot,0,45,7.1,48,44,7.1,40,github copilot,10
+14,Finance,Designer,5,GitHub Copilot,10,54,6.8,38,46,6.8,35,github copilot,10
+15,Marketing,Analyst,6,Midjourney,16,31,7.1,42,32,7.8,37,midjourney,30
+16,Sales,Analyst,9,Midjourney,16,24,8.7,38,26,8.6,34,midjourney,30
+17,Support,Developer,8,Notion AI,30,30,6.5,44,38,6.8,37,notion ai,10
+18,Support,Designer,1,ChatGPT,12,52,5.6,51,55,5.9,45,chatgpt,20
+19,Marketing,Developer,14,ChatGPT,31,26,6.4,41,34,6.9,39,chatgpt,20
+20,Sales,Developer,4,ChatGPT,31,44,8.4,38,46,8.6,35,chatgpt,20
+21,Finance,Developer,3,Notion AI,10,24,7.6,44,22,7.6,39,notion ai,10
+22,Engineering,Manager,3,None,0,58,6.5,36,56,6.4,30,none,0
+23,Sales,Manager,17,GitHub Copilot,5,44,6.9,45,45,7.3,42,github copilot,10
+24,Marketing,Developer,3,ChatGPT,30,25,6.5,38,26,7,31,chatgpt,20
+25,Support,Designer,16,Notion AI,15,32,6.6,36,31,6.9,28,notion ai,10
+26,Finance,Analyst,11,None,0,65,,37,75,9.4,35,none,0
+27,Sales,Designer,16,Midjourney,7,51,8.7,51,57,8.6,49,midjourney,30
+28,Engineering,Executive,9,None,0,60,7.3,47,53,8,41,none,0
+29,Engineering,Manager,0,chatgpt,6,42,8.1,43,40,8.4,44,chatgpt,20
+30,HR,Analyst,17,ChatGPT,21,60,7.1,42,58,6.9,36,chatgpt,20
+31,HR,Analyst,17,None,0,64,8.5,37,59,8.7,34,none,0
+32,Marketing,Executive,13,Notion AI,7,33,8.7,37,33,9.3,38,notion ai,10
+33,Sales,Executive,14,GitHub Copilot,9,43,7.3,44,42,8,42,github copilot,10
+34,Sales,Developer,11,Midjourney,24,43,8.3,48,46,8.3,48,midjourney,30
+35,Support,Manager,3,None,0,18,6.5,48,10,,46,none,0
+36,Support,Manager,2,Notion AI,6,58,6.5,41,51,6.3,35,notion ai,10
+37,Support,Designer,11,Notion AI,14,60,6.4,40,53,6.1,37,notion ai,10
+38,HR,Developer,6,GitHub Copilot,23,58,7.1,45,61,7.4,46,github copilot,10
+39,Sales,Developer,10,Copilot,22,58,8.2,41,61,8.7,36,copilot,10
+40,Sales,Developer,0,Copilot,14,57,8.3,51,59,8.9,52,copilot,10
+41,Engineering,Developer,5,None,0,55,7.6,44,54,7.7,37,none,0
+42,HR,Manager,14,None,0,40,8.8,51,32,8.5,50,none,0
+43,Finance,Manager,14,None,0,53,8.7,46,48,8.9,45,none,0
+44,HR,Developer,10,ChatGPT,15,40,6.5,42,41,6.2,38,chatgpt,20
+45,Finance,Designer,1,Midjourney,6,48,7,50,51,6.8,42,midjourney,30
+46,Engineering,Analyst,,Midjourney,21,46,6.5,45,42,6.6,41,midjourney,30
+47,Marketing,Analyst,1,Notion AI,8,25,7.6,45,25,7.8,41,notion ai,10
+48,Sales,Designer,3,Midjourney,18,29,8.5,49,27,8.5,50,midjourney,30
+49,Engineering,Developer,16,None,0,30,6.7,44,29,7,41,none,0
+50,Sales,Manager,2,GitHub Copilot,3,37,7.8,39,39,7.6,35,github copilot,10
+51,Support,Analyst,12,Copilot,7,30,8,37,30,7.9,31,copilot,10
+52,Marketing,Executive,8,ChatGPT,0,63,7.7,47,61,8.2,48,chatgpt,20
+53,Marketing,Executive,6,GitHub Copilot,12,42,7,43,51,6.9,40,github copilot,10
+54,Engineering,Designer,14,Notion AI,10,29,7.3,39,25,7.7,38,notion ai,10
+55,Marketing,Developer,10,Midjourney,26,50,,48,58,5.9,48,midjourney,30
+56,Finance,Analyst,1,ChatGPT,16,29,6.2,44,31,6.3,38,chatgpt,20
+57,Marketing,Developer,14,ChatGPT,31,26,6.2,50,23,6.1,45,chatgpt,20
+58,Sales,Analyst,13,Notion AI,24,27,,50,23,7.7,42,notion ai,10
+59,Sales,Designer,10,ChatGPT,15,36,6.3,39,39,6.6,34,chatgpt,20
+60,Sales,Designer,2,ChatGPT,8,53,8.2,50,55,8.9,47,chatgpt,20
+61,Sales,Executive,16,ChatGPT,3,27,7.9,43,27,7.7,36,chatgpt,20
+62,Finance,Developer,11,ChatGPT,10,60,8.1,44,54,8.3,41,chatgpt,20
+63,HR,Executive,14,ChatGPT,13,63,7.4,48,57,7.9,48,chatgpt,20
+64,Support,Developer,15,GitHub Copilot,24,47,7.9,44,45,8.1,43,github copilot,10
+65,Engineering,Executive,4,GitHub Copilot,14,46,8.5,45,44,9.1,43,github copilot,10
+66,Sales,Manager,5,None,0,23,6,39,20,5.9,36,none,0
+67,Marketing,Manager,4,Copilot,9,27,6.5,36,21,,35,copilot,10
+68,Sales,Manager,2,Midjourney,5,43,7.9,51,41,8,46,midjourney,30
+69,Marketing,Manager,0,ChatGPT,3,35,5.8,50,40,5.9,47,chatgpt,20
+70,Support,Analyst,5,chatgpt,16,25,6,38,33,6.7,35,chatgpt,20
+71,Support,Manager,14,Midjourney,4,28,7.3,44,21,7.6,40,midjourney,30
+72,Support,Designer,1,ChatGPT,14,59,5.8,39,56,6.1,34,chatgpt,20
+73,Marketing,Designer,2,Copilot,19,35,7.4,40,48,7.9,32,copilot,10
+74,Sales,Analyst,16,Notion AI,13,45,7,42,37,7.3,34,notion ai,10
+75,Support,Manager,11,Notion AI,3,57,8.7,40,52,8.6,34,notion ai,10
+76,Finance,Manager,17,ChatGPT,6,31,8.7,39,44,9.1,32,chatgpt,20
+77,Marketing,Manager,14,GitHub Copilot,7,30,8.3,50,22,8.1,48,github copilot,10
+78,Marketing,Executive,11,Notion AI,4,23,7.9,37,15,8.5,34,notion ai,10
+79,Sales,Developer,15,ChatGPT,30,30,8.8,50,31,9.6,47,chatgpt,20
+80,Marketing,Executive,7,Notion AI,-2,31,6.5,37,34,,31,notion ai,10
+81,Marketing,Developer,13,Midjourney,32,51,8.8,48,57,9,41,midjourney,30
+82,Support,Manager,16,None ,0,68,8.7,48,67,8.5,43,none,0
+83,Sales,Manager,7,ChatGPT,3,42,8.1,39,40,7.8,36,chatgpt,20
+84,Support,Executive,14,None,0,50,7.9,45,53,8.6,44,none,0
+85,Support,Executive,13,Copilot,4,45,6.9,48,46,6.7,49,copilot,10
+86,Sales,Developer,17,GitHub Copilot,29,51,7.6,45,43,7.8,38,github copilot,10
+87,Engineering,Designer,6,ChatGPT,16,43,8.2,48,45,8.8,45,chatgpt,20
+88,Support,Developer,2,Midjourney,25,60,5.7,50,66,6.4,43,midjourney,30
+89,Finance,Executive,11,chatgpt,13,54,8.4,44,49,8.7,36,chatgpt,20
+90,Finance,Executive,2,GitHub Copilot,8,47,6.3,43,39,6.6,41,github copilot,10
+91,Marketing,Analyst,13,ChatGPT,8,29,6.6,38,23,7,35,chatgpt,20
+92,Finance,Executive,14,None,0,61,6.5,51,60,7.3,49,none,0
+93,Marketing,Analyst,13,Midjourney,17,66,6.2,50,80,6.6,50,midjourney,30
+94,Engineering,Designer,6,Midjourney,11,60,7.4,49,59,7.7,50,midjourney,30
+95,Sales,Developer,,chatgpt,13,65,7,51,62,,45,chatgpt,20
+96,Sales,Developer,11,ChatGPT,24,38,9,44,35,8.8,42,chatgpt,20
+97,Sales,Analyst,3,Notion AI,23,49,7.4,49,45,7.7,46,notion ai,10
+98,Finance,Developer,8,Copilot,18,41,6.3,40,41,7,36,copilot,10
+99,Engineering,Executive,5,ChatGPT,8,27,7.8,46,22,8.5,40,chatgpt,20
+100,Finance,Manager,15,Notion AI,9,32,8.9,38,33,9.7,32,notion ai,10
+101,Finance,Analyst,1,None ,0,59,7.8,40,64,8.1,35,none,0
+102,Engineering,Developer,7,Midjourney,10,54,6.1,48,57,6.7,46,midjourney,30
+103,Engineering,Analyst,10,Midjourney,12,61,8.7,45,70,9.3,41,midjourney,30
+104,Engineering,Analyst,12,None ,0,45,8.5,48,43,8.9,46,none,0
+105,Engineering,Manager,16,ChatGPT,6,67,6.8,39,59,6.9,34,chatgpt,20
+106,Sales,Executive,7,Notion AI,1,24,6,43,24,6.2,44,notion ai,10
+107,HR,Analyst,17,None ,0,69,8,48,67,8.6,45,none,0
+108,HR,Developer,,ChatGPT,17,50,6.8,47,51,6.8,39,chatgpt,20
+109,Engineering,Designer,13,Midjourney,7,41,8.7,40,44,9.4,32,midjourney,30
+110,HR,Analyst,14,Notion AI,13,37,7.3,45,37,7.3,43,notion ai,10
+111,HR,Analyst,5,Notion AI,6,41,8.5,47,46,9,42,notion ai,10
+112,Engineering,Manager,10,Notion AI,3,38,,43,31,8.1,36,notion ai,10
+113,HR,Executive,12,None,0,26,6.6,44,23,7.1,41,none,0
+114,Finance,Designer,0,Midjourney,17,44,5.9,39,51,6.1,37,midjourney,30
+115,Marketing,Developer,5,ChatGPT,24,40,7.5,42,43,8.2,35,chatgpt,20
+116,Marketing,Designer,8,None,0,29,8.2,37,31,,34,none,0
+117,Engineering,Developer,7,chatgpt,37,48,8.2,41,43,8.2,34,chatgpt,20
+118,Sales,Executive,10,GitHub Copilot,9,59,6.8,43,53,7.2,37,github copilot,10
+119,Engineering,Developer,8,GitHub Copilot,35,43,6.5,47,36,6.5,45,github copilot,10
+120,Sales,Manager,16,Copilot,5,39,6.4,42,46,6.4,37,copilot,10
+121,Marketing,Manager,,GitHub Copilot,3,54,8.1,42,53,8.2,39,github copilot,10
+122,Engineering,Manager,13,None,0,47,6.4,43,44,7,35,none,0
+123,Support,Manager,,Midjourney,9,70,7.5,51,70,7.8,49,midjourney,30
+124,Finance,Designer,15,Notion AI,13,43,8.1,42,39,8.5,39,notion ai,10
+125,HR,Executive,0,ChatGPT,2,54,8.3,40,47,8.4,37,chatgpt,20
+126,Sales,Developer,9,None,0,42,6.9,42,41,6.9,35,none,0
+127,Support,Developer,7,None,0,21,6.6,48,21,7.4,41,none,0
+128,HR,Manager,17,Midjourney,9,64,8.3,49,65,8.7,45,midjourney,30
+129,HR,Manager,0,ChatGPT,9,20,7.4,45,15,8.1,43,chatgpt,20
+130,Engineering,Analyst,,ChatGPT,24,58,6.5,38,55,6.4,38,chatgpt,20
+131,HR,Executive,0,chatgpt,8,32,8.3,40,34,8.2,39,chatgpt,20
+132,Finance,Designer,0,ChatGPT,19,44,8,42,45,8.6,42,chatgpt,20
+133,Support,Developer,8,GitHub Copilot,37,42,6.6,50,41,7,47,github copilot,10
+134,HR,Analyst,12,None,0,56,6.8,44,65,6.7,40,none,0
+135,Engineering,Analyst,0,GitHub Copilot,13,44,7,50,47,7,47,github copilot,10
+136,Finance,Developer,12,ChatGPT,26,40,8.4,37,36,9,37,chatgpt,20
+137,Marketing,Designer,6,chatgpt,16,61,,39,64,6.1,36,chatgpt,20
+138,Support,Analyst,1,ChatGPT,11,46,7.6,47,43,,40,chatgpt,20
+139,HR,Analyst,5,ChatGPT,14,60,7.7,42,73,7.8,40,chatgpt,20
+140,Engineering,Executive,,chatgpt,7,32,6.5,36,27,6.6,28,chatgpt,20
+141,Marketing,Designer,13,chatgpt,17,34,8.2,48,43,9,48,chatgpt,20
+142,Marketing,Analyst,17,Midjourney,23,63,9.2,37,61,9.2,36,midjourney,30
+143,Sales,Designer,14,None ,0,59,,44,59,6.6,43,none,0
+144,Finance,Developer,1,GitHub Copilot,20,23,6.5,48,33,7.1,41,github copilot,10
+145,HR,Manager,,GitHub Copilot,6,63,7.3,45,65,7.3,43,github copilot,10
+146,Engineering,Analyst,11,None,0,50,8.7,42,47,8.9,43,none,0
+147,Sales,Executive,,chatgpt,5,37,9.2,47,34,9.6,48,chatgpt,20
+148,Finance,Developer,7,ChatGPT,17,33,7.2,45,47,7.4,40,chatgpt,20
+149,Sales,Designer,10,None,0,61,8.3,42,74,8.5,37,none,0
+150,Support,Developer,2,ChatGPT,13,34,7.2,41,29,7.3,41,chatgpt,20
+151,Finance,Analyst,5,Notion AI,19,33,7.4,38,42,7.7,31,notion ai,10
+152,Finance,Designer,8,Notion AI,15,48,6.7,45,46,7.1,38,notion ai,10
+153,HR,Manager,5,GitHub Copilot,4,42,6.4,38,38,6.8,35,github copilot,10
+154,Finance,Developer,8,GitHub Copilot,10,28,6.8,37,21,6.6,36,github copilot,10
+155,Sales,Analyst,6,Midjourney,21,61,7.5,46,54,7.9,45,midjourney,30
+156,Finance,Executive,8,ChatGPT,12,29,6,41,31,6.7,40,chatgpt,20
+157,HR,Designer,17,chatgpt,24,60,9.1,39,57,9.4,35,chatgpt,20
+158,HR,Developer,11,Midjourney,15,55,6.5,51,54,7,49,midjourney,30
+159,Support,Developer,7,Copilot,33,38,6.5,40,30,6.8,34,copilot,10
+160,Sales,Manager,7,ChatGPT,7,22,7.4,38,24,,35,chatgpt,20
+161,Marketing,Manager,17,None,0,37,8.5,41,34,9.2,42,none,0
+162,Marketing,Executive,14,GitHub Copilot,12,65,6.5,46,68,6.4,39,github copilot,10
+163,Finance,Executive,6,None,0,60,6.8,47,53,7,48,none,0
+164,Support,Analyst,10,Midjourney,13,23,8.9,38,16,9,34,midjourney,30
+165,Engineering,Analyst,15,Notion AI,18,55,7,49,53,7.1,50,notion ai,10
+166,Finance,Executive,3,Copilot,14,50,6.6,50,58,6.4,49,copilot,10
+167,Support,Executive,5,None ,0,31,8.3,49,23,8.9,41,none,0
+168,Sales,Designer,2,ChatGPT,22,16,5.8,51,13,5.5,48,chatgpt,20
+169,Sales,Manager,8,Midjourney,6,54,7.3,51,60,7.6,43,midjourney,30
+170,Sales,Analyst,9,ChatGPT,24,50,7.1,43,49,7.5,38,chatgpt,20
+171,Sales,Manager,13,GitHub Copilot,5,37,,44,43,7,36,github copilot,10
+172,Sales,Manager,10,GitHub Copilot,2,51,6.9,39,48,7.6,33,github copilot,10
+173,Support,Executive,17,None,0,66,6.6,50,66,7.2,43,none,0
+174,Support,Designer,11,None ,0,46,7,44,40,7.2,40,none,0
+175,HR,Developer,11,ChatGPT,20,48,6.2,47,50,6.4,40,chatgpt,20
+176,Marketing,Designer,12,ChatGPT,5,40,8.4,42,37,8.4,36,chatgpt,20
+177,Sales,Designer,12,Midjourney,22,30,7.3,38,25,7.8,31,midjourney,30
+178,Engineering,Manager,13,GitHub Copilot,7,37,7.5,42,30,7.3,34,github copilot,10
+179,Support,Designer,3,ChatGPT,6,21,8.3,49,30,8.7,47,chatgpt,20
+180,Engineering,Analyst,12,Notion AI,19,49,8.1,36,52,8.7,29,notion ai,10
+181,Engineering,Manager,7,Copilot,9,22,5.9,38,25,5.9,33,copilot,10
+182,Engineering,Analyst,11,None ,0,29,8.9,41,21,9.6,38,none,0
+183,HR,Developer,17,chatgpt,38,66,7.1,39,68,,36,chatgpt,20
+184,Support,Manager,5,GitHub Copilot,3,19,6.1,42,33,6.8,43,github copilot,10
+185,Engineering,Developer,17,Copilot,30,44,8.7,49,38,8.5,49,copilot,10
+186,Sales,Manager,4,Midjourney,7,60,7.2,38,55,7.6,30,midjourney,30
+187,Finance,Executive,8,Copilot,2,45,7.2,36,38,7.2,35,copilot,10
+188,Engineering,Designer,2,Notion AI,10,18,,44,21,6.9,38,notion ai,10
+189,HR,Executive,9,chatgpt,3,36,7.6,51,49,,47,chatgpt,20
+190,Support,Developer,2,None,0,44,6.4,50,46,6.2,42,none,0
+191,HR,Designer,14,GitHub Copilot,22,68,8.9,41,70,9.2,38,github copilot,10
+192,Engineering,Manager,0,ChatGPT,7,46,6.1,43,55,6.2,44,chatgpt,20
+193,Support,Designer,6,Notion AI,14,44,8.5,38,51,8.9,31,notion ai,10
+194,Finance,Analyst,,ChatGPT,18,38,7.7,43,36,8.4,42,chatgpt,20
+195,Engineering,Designer,16,ChatGPT,17,51,8.8,37,52,,36,chatgpt,20
+196,HR,Analyst,4,None,0,45,7.8,47,47,7.8,47,none,0
+197,Marketing,Designer,3,GitHub Copilot,7,25,7.7,51,22,7.4,49,github copilot,10
+198,Sales,Analyst,11,Midjourney,10,23,7,39,35,7.3,39,midjourney,30
+199,HR,Developer,17,chatgpt,38,56,7.1,38,58,7.2,31,chatgpt,20
+200,Support,Executive,16,Midjourney,5,48,6.9,45,48,7,37,midjourney,30
+201,Engineering,Manager,8,ChatGPT,5,36,8.5,36,29,8.4,31,chatgpt,20
+202,Sales,Designer,3,GitHub Copilot,17,57,8.1,50,52,8.3,44,github copilot,10
+203,Engineering,Executive,1,None ,0,58,6.9,48,54,7.7,47,none,0
+204,Support,Manager,3,Midjourney,4,57,6,48,49,6,44,midjourney,30
+205,Engineering,Manager,1,Copilot,5,21,6.7,42,20,7.1,34,copilot,10
+206,Marketing,Analyst,14,GitHub Copilot,5,39,8.1,46,38,8.7,42,github copilot,10
+207,Sales,Developer,1,None,0,43,6.9,45,40,7.4,46,none,0
+208,Sales,Developer,3,Copilot,26,35,8,37,38,8.1,33,copilot,10
+209,Support,Executive,5,Midjourney,13,37,8.7,39,33,9.1,38,midjourney,30
+210,Marketing,Developer,6,Midjourney,20,20,6.4,44,19,7.1,43,midjourney,30
+211,HR,Designer,9,ChatGPT,17,62,7.3,41,56,7,40,chatgpt,20
+212,Engineering,Developer,11,ChatGPT,27,67,7.3,43,61,7.5,35,chatgpt,20
+213,Finance,Executive,2,Notion AI,8,30,6.5,37,23,6.4,29,notion ai,10
+214,Engineering,Developer,12,ChatGPT,37,26,6.7,42,22,6.8,36,chatgpt,20
+215,Engineering,Designer,17,chatgpt,16,38,6.5,41,32,6.7,38,chatgpt,20
+216,HR,Analyst,7,None,0,49,8.5,48,63,9,46,none,0
+217,Engineering,Executive,14,Notion AI,3,65,7.5,49,62,7.3,42,notion ai,10
+218,Marketing,Analyst,0,Midjourney,13,32,7,44,31,7.3,37,midjourney,30
+219,Marketing,Analyst,2,Notion AI,20,17,8.4,42,27,8.7,43,notion ai,10
+220,Sales,Analyst,7,Notion AI,8,51,8.2,36,46,8.4,36,notion ai,10
+221,Support,Manager,3,ChatGPT,4,24,,49,26,6.5,43,chatgpt,20
+222,Finance,Manager,15,GitHub Copilot,5,48,7.9,43,46,8,40,github copilot,10
+223,Engineering,Analyst,9,chatgpt,20,27,7.3,46,33,8,41,chatgpt,20
+224,Engineering,Executive,,GitHub Copilot,9,34,8.4,45,26,8.6,46,github copilot,10
+225,HR,Designer,13,Midjourney,15,64,8.3,50,67,8.6,42,midjourney,30
+226,Support,Designer,13,GitHub Copilot,9,60,8.2,38,61,8.8,35,github copilot,10
+227,Marketing,Developer,,GitHub Copilot,34,29,6.6,49,35,5.9,48,github copilot,10
+228,Finance,Executive,4,GitHub Copilot,3,45,8.1,37,43,7.9,29,github copilot,10
+229,Sales,Manager,4,ChatGPT,7,62,5.9,47,54,6.4,47,chatgpt,20
+230,Marketing,Analyst,5,GitHub Copilot,22,36,6.2,38,28,6.4,38,github copilot,10
+231,Support,Developer,12,ChatGPT,35,25,7.1,46,20,7.8,39,chatgpt,20
+232,Sales,Designer,,ChatGPT,10,33,6.1,41,29,6.9,39,chatgpt,20
+233,HR,Manager,14,ChatGPT,5,70,,48,66,7,46,chatgpt,20
+234,HR,Manager,13,GitHub Copilot,5,39,8.6,49,49,8.8,44,github copilot,10
+235,Engineering,Analyst,6,Midjourney,23,38,8.6,38,37,,30,midjourney,30
+236,Support,Designer,1,chatgpt,6,43,6.5,45,41,6.6,37,chatgpt,20
+237,Finance,Executive,6,GitHub Copilot,14,60,6.6,51,60,7.2,51,github copilot,10
+238,Sales,Manager,5,Notion AI,4,47,6.6,40,45,7.1,39,notion ai,10
+239,Marketing,Analyst,16,ChatGPT,15,29,7.1,41,30,7.3,40,chatgpt,20
+240,Support,Executive,1,None,0,33,5.7,43,25,5.4,39,none,0
+241,Support,Designer,2,Copilot,20,18,8.4,42,16,8.4,41,copilot,10
+242,HR,Manager,4,GitHub Copilot,3,31,6.3,49,23,6.3,46,github copilot,10
+243,Engineering,Executive,4,Notion AI,-1,57,7,46,55,7.6,44,notion ai,10
+244,Engineering,Executive,0,ChatGPT,5,18,5.5,43,29,5.3,42,chatgpt,20
+245,Sales,Executive,7,Notion AI,10,30,8.4,38,42,9,32,notion ai,10
+246,HR,Manager,11,GitHub Copilot,3,53,8.2,39,55,8.6,31,github copilot,10
+247,Support,Manager,3,None,0,59,8.5,51,59,9,50,none,0
+248,Finance,Developer,12,ChatGPT,17,55,8.4,51,58,8.6,47,chatgpt,20
+249,HR,Designer,14,Copilot,8,52,7.1,41,65,7.5,36,copilot,10
+250,Sales,Analyst,10,Notion AI,19,52,6.7,46,47,7.1,41,notion ai,10
+251,Sales,Executive,9,ChatGPT,-2,64,8,42,73,8.5,42,chatgpt,20
+252,HR,Developer,2,GitHub Copilot,20,17,6.7,44,20,6.9,43,github copilot,10
+253,Sales,Analyst,13,Midjourney,11,33,7.8,48,46,8,40,midjourney,30
+254,HR,Developer,15,None,0,54,6.3,36,62,6.7,28,none,0
+255,Marketing,Manager,9,GitHub Copilot,2,52,6.1,48,58,5.9,46,github copilot,10
+256,HR,Executive,9,Midjourney,9,55,7.6,50,56,7.8,45,midjourney,30
+257,HR,Analyst,11,None ,0,37,7.7,43,33,8.5,43,none,0
+258,Sales,Analyst,8,None,0,45,8.2,43,43,7.9,42,none,0
+259,Sales,Analyst,0,ChatGPT,13,50,5.9,41,49,5.9,36,chatgpt,20
+260,Engineering,Analyst,4,Midjourney,9,25,,39,17,7.2,34,midjourney,30
+261,Engineering,Analyst,7,GitHub Copilot,14,28,6.4,38,31,6.8,30,github copilot,10
+262,Marketing,Developer,10,None ,0,59,6.3,46,52,6.1,45,none,0
+263,Engineering,Executive,11,Copilot,1,67,7.3,38,65,7.7,39,copilot,10
+264,HR,Manager,0,ChatGPT,6,53,6,41,55,5.8,40,chatgpt,20
+265,Sales,Manager,10,Midjourney,5,54,6.7,48,47,6.5,45,midjourney,30
+266,Engineering,Manager,4,GitHub Copilot,9,34,,43,44,7.2,38,github copilot,10
+267,Engineering,Manager,14,None ,0,60,7,42,60,7.1,40,none,0
+268,Marketing,Developer,4,None ,0,54,6,46,56,6.8,47,none,0
+269,Support,Designer,11,Notion AI,14,41,6.3,36,34,6,32,notion ai,10
+270,Marketing,Executive,4,ChatGPT,8,61,6.3,46,68,6.5,46,chatgpt,20
+271,HR,Analyst,16,Notion AI,14,55,,51,50,6.3,50,notion ai,10
+272,Sales,Designer,16,ChatGPT,12,33,8.2,41,35,8.3,39,chatgpt,20
+273,Marketing,Manager,11,ChatGPT,3,50,6.9,42,43,7.7,38,chatgpt,20
+274,Engineering,Designer,,None,0,34,7,47,32,7.7,43,none,0
+275,Sales,Executive,14,ChatGPT,5,53,7.2,42,49,7,37,chatgpt,20
+276,Sales,Analyst,5,GitHub Copilot,20,24,7.7,44,31,8,41,github copilot,10
+277,Engineering,Analyst,11,None ,0,51,,46,64,9.1,41,none,0
+278,Marketing,Executive,17,GitHub Copilot,2,44,8.6,46,47,8.5,46,github copilot,10
+279,Engineering,Executive,13,chatgpt,0,40,,45,43,8.2,46,chatgpt,20
+280,Support,Manager,1,None,0,37,7,40,31,7.7,32,none,0
+281,Sales,Analyst,8,ChatGPT,16,51,8,36,49,8.8,30,chatgpt,20
+282,Finance,Designer,4,Midjourney,17,20,7.4,37,17,8.2,38,midjourney,30
+283,Finance,Developer,0,None ,0,35,6.1,50,34,6.7,50,none,0
+284,HR,Developer,2,None,0,41,6.2,39,50,,31,none,0
+285,Engineering,Executive,5,Notion AI,10,54,6.6,40,66,6.7,36,notion ai,10
+286,Engineering,Manager,4,GitHub Copilot,3,59,8.4,44,59,8.3,45,github copilot,10
+287,HR,Developer,4,chatgpt,13,54,7.3,46,56,7.1,38,chatgpt,20
+288,HR,Analyst,0,None,0,36,7.7,50,35,8.2,49,none,0
+289,HR,Executive,16,None,0,68,7.3,36,65,7.9,31,none,0
+290,Sales,Designer,13,Copilot,13,36,7.4,38,37,8,32,copilot,10
+291,Support,Executive,11,chatgpt,-1,64,6.4,51,62,7.1,49,chatgpt,20
+292,Engineering,Designer,9,ChatGPT,23,34,6.5,40,44,7.2,39,chatgpt,20
+293,Sales,Executive,17,ChatGPT,-2,38,8.8,51,36,9.6,52,chatgpt,20
+294,HR,Executive,10,Midjourney,4,38,7.8,51,32,7.8,44,midjourney,30
+295,Engineering,Executive,1,GitHub Copilot,14,22,6.6,38,19,7.1,30,github copilot,10
+296,Sales,Designer,17,None,0,67,8.8,39,69,9.1,35,none,0
+297,Support,Designer,,Midjourney,7,58,6.5,50,60,6.5,46,midjourney,30
+298,Sales,Executive,14,ChatGPT,0,70,9.1,49,68,9.9,42,chatgpt,20
+299,Support,Developer,10,Notion AI,12,24,7,38,17,,39,notion ai,10
+300,HR,Manager,,GitHub Copilot,2,57,7.4,39,51,7.2,35,github copilot,10
+301,Support,Manager,11,Notion AI,8,52,7,49,47,,46,notion ai,10
+302,Engineering,Manager,5,Midjourney,4,30,6.1,50,40,6.6,46,midjourney,30
+303,HR,Designer,12,None,0,33,6.4,51,30,6.8,45,none,0
+304,Engineering,Designer,15,None,0,70,8.2,48,62,8.9,45,none,0
+305,Finance,Developer,17,chatgpt,35,38,9,48,38,9,48,chatgpt,20
+306,Marketing,Manager,9,ChatGPT,7,36,8.3,50,32,8.1,50,chatgpt,20
+307,Support,Manager,7,Midjourney,2,35,6.3,50,38,6.3,42,midjourney,30
+308,Marketing,Executive,17,ChatGPT,10,44,8,36,57,7.7,33,chatgpt,20
+309,Marketing,Designer,0,GitHub Copilot,24,40,5.8,47,45,5.5,46,github copilot,10
+310,Support,Manager,7,ChatGPT,6,21,6,43,21,6.7,35,chatgpt,20
+311,HR,Developer,5,Notion AI,29,30,7.7,39,22,7.8,38,notion ai,10
+312,Finance,Developer,4,ChatGPT,30,43,7.3,42,35,7.5,36,chatgpt,20
+313,Engineering,Manager,,Notion AI,4,48,6.4,37,42,6.1,32,notion ai,10
+314,Sales,Designer,14,None ,0,43,6.3,37,40,6.3,38,none,0
+315,Engineering,Developer,,ChatGPT,27,46,8.5,41,39,9.1,38,chatgpt,20
+316,Sales,Executive,0,ChatGPT,1,52,5.6,49,53,6,42,chatgpt,20
+317,Engineering,Developer,10,GitHub Copilot,10,25,7.3,37,28,7.8,35,github copilot,10
+318,Support,Analyst,9,None,0,59,7.5,50,61,7.7,51,none,0
+319,Finance,Analyst,17,ChatGPT,22,30,6.7,50,43,6.7,44,chatgpt,20
+320,Sales,Designer,17,GitHub Copilot,5,57,6.9,41,49,7.1,38,github copilot,10
+321,HR,Manager,16,ChatGPT,3,27,7.4,46,23,7.5,46,chatgpt,20
+322,Engineering,Designer,7,Midjourney,17,49,8.1,50,44,8.7,51,midjourney,30
+323,Engineering,Designer,14,GitHub Copilot,24,70,7.7,37,62,,36,github copilot,10
+324,Sales,Designer,7,Midjourney,24,51,7.8,39,46,8.2,32,midjourney,30
+325,HR,Designer,16,None,0,54,9.3,42,48,9.2,43,none,0
+326,HR,Executive,11,chatgpt,7,43,8.4,43,48,8.9,41,chatgpt,20
+327,Support,Executive,7,None,0,32,7.2,50,32,7.9,44,none,0
+328,Support,Developer,13,ChatGPT,36,51,7.5,38,53,7.9,32,chatgpt,20
+329,Support,Analyst,3,None,0,52,7.5,49,44,7.8,41,none,0
+330,Support,Designer,0,Notion AI,15,21,7.5,50,19,8.3,44,notion ai,10
+331,Support,Developer,0,None,0,36,7,48,31,,40,none,0
+332,Support,Analyst,15,ChatGPT,13,36,8.2,44,42,8.2,38,chatgpt,20
+333,Finance,Manager,13,ChatGPT,2,63,6.2,37,64,6.2,35,chatgpt,20
+334,HR,Executive,15,GitHub Copilot,2,41,7.5,43,37,8,37,github copilot,10
+335,Support,Analyst,4,GitHub Copilot,5,32,6.5,43,24,7,36,github copilot,10
+336,HR,Manager,8,chatgpt,2,24,6.3,51,21,6.3,46,chatgpt,20
+337,HR,Analyst,1,GitHub Copilot,6,46,5.8,48,59,5.9,48,github copilot,10
+338,Marketing,Executive,17,ChatGPT,10,50,8.2,51,59,9,44,chatgpt,20
+339,Finance,Executive,5,GitHub Copilot,6,24,7.3,51,22,7.1,45,github copilot,10
+340,Support,Developer,8,None,0,44,6.7,49,41,6.8,46,none,0
+341,Engineering,Designer,0,GitHub Copilot,8,34,6.9,39,30,6.7,38,github copilot,10
+342,Sales,Analyst,8,ChatGPT,9,57,7.4,36,52,,31,chatgpt,20
+343,Engineering,Analyst,15,GitHub Copilot,15,46,6.8,48,58,6.6,48,github copilot,10
+344,Finance,Manager,12,ChatGPT,9,35,8.1,36,32,8.5,35,chatgpt,20
+345,Sales,Executive,8,None ,0,53,8.2,37,48,8,30,none,0
+346,Finance,Analyst,12,ChatGPT,23,51,8.5,49,47,8.9,47,chatgpt,20
+347,HR,Executive,8,Midjourney,0,28,7.7,50,35,8.3,48,midjourney,30
+348,Sales,Analyst,10,None ,0,23,7.5,47,19,7.6,46,none,0
+349,HR,Developer,3,None,0,53,5.8,49,51,6.1,46,none,0
+350,Engineering,Designer,1,Notion AI,16,36,6.4,44,36,6.5,43,notion ai,10
+351,Engineering,Analyst,5,None,0,24,6,48,36,6,41,none,0
+352,Sales,Executive,13,None ,0,45,9,37,43,9.6,36,none,0
+353,Sales,Developer,3,Notion AI,35,48,6.1,37,46,6.1,37,notion ai,10
+354,Support,Analyst,5,Notion AI,23,53,6.2,41,48,6.7,38,notion ai,10
+355,Finance,Manager,5,Notion AI,4,33,8.4,42,25,8.3,38,notion ai,10
+356,Support,Designer,1,Copilot,17,19,8.4,48,18,8.4,49,copilot,10
+357,Finance,Analyst,17,Notion AI,11,33,,42,42,8.7,38,notion ai,10
+358,Support,Developer,12,GitHub Copilot,24,48,6.1,50,40,6.4,42,github copilot,10
+359,HR,Manager,8,ChatGPT,8,60,5.9,51,56,6.1,50,chatgpt,20
+360,Sales,Developer,12,ChatGPT,16,52,7.2,48,51,7.7,46,chatgpt,20
+361,Engineering,Developer,10,ChatGPT,35,29,6.4,44,24,6.3,40,chatgpt,20
+362,Finance,Manager,0,chatgpt,9,54,5.6,41,62,5.3,35,chatgpt,20
+363,Finance,Developer,,ChatGPT,14,31,7.2,49,30,7.8,42,chatgpt,20
+364,Engineering,Manager,14,Notion AI,6,63,9,43,62,9.6,39,notion ai,10
+365,Support,Analyst,0,chatgpt,18,32,6.5,46,26,6.3,41,chatgpt,20
+366,Finance,Manager,11,None,0,24,8,41,24,8.4,38,none,0
+367,HR,Manager,6,ChatGPT,5,26,7.8,37,20,7.9,30,chatgpt,20
+368,Sales,Designer,14,chatgpt,14,36,7,36,28,7.6,34,chatgpt,20
+369,Engineering,Manager,0,Midjourney,5,47,7.5,40,40,8.2,32,midjourney,30
+370,Sales,Manager,16,Notion AI,8,64,6.9,49,61,7.5,45,notion ai,10
+371,Finance,Analyst,16,ChatGPT,22,53,6.7,44,56,7.3,41,chatgpt,20
+372,Finance,Designer,2,None,0,35,7.7,43,36,7.7,44,none,0
+373,Engineering,Executive,11,None,0,34,6.4,49,41,7,46,none,0
+374,HR,Analyst,5,GitHub Copilot,24,61,8.7,48,58,9,45,github copilot,10
+375,Marketing,Analyst,10,GitHub Copilot,17,53,6.6,39,45,6.4,32,github copilot,10
+376,Engineering,Executive,2,None ,0,42,7.4,40,44,7.6,41,none,0
+377,Marketing,Manager,7,Notion AI,6,51,7.1,48,43,7.8,45,notion ai,10
+378,Support,Developer,13,Copilot,17,34,6.5,40,30,7.2,35,copilot,10
+379,Marketing,Designer,13,None,0,27,6.2,41,28,6,37,none,0
+380,HR,Developer,9,chatgpt,18,66,7.8,38,68,8.3,34,chatgpt,20
+381,Support,Executive,1,GitHub Copilot,13,41,8,40,48,8.6,35,github copilot,10
+382,Marketing,Analyst,13,chatgpt,23,59,8.7,51,58,8.7,47,chatgpt,20
+383,Support,Analyst,8,Midjourney,20,51,7.3,37,45,7.5,34,midjourney,30
+384,Marketing,Designer,2,Notion AI,11,30,,45,24,,37,notion ai,10
+385,HR,Analyst,,Notion AI,18,35,7.9,51,27,8.1,48,notion ai,10
+386,Marketing,Analyst,15,chatgpt,18,39,8.4,36,33,8.2,29,chatgpt,20
+387,Marketing,Designer,1,chatgpt,8,49,7,46,52,7.5,40,chatgpt,20
+388,Marketing,Designer,5,Copilot,19,29,7.7,36,32,8.4,28,copilot,10
+389,Engineering,Executive,11,Midjourney,0,43,8.5,51,50,8.9,49,midjourney,30
+390,Engineering,Analyst,4,Copilot,9,28,6.9,45,30,7.5,43,copilot,10
+391,Engineering,Analyst,1,ChatGPT,5,44,8,42,36,8.1,34,chatgpt,20
+392,HR,Executive,15,None,0,61,8,37,70,7.9,34,none,0
+393,Support,Manager,4,ChatGPT,4,39,6.2,39,31,6.6,38,chatgpt,20
+394,Finance,Manager,14,None ,0,63,6.3,40,59,6.4,34,none,0
+395,Marketing,Manager,11,ChatGPT,8,53,7.1,42,63,7.7,37,chatgpt,20
+396,Marketing,Executive,3,Notion AI,5,30,7.3,37,28,7.1,34,notion ai,10
+397,HR,Analyst,14,ChatGPT,8,49,8.7,49,61,8.9,41,chatgpt,20
+398,Marketing,Executive,10,None,0,54,6.4,41,56,6.5,40,none,0
+399,Engineering,Executive,15,GitHub Copilot,-1,62,8.7,36,62,9.4,33,github copilot,10
+400,Finance,Manager,5,ChatGPT,6,50,8.3,42,58,8.2,41,chatgpt,20
+401,Sales,Developer,13,GitHub Copilot,33,39,6.6,44,32,6.3,36,github copilot,10
+402,Marketing,Analyst,17,ChatGPT,14,70,8.9,40,71,8.9,37,chatgpt,20
+403,Engineering,Manager,11,ChatGPT,5,57,9,40,58,,41,chatgpt,20
+404,Sales,Developer,10,None,0,25,8.2,39,36,8.1,35,none,0
+405,Finance,Developer,12,GitHub Copilot,12,39,8.5,51,52,8.5,43,github copilot,10
+406,Sales,Designer,10,Midjourney,6,27,,51,24,8.8,49,midjourney,30
+407,Engineering,Analyst,15,Notion AI,21,47,8.1,38,42,8.6,36,notion ai,10
+408,Support,Developer,14,Notion AI,32,35,7.1,44,47,6.9,38,notion ai,10
+409,Support,Manager,14,ChatGPT,6,44,8.7,40,47,8.8,40,chatgpt,20
+410,Sales,Designer,3,chatgpt,24,41,7.5,43,43,7.5,41,chatgpt,20
+411,HR,Analyst,10,Midjourney,17,26,7.7,44,24,8,44,midjourney,30
+412,Sales,Executive,14,None ,0,54,7,40,52,7.5,41,none,0
+413,Marketing,Manager,3,chatgpt,6,35,7.9,45,37,8.2,37,chatgpt,20
+414,Marketing,Developer,,chatgpt,39,66,6.3,44,67,7,43,chatgpt,20
+415,Support,Developer,1,GitHub Copilot,30,16,8.3,37,16,9,31,github copilot,10
+416,HR,Manager,13,None ,0,34,7.1,44,44,7.2,40,none,0
+417,Engineering,Developer,3,chatgpt,39,59,6,46,56,6.6,41,chatgpt,20
+418,Marketing,Designer,15,GitHub Copilot,13,51,7.6,39,43,8.1,39,github copilot,10
+419,Support,Analyst,13,None,0,44,6.3,41,41,7,37,none,0
+420,Finance,Designer,14,ChatGPT,10,44,8.3,51,37,8.5,45,chatgpt,20
+421,Support,Developer,2,ChatGPT,14,38,8.3,41,35,8.6,35,chatgpt,20
+422,Marketing,Executive,7,Notion AI,7,43,8.4,41,43,8.6,39,notion ai,10
+423,Marketing,Analyst,15,None,0,37,6.6,37,36,7.2,33,none,0
+424,Support,Analyst,9,chatgpt,12,55,6.3,42,63,6.3,39,chatgpt,20
+425,Engineering,Manager,3,GitHub Copilot,8,44,8.1,48,45,8.1,41,github copilot,10
+426,Sales,Manager,,GitHub Copilot,8,32,,41,31,9.2,35,github copilot,10
+427,Marketing,Executive,1,GitHub Copilot,3,19,6.9,46,13,6.9,46,github copilot,10
+428,Support,Analyst,16,Notion AI,24,47,7.8,49,54,8.1,44,notion ai,10
+429,Support,Executive,12,GitHub Copilot,0,35,7.1,36,32,6.9,31,github copilot,10
+430,HR,Manager,3,GitHub Copilot,9,20,8.3,37,17,8.4,38,github copilot,10
+431,Sales,Manager,10,GitHub Copilot,4,64,7.9,42,61,,43,github copilot,10
+432,Finance,Analyst,6,Notion AI,19,38,,36,32,6.9,34,notion ai,10
+433,Engineering,Designer,11,Copilot,8,60,6.9,50,61,7.4,47,copilot,10
+434,Finance,Developer,9,None,0,46,8.6,36,38,8.4,34,none,0
+435,Sales,Manager,6,ChatGPT,5,32,5.8,36,45,5.8,31,chatgpt,20
+436,Sales,Manager,12,None,0,34,7.1,43,43,7.7,42,none,0
+437,Sales,Designer,6,None,0,50,7.5,39,51,8,34,none,0
+438,Finance,Designer,16,chatgpt,16,37,6.7,39,48,,33,chatgpt,20
+439,Sales,Executive,9,GitHub Copilot,3,39,6.2,48,36,6.9,44,github copilot,10
+440,Support,Executive,,GitHub Copilot,1,48,8.4,37,50,9.1,33,github copilot,10
+441,Finance,Developer,3,ChatGPT,24,34,8.3,46,37,9.1,40,chatgpt,20
+442,Sales,Developer,3,GitHub Copilot,18,39,8.1,46,40,8.3,40,github copilot,10
+443,Support,Analyst,6,ChatGPT,9,29,8.5,46,36,8.4,41,chatgpt,20
+444,HR,Executive,0,chatgpt,10,35,7.2,51,33,7.6,47,chatgpt,20
+445,Sales,Manager,11,None,0,66,8.5,36,64,9,32,none,0
+446,Finance,Executive,12,chatgpt,2,28,7.3,47,30,7.1,39,chatgpt,20
+447,Marketing,Manager,9,None,0,44,7.9,45,39,8.5,41,none,0
+448,Sales,Designer,14,Copilot,20,66,9.2,44,61,8.9,38,copilot,10
+449,Marketing,Executive,12,None,0,48,6.8,42,40,7,43,none,0
+450,Support,Designer,8,Notion AI,23,61,7.1,39,54,7.2,36,notion ai,10
+451,HR,Developer,8,ChatGPT,23,30,7.3,47,42,7.8,46,chatgpt,20
+452,Engineering,Developer,14,Notion AI,34,47,6.6,41,53,,35,notion ai,10
+453,HR,Analyst,9,ChatGPT,20,40,6.2,49,39,6.8,45,chatgpt,20
+454,Sales,Executive,9,GitHub Copilot,12,22,8.4,51,27,8.8,51,github copilot,10
+455,Marketing,Designer,7,None,0,26,8.8,37,26,9.4,32,none,0
+456,Marketing,Manager,15,ChatGPT,7,30,7.5,42,28,,37,chatgpt,20
+457,Finance,Developer,16,GitHub Copilot,13,27,6.6,37,27,7,34,github copilot,10
+458,Marketing,Developer,4,Midjourney,16,32,5.9,45,33,6.7,39,midjourney,30
+459,Finance,Manager,3,None,0,56,8.3,43,59,8,40,none,0
+460,Support,Designer,17,Notion AI,20,39,7.7,43,32,7.8,44,notion ai,10
+461,Engineering,Designer,3,chatgpt,12,38,6.6,36,35,6.4,29,chatgpt,20
+462,Sales,Executive,6,Notion AI,14,40,7.2,48,34,7.2,46,notion ai,10
+463,Finance,Executive,9,chatgpt,13,38,6.9,43,40,7.5,43,chatgpt,20
+464,Engineering,Analyst,17,Midjourney,14,56,7.8,37,53,7.5,35,midjourney,30
+465,Marketing,Developer,3,None ,0,30,8.2,41,24,8.5,34,none,0
+466,Marketing,Executive,9,Midjourney,7,41,7.7,48,40,8,48,midjourney,30
+467,Engineering,Designer,0,None,0,47,7.6,36,49,7.9,34,none,0
+468,Marketing,Manager,17,ChatGPT,9,70,7.4,40,65,7.6,40,chatgpt,20
+469,Support,Designer,4,Midjourney,6,32,7.9,46,35,8.5,43,midjourney,30
+470,Support,Developer,14,None,0,37,8.2,42,51,8,41,none,0
+471,Engineering,Designer,16,ChatGPT,13,66,6.7,48,63,6.7,40,chatgpt,20
+472,Finance,Analyst,2,None,0,35,7.3,45,35,7.7,45,none,0
+473,Finance,Developer,11,chatgpt,26,52,6.8,36,45,7.3,29,chatgpt,20
+474,Engineering,Manager,1,Notion AI,4,52,8,50,66,8.1,47,notion ai,10
+475,Finance,Analyst,0,None,0,17,6.8,37,15,7.5,29,none,0
+476,Finance,Developer,16,Notion AI,19,54,9.3,42,47,9.5,39,notion ai,10
+477,Support,Manager,15,ChatGPT,7,52,6.5,41,57,6.6,42,chatgpt,20
+478,Finance,Analyst,4,Notion AI,21,47,8,38,42,7.7,34,notion ai,10
+479,HR,Analyst,14,Copilot,8,38,8.2,49,38,8.5,44,copilot,10
+480,Sales,Developer,2,None,0,28,7.9,45,27,8.4,46,none,0
+481,Marketing,Executive,6,GitHub Copilot,13,20,6.7,37,13,6.5,30,github copilot,10
+482,HR,Analyst,10,GitHub Copilot,24,59,7.5,45,58,7.5,39,github copilot,10
+483,Finance,Analyst,9,Midjourney,19,59,8.3,39,54,8.9,33,midjourney,30
+484,Support,Manager,8,GitHub Copilot,2,22,6.6,38,15,6.7,33,github copilot,10
+485,Engineering,Designer,13,Notion AI,9,60,6.8,42,62,,39,notion ai,10
+486,Finance,Developer,12,Notion AI,15,49,,43,50,8.2,42,notion ai,10
+487,Support,Developer,1,None,0,25,7.1,37,23,,30,none,0
+488,Sales,Executive,2,Notion AI,14,23,6.4,45,20,7.1,40,notion ai,10
+489,Finance,Executive,6,Copilot,-2,62,6.7,42,71,6.5,34,copilot,10
+490,Engineering,Developer,17,ChatGPT,34,67,7.2,43,63,7.7,35,chatgpt,20
+491,Support,Executive,2,ChatGPT,1,58,7.9,41,65,8.1,35,chatgpt,20
+492,Support,Manager,9,ChatGPT,2,43,7.9,41,35,8.6,37,chatgpt,20
+493,Support,Developer,6,ChatGPT,18,38,8.3,45,31,8.1,42,chatgpt,20
+494,Sales,Executive,8,Notion AI,-1,28,8.8,36,27,9.2,30,notion ai,10
+495,Finance,Developer,16,Midjourney,17,55,7.7,39,47,8,38,midjourney,30
+496,Sales,Designer,10,Copilot,19,62,6.2,49,56,6.4,44,copilot,10
+497,Marketing,Analyst,6,None,0,44,5.9,36,37,6.1,36,none,0
+498,Marketing,Developer,13,None ,0,54,7,39,63,7.5,38,none,0
+499,Finance,Analyst,3,None,0,33,8.4,37,28,9.1,37,none,0
+500,Sales,Executive,5,Notion AI,4,38,7.3,46,36,7.1,43,notion ai,10
+501,Engineering,Analyst,9,Copilot,10,37,6.8,48,33,6.5,43,copilot,10
+502,Support,Developer,6,GitHub Copilot,10,61,7,40,74,7.6,32,github copilot,10
+503,Support,Designer,12,ChatGPT,19,30,7.9,45,25,7.7,37,chatgpt,20
+504,Finance,Executive,13,GitHub Copilot,4,40,8.1,49,43,8.9,50,github copilot,10
+505,Marketing,Developer,3,None,0,61,6.1,44,58,6.5,36,none,0
+506,Marketing,Executive,7,None,0,46,8.8,46,41,9.2,39,none,0
+507,Support,Manager,,ChatGPT,6,40,7.3,50,33,7.2,51,chatgpt,20
+508,Finance,Analyst,0,GitHub Copilot,21,38,5.9,47,30,5.9,48,github copilot,10
+509,Sales,Manager,3,None,0,25,8.3,45,17,,37,none,0
+510,Marketing,Developer,2,ChatGPT,11,50,,38,49,6.5,32,chatgpt,20
+511,Sales,Designer,,GitHub Copilot,13,40,8.6,43,35,9.4,39,github copilot,10
+512,Marketing,Executive,7,None,0,56,,38,52,8.7,34,none,0
+513,Marketing,Analyst,0,GitHub Copilot,13,56,,41,68,7.4,34,github copilot,10
+514,HR,Executive,,ChatGPT,10,35,8.1,51,34,7.9,49,chatgpt,20
+515,Marketing,Developer,8,Copilot,15,51,6.9,39,54,7.6,33,copilot,10
+516,Engineering,Executive,6,None,0,26,8.6,43,24,8.6,41,none,0
+517,Finance,Analyst,3,Notion AI,10,31,7.2,46,30,6.9,46,notion ai,10
+518,Finance,Developer,12,chatgpt,29,54,8.3,41,60,8.2,35,chatgpt,20
+519,Sales,Executive,16,GitHub Copilot,0,56,9.1,43,53,9.2,38,github copilot,10
+520,Marketing,Designer,1,GitHub Copilot,21,34,8.5,36,35,9.3,34,github copilot,10
+521,Engineering,Developer,4,Notion AI,26,56,8.2,41,49,8.5,34,notion ai,10
+522,Sales,Developer,11,Midjourney,21,34,7,36,41,6.9,29,midjourney,30
+523,HR,Designer,7,ChatGPT,20,36,8.7,36,28,8.8,30,chatgpt,20
+524,Sales,Manager,5,None,0,60,7.6,43,52,7.7,44,none,0
+525,Sales,Analyst,7,ChatGPT,19,49,,51,59,8.3,46,chatgpt,20
+526,Marketing,Manager,17,GitHub Copilot,6,56,8.4,50,50,8.2,47,github copilot,10
+527,HR,Executive,2,ChatGPT,-2,34,6.5,42,28,7,37,chatgpt,20
+528,Sales,Designer,11,GitHub Copilot,21,33,7.2,38,35,7,31,github copilot,10
+529,Engineering,Manager,2,Copilot,4,49,7.3,41,45,7.3,41,copilot,10
+530,Engineering,Developer,5,Copilot,35,25,8.1,50,17,8.2,48,copilot,10
+531,Finance,Executive,1,ChatGPT,12,58,6.5,44,59,7,42,chatgpt,20
+532,HR,Executive,11,Notion AI,1,56,,42,67,8.1,42,notion ai,10
+533,HR,Manager,1,ChatGPT,9,34,6.6,47,32,7.1,46,chatgpt,20
+534,Finance,Manager,5,Midjourney,9,56,8.2,38,57,8.5,32,midjourney,30
+535,Sales,Designer,16,None,0,50,7.7,49,53,8.2,42,none,0
+536,HR,Analyst,2,GitHub Copilot,8,25,5.8,49,27,5.5,45,github copilot,10
+537,Engineering,Manager,1,Copilot,3,46,6,48,40,6.7,40,copilot,10
+538,Engineering,Manager,7,GitHub Copilot,2,34,6,41,29,5.8,41,github copilot,10
+539,Marketing,Developer,11,ChatGPT,28,59,7.5,46,60,7.6,46,chatgpt,20
+540,HR,Executive,3,GitHub Copilot,8,36,6,39,38,6.5,34,github copilot,10
+541,Sales,Analyst,4,Midjourney,24,20,,49,28,6.2,43,midjourney,30
+542,Finance,Developer,12,Notion AI,12,60,8.9,48,68,9.6,42,notion ai,10
+543,Finance,Designer,14,ChatGPT,12,65,8.8,38,66,9,34,chatgpt,20
+544,Sales,Designer,15,None,0,34,7.6,44,35,8.3,36,none,0
+545,Support,Manager,9,Copilot,7,61,8.9,45,62,9.5,39,copilot,10
+546,Marketing,Manager,15,None,0,70,6.3,37,64,7.1,38,none,0
+547,Finance,Designer,11,Notion AI,5,45,7.9,36,37,8.6,29,notion ai,10
+548,HR,Manager,16,Notion AI,7,66,8.1,50,65,,51,notion ai,10
+549,Marketing,Analyst,15,ChatGPT,6,37,7.6,49,38,,48,chatgpt,20
+550,HR,Manager,11,ChatGPT,6,30,7.2,51,31,7.3,44,chatgpt,20
+551,Engineering,Executive,7,None ,0,48,7.2,37,41,7,34,none,0
+552,Marketing,Manager,2,chatgpt,8,45,6.8,42,37,7.3,35,chatgpt,20
+553,Finance,Developer,15,None ,0,36,8.4,45,35,9.2,38,none,0
+554,Marketing,Analyst,12,Copilot,8,62,6.5,36,60,7,32,copilot,10
+555,Marketing,Developer,7,ChatGPT,33,47,6.4,41,45,7.1,42,chatgpt,20
+556,Marketing,Developer,4,ChatGPT,36,53,6.2,49,48,6.8,41,chatgpt,20
+557,Support,Executive,7,ChatGPT,3,32,6.6,42,42,6.5,37,chatgpt,20
+558,Marketing,Analyst,11,None,0,54,7.6,44,54,7.6,40,none,0
+559,HR,Analyst,0,GitHub Copilot,5,50,5.8,50,47,5.9,43,github copilot,10
+560,Engineering,Analyst,5,GitHub Copilot,21,55,,49,48,8.3,44,github copilot,10
+561,Sales,Analyst,17,GitHub Copilot,12,53,7.2,43,60,7.5,41,github copilot,10
+562,Marketing,Analyst,7,ChatGPT,23,41,6.3,41,33,7.1,36,chatgpt,20
+563,Finance,Executive,,Copilot,-2,22,,38,22,8.3,38,copilot,10
+564,Marketing,Manager,0,ChatGPT,6,45,5.6,43,56,5.8,39,chatgpt,20
+565,Finance,Developer,15,None,0,44,8.1,42,56,7.8,38,none,0
+566,HR,Analyst,11,GitHub Copilot,20,60,8.1,38,71,8.1,38,github copilot,10
+567,Finance,Manager,5,GitHub Copilot,7,42,6.4,44,55,6.7,42,github copilot,10
+568,Sales,Manager,1,GitHub Copilot,9,37,5.7,47,46,5.8,41,github copilot,10
+569,Engineering,Developer,13,GitHub Copilot,22,46,7.2,37,45,7,31,github copilot,10
+570,Finance,Executive,3,None ,0,18,5.9,38,13,6.1,32,none,0
+571,Finance,Designer,0,Copilot,20,45,5.8,37,45,5.8,31,copilot,10
+572,Engineering,Designer,17,ChatGPT,7,38,7.1,48,38,7.8,49,chatgpt,20
+573,Sales,Manager,12,Notion AI,4,51,7,36,48,6.8,36,notion ai,10
+574,Marketing,Developer,1,ChatGPT,21,46,7.1,39,39,6.9,37,chatgpt,20
+575,Finance,Designer,8,ChatGPT,20,25,7.9,40,28,7.6,33,chatgpt,20
+576,Engineering,Manager,1,None ,0,52,7.3,48,53,7.4,47,none,0
+577,HR,Executive,8,Midjourney,8,30,6.3,41,32,6.7,37,midjourney,30
+578,Engineering,Designer,0,None ,0,54,6,40,52,6.5,35,none,0
+579,HR,Manager,10,GitHub Copilot,3,46,8.6,36,46,8.8,30,github copilot,10
+580,Sales,Manager,2,Copilot,2,50,7.3,38,47,7.8,33,copilot,10
+581,Marketing,Analyst,3,ChatGPT,24,60,8.3,36,54,,35,chatgpt,20
+582,Engineering,Executive,17,chatgpt,1,50,7.5,46,48,7.9,42,chatgpt,20
+583,Support,Analyst,5,None,0,35,,40,31,,37,none,0
+584,Finance,Developer,2,GitHub Copilot,21,16,7.2,40,8,7.3,32,github copilot,10
+585,Sales,Analyst,10,None,0,53,7,51,47,7.6,49,none,0
+586,Engineering,Analyst,14,Midjourney,6,56,7.6,47,52,8.2,48,midjourney,30
+587,Finance,Designer,4,ChatGPT,23,59,7.2,46,57,7.7,41,chatgpt,20
+588,Engineering,Manager,9,Copilot,2,63,6.6,48,75,6.5,42,copilot,10
+589,HR,Executive,11,Notion AI,2,56,7,41,53,7,41,notion ai,10
+590,Engineering,Analyst,14,chatgpt,12,34,8.6,43,30,9.4,38,chatgpt,20
+591,Support,Executive,16,None,0,48,9,45,40,8.8,41,none,0
+592,Engineering,Analyst,9,Copilot,11,34,7,51,35,6.9,48,copilot,10
+593,Engineering,Developer,5,ChatGPT,23,43,6.7,47,40,6.5,45,chatgpt,20
+594,Support,Analyst,17,Notion AI,7,45,6.9,36,44,7,36,notion ai,10
+595,Sales,Designer,12,None ,0,35,8.1,39,27,8,31,none,0
+596,Engineering,Manager,2,ChatGPT,3,55,6.6,45,48,6.8,41,chatgpt,20
+597,Support,Developer,9,None,0,38,8.9,51,33,9.1,48,none,0
+598,Finance,Analyst,13,ChatGPT,20,39,7.1,46,42,7.8,46,chatgpt,20
+599,HR,Executive,5,Midjourney,13,60,6.9,36,53,6.6,28,midjourney,30
+600,HR,Developer,2,Midjourney,17,30,7.4,44,35,7.5,39,midjourney,30
+601,Engineering,Developer,15,GitHub Copilot,37,41,8.7,46,41,9.1,42,github copilot,10
+602,Sales,Analyst,6,GitHub Copilot,5,57,7.2,42,58,7.6,35,github copilot,10
+603,Sales,Developer,13,Midjourney,26,37,,42,36,7.6,34,midjourney,30
+604,Finance,Executive,8,GitHub Copilot,9,37,8.9,47,36,9.5,44,github copilot,10
+605,Engineering,Developer,14,Midjourney,39,57,6.2,40,52,6,33,midjourney,30
+606,HR,Executive,2,ChatGPT,8,24,8.3,42,20,8.9,35,chatgpt,20
+607,Sales,Analyst,1,None,0,54,6,47,60,6.2,48,none,0
+608,Engineering,Manager,1,Midjourney,6,34,7.9,50,34,7.7,47,midjourney,30
+609,Sales,Developer,2,None,0,41,7.5,37,50,8.2,30,none,0
+610,Support,Manager,17,ChatGPT,4,54,7.4,49,56,7.8,44,chatgpt,20
+611,Sales,Executive,13,Notion AI,9,45,8.8,48,57,8.7,44,notion ai,10
+612,HR,Developer,17,Notion AI,26,45,6.4,39,38,6.1,35,notion ai,10
+613,Marketing,Designer,9,GitHub Copilot,10,34,6.6,49,26,6.5,44,github copilot,10
+614,Finance,Manager,1,GitHub Copilot,2,30,7.3,49,31,7.7,50,github copilot,10
+615,Finance,Developer,0,ChatGPT,14,23,,51,17,6.5,49,chatgpt,20
+616,HR,Manager,3,Midjourney,2,28,7.5,42,38,7.4,43,midjourney,30
+617,Sales,Developer,13,Copilot,37,68,6.2,51,71,5.9,47,copilot,10
+618,Engineering,Analyst,0,ChatGPT,18,52,5.8,38,46,6.3,36,chatgpt,20
+619,Sales,Manager,13,Notion AI,6,43,6.5,37,43,7.1,38,notion ai,10
+620,HR,Designer,15,GitHub Copilot,5,33,6.8,45,31,7.4,38,github copilot,10
+621,Finance,Designer,13,ChatGPT,22,59,7.5,37,60,7.3,35,chatgpt,20
+622,Sales,Executive,2,None ,0,33,7.9,48,25,8.6,44,none,0
+623,Finance,Developer,2,None,0,31,8.3,36,32,8.7,31,none,0
+624,Engineering,Manager,8,Copilot,9,59,8.4,40,68,9.1,34,copilot,10
+625,Finance,Executive,5,ChatGPT,6,22,6.3,47,22,6.5,40,chatgpt,20
+626,Finance,Manager,12,Midjourney,4,48,7.4,41,51,7.6,34,midjourney,30
+627,Marketing,Developer,1,Copilot,31,46,6.1,41,40,5.3,35,copilot,10
+628,Marketing,Designer,7,GitHub Copilot,9,59,6.6,51,59,6.4,43,github copilot,10
+629,Support,Analyst,1,Copilot,6,27,7.1,44,23,,43,copilot,10
+630,Marketing,Designer,3,Copilot,19,61,5.9,39,61,6.5,39,copilot,10
+631,Finance,Executive,14,Notion AI,4,42,6.9,36,43,7.5,33,notion ai,10
+632,HR,Analyst,3,GitHub Copilot,8,53,8.5,41,50,9.3,42,github copilot,10
+633,Finance,Executive,12,Notion AI,-2,29,7.5,50,41,8,49,notion ai,10
+634,HR,Developer,11,None,0,41,7.4,40,39,7.3,41,none,0
+635,HR,Analyst,12,GitHub Copilot,17,36,6.1,45,34,5.8,44,github copilot,10
+636,Marketing,Executive,13,Midjourney,4,50,6.9,41,60,7.1,39,midjourney,30
+637,Sales,Developer,17,None,0,41,8.9,38,50,,33,none,0
+638,Engineering,Designer,5,GitHub Copilot,19,49,6.2,37,52,6.2,34,github copilot,10
+639,Marketing,Developer,10,GitHub Copilot,32,26,7.2,41,26,7,38,github copilot,10
+640,Marketing,Manager,1,Notion AI,7,53,5.6,48,55,5.9,49,notion ai,10
+641,Sales,Developer,4,Notion AI,32,25,7.1,36,34,7.6,30,notion ai,10
+642,Engineering,Developer,1,None,0,39,5.6,42,44,6.4,40,none,0
+643,Finance,Manager,9,GitHub Copilot,4,34,8.4,42,32,8.9,34,github copilot,10
+644,Support,Executive,1,None ,0,46,8,45,39,8.6,42,none,0
+645,Support,Executive,10,ChatGPT,7,60,,48,60,8.8,48,chatgpt,20
+646,Finance,Developer,17,ChatGPT,18,65,7.2,42,68,8,43,chatgpt,20
+647,Marketing,Manager,14,Notion AI,2,53,,50,45,9.1,43,notion ai,10
+648,Engineering,Manager,8,chatgpt,9,50,7.5,47,42,8.1,47,chatgpt,20
+649,Marketing,Designer,8,chatgpt,14,23,7,46,32,7.7,42,chatgpt,20
+650,HR,Executive,2,GitHub Copilot,14,43,7.5,45,46,8.2,46,github copilot,10
+651,Marketing,Analyst,8,chatgpt,6,23,5.9,36,20,6,37,chatgpt,20
+652,Marketing,Executive,13,ChatGPT,3,69,6.6,50,65,6.4,43,chatgpt,20
+653,Finance,Executive,6,None ,0,52,8,39,45,7.9,37,none,0
+654,Finance,Designer,15,chatgpt,9,42,7,48,42,6.8,41,chatgpt,20
+655,Finance,Analyst,15,Midjourney,13,48,8,42,49,7.8,39,midjourney,30
+656,Support,Designer,0,Midjourney,9,46,6.7,51,41,6.6,46,midjourney,30
+657,HR,Analyst,3,None,0,54,8.2,46,64,8.3,47,none,0
+658,Finance,Developer,3,ChatGPT,27,24,8.5,44,20,8.8,40,chatgpt,20
+659,Engineering,Analyst,6,None,0,26,8.5,40,25,9,34,none,0
+660,Support,Designer,,Copilot,24,25,6.7,48,26,6.6,49,copilot,10
+661,Sales,Executive,16,Notion AI,6,40,6.9,37,35,7.3,30,notion ai,10
+662,Engineering,Analyst,,Notion AI,21,49,7.1,42,45,7.6,41,notion ai,10
+663,Engineering,Analyst,6,None,0,53,5.8,45,56,6.1,46,none,0
+664,Finance,Manager,3,GitHub Copilot,4,26,5.7,36,21,6.4,37,github copilot,10
+665,Sales,Executive,5,Midjourney,14,21,7.4,51,18,,47,midjourney,30
+666,Sales,Developer,6,Copilot,21,30,7.4,42,33,7.3,38,copilot,10
+667,Support,Designer,17,Midjourney,11,58,9.3,41,52,9.5,42,midjourney,30
+668,Sales,Developer,4,None ,0,46,6.3,42,54,,41,none,0
+669,HR,Executive,2,ChatGPT,0,20,6.4,51,27,6.7,46,chatgpt,20
+670,Finance,Analyst,6,None ,0,43,6.1,49,44,6.2,41,none,0
+671,Sales,Analyst,13,ChatGPT,14,65,8.9,48,61,8.9,47,chatgpt,20
+672,Support,Executive,6,ChatGPT,-1,49,8.1,45,60,8,44,chatgpt,20
+673,HR,Analyst,4,ChatGPT,7,38,8.2,38,39,8.3,37,chatgpt,20
+674,Marketing,Analyst,,GitHub Copilot,20,37,,50,38,8.8,45,github copilot,10
+675,Marketing,Analyst,1,Notion AI,6,53,7.1,38,64,7.4,36,notion ai,10
+676,HR,Designer,5,ChatGPT,14,40,7.1,42,33,7,40,chatgpt,20
+677,Support,Designer,14,ChatGPT,10,29,7.2,48,43,7,47,chatgpt,20
+678,HR,Manager,9,None,0,34,7.7,37,41,,29,none,0
+679,Finance,Developer,6,None,0,63,7.2,36,59,6.9,29,none,0
+680,Finance,Executive,,None,0,59,7.1,44,72,7.8,44,none,0
+681,Marketing,Executive,0,None,0,34,8.3,44,29,8,42,none,0
+682,Sales,Executive,12,Midjourney,8,36,9.1,42,39,9.6,36,midjourney,30
+683,Support,Manager,17,ChatGPT,8,44,8.7,42,39,9.4,38,chatgpt,20
+684,Marketing,Designer,12,GitHub Copilot,11,59,8.4,38,60,8.2,33,github copilot,10
+685,Sales,Manager,17,Midjourney,4,60,8.4,45,58,8.6,40,midjourney,30
+686,Sales,Executive,4,chatgpt,12,18,6.2,51,18,7,51,chatgpt,20
+687,Finance,Developer,12,Notion AI,15,38,6.3,50,31,6.9,48,notion ai,10
+688,Engineering,Analyst,3,ChatGPT,24,29,7.7,37,32,7.9,29,chatgpt,20
+689,Engineering,Designer,16,GitHub Copilot,13,43,8.5,46,35,9,38,github copilot,10
+690,HR,Designer,2,Copilot,24,39,5.7,42,32,6.3,38,copilot,10
+691,Finance,Manager,16,Notion AI,5,34,9.1,44,46,9.2,43,notion ai,10
+692,Sales,Designer,10,Notion AI,23,49,6.3,36,63,,29,notion ai,10
+693,Support,Executive,3,Notion AI,0,61,6.5,48,58,6.7,46,notion ai,10
+694,Engineering,Executive,1,ChatGPT,12,37,7.6,49,44,7.9,41,chatgpt,20
+695,Sales,Manager,15,ChatGPT,3,34,6.8,39,26,7.6,39,chatgpt,20
+696,Engineering,Executive,17,None,0,35,6.5,51,27,7.1,47,none,0
+697,Engineering,Developer,7,Notion AI,39,45,6.8,41,41,6.9,42,notion ai,10
+698,Engineering,Manager,2,ChatGPT,6,28,7.9,42,20,7.6,38,chatgpt,20
+699,Support,Developer,8,None,0,59,7.1,45,66,7.5,37,none,0
+700,Finance,Analyst,5,chatgpt,6,55,7.7,42,53,8.2,43,chatgpt,20
+701,Support,Developer,9,GitHub Copilot,31,49,7.7,45,51,8.1,39,github copilot,10
+702,Marketing,Analyst,9,ChatGPT,7,46,6,37,38,6.8,34,chatgpt,20
+703,Sales,Analyst,12,Midjourney,10,39,9.1,49,31,9.7,45,midjourney,30
+704,Finance,Developer,16,Notion AI,24,28,6.4,39,21,6.6,39,notion ai,10
+705,Finance,Manager,8,ChatGPT,4,38,8.8,40,40,8.6,40,chatgpt,20
+706,Finance,Executive,16,None,0,43,7.9,49,46,8.1,42,none,0
+707,Finance,Executive,8,GitHub Copilot,7,50,8.8,47,51,9.3,46,github copilot,10
+708,Support,Analyst,8,chatgpt,13,59,6.2,36,53,6.6,32,chatgpt,20
+709,Finance,Analyst,0,ChatGPT,5,27,7,36,29,7.3,28,chatgpt,20
+710,HR,Manager,1,chatgpt,9,46,6.1,45,38,6.3,42,chatgpt,20
+711,Sales,Designer,15,ChatGPT,20,55,6.4,38,55,6.4,36,chatgpt,20
+712,Finance,Developer,0,Notion AI,15,44,7.4,50,45,7.4,42,notion ai,10
+713,Sales,Analyst,9,None,0,39,6.6,50,38,6.9,50,none,0
+714,HR,Executive,17,Copilot,6,40,8.1,45,36,8,39,copilot,10
+715,HR,Manager,7,ChatGPT,4,62,6.2,38,64,6.3,30,chatgpt,20
+716,Sales,Developer,,ChatGPT,13,43,7,51,55,7.1,46,chatgpt,20
+717,Engineering,Manager,1,ChatGPT,4,44,7.9,47,40,8.2,47,chatgpt,20
+718,Marketing,Developer,,GitHub Copilot,37,40,7.2,43,37,7,39,github copilot,10
+719,Engineering,Developer,7,Midjourney,11,36,7.7,51,41,8.3,45,midjourney,30
+720,Engineering,Analyst,16,ChatGPT,8,66,8.2,44,68,8.5,39,chatgpt,20
+721,Support,Manager,14,Midjourney,2,44,8.7,51,39,9.1,52,midjourney,30
+722,Engineering,Manager,16,None,0,41,7.3,50,41,7.8,47,none,0
+723,Finance,Executive,12,GitHub Copilot,7,32,8.2,49,25,8.2,49,github copilot,10
+724,Support,Executive,4,None,0,27,8.6,46,23,8.8,42,none,0
+725,Support,Analyst,11,Notion AI,19,66,8.2,47,71,9,42,notion ai,10
+726,HR,Analyst,0,Notion AI,23,45,7,36,40,7.5,31,notion ai,10
+727,Engineering,Designer,4,Copilot,20,40,7.6,51,35,8.4,50,copilot,10
+728,HR,Executive,7,GitHub Copilot,1,49,8.1,49,54,8.6,44,github copilot,10
+729,Sales,Developer,12,chatgpt,11,56,7.9,46,68,7.8,43,chatgpt,20
+730,Marketing,Manager,,GitHub Copilot,7,28,5.9,37,28,,31,github copilot,10
+731,Support,Analyst,10,chatgpt,17,23,6.6,45,17,6.9,39,chatgpt,20
+732,Sales,Manager,,Notion AI,5,58,7.9,37,64,8,32,notion ai,10
+733,Sales,Manager,12,ChatGPT,2,58,6.9,50,55,6.9,46,chatgpt,20
+734,Finance,Designer,2,None,0,26,7.8,39,24,8.4,39,none,0
+735,Marketing,Executive,16,Midjourney,14,60,7.4,37,71,7.5,33,midjourney,30
+736,Sales,Analyst,4,GitHub Copilot,17,33,7.3,42,34,7.3,35,github copilot,10
+737,Sales,Manager,7,ChatGPT,5,28,6.1,48,21,6.7,48,chatgpt,20
+738,Marketing,Analyst,13,None,0,56,6.7,50,58,7.3,51,none,0
+739,Marketing,Developer,3,None,0,31,8.5,44,32,8.6,41,none,0
+740,Sales,Designer,10,Midjourney,11,34,8.7,42,31,9.3,38,midjourney,30
+741,Marketing,Developer,14,chatgpt,26,58,8.2,47,55,8.8,46,chatgpt,20
+742,Sales,Analyst,6,GitHub Copilot,13,63,7.2,41,56,7.4,35,github copilot,10
+743,Sales,Analyst,10,ChatGPT,8,36,8,51,29,7.8,46,chatgpt,20
+744,Finance,Executive,4,ChatGPT,-2,25,,50,18,7.3,50,chatgpt,20
+745,Engineering,Manager,4,Midjourney,3,25,7.4,45,26,7.7,40,midjourney,30
+746,Sales,Manager,7,Midjourney,5,46,6,36,49,6.1,37,midjourney,30
+747,HR,Developer,,Notion AI,18,33,7.8,46,25,8.6,39,notion ai,10
+748,Support,Designer,5,None,0,19,8.1,45,15,8.6,40,none,0
+749,Engineering,Manager,14,Notion AI,6,68,9.2,44,67,9.7,40,notion ai,10
+750,Engineering,Executive,,GitHub Copilot,11,66,6.3,40,59,7.1,40,github copilot,10
+751,Engineering,Developer,16,GitHub Copilot,19,68,8.5,51,75,,50,github copilot,10
+752,Finance,Developer,7,None,0,30,7.6,46,33,7.7,47,none,0
+753,Sales,Executive,7,ChatGPT,3,58,7.2,40,57,7.1,32,chatgpt,20
+754,Finance,Designer,8,None,0,63,6.3,41,75,6.8,38,none,0
+755,Sales,Executive,1,None,0,45,6.8,44,41,6.9,37,none,0
+756,Finance,Designer,14,ChatGPT,20,42,7.3,48,35,7.5,44,chatgpt,20
+757,Finance,Executive,17,Notion AI,3,60,7.3,43,54,7.7,40,notion ai,10
+758,Support,Executive,2,None,0,47,7.8,43,44,8.5,42,none,0
+759,HR,Analyst,16,Notion AI,21,55,8.4,49,60,8.6,46,notion ai,10
+760,Finance,Developer,3,None,0,37,7.4,43,39,8,37,none,0
+761,Support,Executive,3,None,0,37,8.5,36,33,8.5,36,none,0
+762,Marketing,Executive,13,GitHub Copilot,7,64,7.2,36,66,7.7,33,github copilot,10
+763,HR,Manager,8,GitHub Copilot,3,43,6.6,43,38,6.3,39,github copilot,10
+764,Finance,Developer,8,None,0,26,7.9,40,21,8.6,32,none,0
+765,Engineering,Manager,17,Notion AI,4,49,6.9,44,45,6.6,38,notion ai,10
+766,Marketing,Developer,9,ChatGPT,31,59,,37,52,,31,chatgpt,20
+767,Marketing,Manager,3,ChatGPT,3,53,6.3,51,53,6.1,48,chatgpt,20
+768,Support,Executive,11,Notion AI,0,67,6.3,44,76,,37,notion ai,10
+769,Marketing,Executive,7,None,0,27,8.3,47,36,8.5,45,none,0
+770,HR,Analyst,1,None,0,55,6.3,49,48,6.5,42,none,0
+771,Finance,Manager,12,Notion AI,5,58,7.5,43,59,7.4,38,notion ai,10
+772,Finance,Designer,15,ChatGPT,19,37,6.4,44,37,6.5,40,chatgpt,20
+773,Engineering,Analyst,1,chatgpt,19,38,7.6,39,32,8.1,37,chatgpt,20
+774,Support,Manager,10,None,0,43,7,36,56,7.4,36,none,0
+775,Engineering,Manager,9,ChatGPT,5,23,8.2,36,21,8,30,chatgpt,20
+776,Marketing,Analyst,14,chatgpt,13,65,7.4,40,60,7.9,36,chatgpt,20
+777,Engineering,Executive,16,ChatGPT,14,45,6.9,37,58,6.7,36,chatgpt,20
+778,HR,Manager,,Notion AI,4,58,7.4,51,53,7.7,46,notion ai,10
+779,Finance,Executive,17,None,0,55,6.7,49,69,6.7,41,none,0
+780,Marketing,Analyst,8,chatgpt,13,37,7.2,43,50,7.5,38,chatgpt,20
+781,Engineering,Executive,7,GitHub Copilot,7,25,,45,17,6.8,41,github copilot,10
+782,Support,Developer,13,Notion AI,27,43,8.9,46,37,9.7,46,notion ai,10
+783,HR,Designer,17,None ,0,65,6.5,40,72,6.5,34,none,0
+784,HR,Manager,11,ChatGPT,5,50,8.1,40,64,8.1,41,chatgpt,20
+785,Engineering,Designer,13,Copilot,17,26,6.7,37,23,6.7,38,copilot,10
+786,Finance,Executive,,GitHub Copilot,5,64,7.3,42,69,8,38,github copilot,10
+787,Engineering,Manager,2,None,0,52,6.8,48,52,7.2,45,none,0
+788,Marketing,Executive,6,GitHub Copilot,4,22,8.5,43,21,9,36,github copilot,10
+789,Engineering,Developer,16,ChatGPT,26,48,7,45,58,7.7,40,chatgpt,20
+790,HR,Analyst,11,Notion AI,19,48,6.3,48,46,7,48,notion ai,10
+791,Engineering,Manager,8,Midjourney,9,63,6.9,36,74,7.4,31,midjourney,30
+792,Finance,Developer,14,ChatGPT,29,61,6.5,37,60,6.4,36,chatgpt,20
+793,Support,Developer,17,None,0,40,6.7,45,37,7.3,46,none,0
+794,Sales,Manager,12,ChatGPT,8,55,7.8,51,55,7.7,45,chatgpt,20
+795,Engineering,Executive,7,Notion AI,-2,36,6,39,30,6.5,38,notion ai,10
+796,Finance,Developer,13,GitHub Copilot,34,65,6.2,40,66,6.7,34,github copilot,10
+797,Finance,Designer,7,Midjourney,18,55,8,48,56,8.5,43,midjourney,30
+798,Support,Developer,13,GitHub Copilot,14,43,7.2,37,43,7.5,37,github copilot,10
+799,HR,Executive,6,None,0,53,6.2,36,48,6.6,37,none,0
+800,Finance,Executive,11,Midjourney,8,62,6.8,44,60,7.5,39,midjourney,30

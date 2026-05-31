@@ -1,0 +1,801 @@
+employee_id,team,role,experience_years,ai_tool_used,ai_usage_hours_per_week,tasks_completed_before,avg_task_quality_before,work_hours_before,tasks_completed_after,avg_task_quality_after,work_hours_after,ai_tool_clean,ai_tool_cost_per_month,productivity_change_pct,quality_change,time_saved_hours,weighted_productivity,ai_efficiency,ai_usage_level,experience_level,cost_per_productivity_point,ai_over_dependence
+1,sales,executive,8,chatgpt,0,56,7,36,66,7,33,chatgpt,16295,17.85714286,0,3,1.1,0,None,Mid,912.5,0
+2,finance,executive,6,github copilot,1,58,8.3,39,58,8.8,34,github copilot,1360,0,0.5,5,1,0,Low,Mid,0,0
+3,hr,executive,1,midjourney,10,25,5.8,44,25,6.4,43,midjourney,5890,0,0.6,1,1,0,Low,Junior,0,0
+4,finance,developer,12,chatgpt,32,26,9.1,48,26,9.3,44,chatgpt,12464,0,0.2,4,1,0,High,Senior,0,1
+5,finance,developer,13,copilot,22,57,7.2,36,57,8.3,31,copilot,11784,0,1.1,5,1,0,Medium,Senior,0,0
+6,marketing,manager,16,midjourney,6,37,9.3,47,39,9.3,48,midjourney,6765,5.405405405,0,-1,1,0.9,Low,Senior,1251.5,0
+7,hr,analyst,8,chatgpt,6,36,8.7,49,36,8.8,49,chatgpt,17350,0,0.1,0,1,0,Low,Mid,0,0
+8,hr,executive,16,notion ai,6,44,7.7,46,44,8.5,44,notion ai,4926,0,0.8,2,1,0,Low,Senior,0,0
+9,hr,analyst,7,chatgpt,12,49,6.4,37,49,7.2,31,chatgpt,14923,0,0.8,6,1,0,Medium,Mid,0,0
+10,finance,analyst,1,none,0,24,6,44,24,6.3,36,none,11863,0,0.3,8,1,0,None,Junior,0,0
+11,sales,manager,12,copilot,8,41,6.8,51,51,7.5,47,copilot,16523,24.3902439,0.7,4,1.2,3,Low,Senior,677.4,0
+12,hr,executive,2,chatgpt,1,53,7.3,37,55,8,38,chatgpt,8822,3.773584906,0.7,-1,1.1,3.8,Low,Junior,2337.8,0
+13,support,executive,15,github copilot,0,45,7.1,48,45,7.1,40,github copilot,2185,0,0,8,1,0,None,Senior,0,0
+14,finance,designer,5,github copilot,10,54,6.8,38,54,6.8,35,github copilot,1269,0,0,3,1,0,Low,Mid,0,0
+15,marketing,analyst,6,midjourney,16,31,7.1,42,32,7.8,37,midjourney,2933,3.225806452,0.7,5,1.1,0.2,Medium,Mid,909.2,0
+16,sales,analyst,9,midjourney,16,24,8.7,38,26,8.7,34,midjourney,5811,8.333333333,0,4,1.1,0.5,Medium,Mid,697.3,0
+17,support,developer,8,notion ai,30,30,6.5,44,38,6.8,37,notion ai,5551,26.66666667,0.3,7,1.2,0.9,High,Mid,208.2,0
+18,support,designer,1,chatgpt,12,52,5.6,51,55,5.9,45,chatgpt,6920,5.769230769,0.3,6,1.1,0.5,Medium,Junior,1199.5,0
+19,marketing,developer,14,chatgpt,31,26,6.4,41,34,6.9,39,chatgpt,18068,30.76923077,0.5,2,1.2,1,High,Senior,587.2,0
+20,sales,developer,4,chatgpt,31,44,8.4,38,46,8.6,35,chatgpt,6896,4.545454545,0.2,3,1,0.1,High,Mid,1517.1,1
+21,finance,developer,3,notion ai,10,24,7.6,44,24,7.6,39,notion ai,9166,0,0,5,1,0,Low,Mid,0,0
+22,engineering,manager,3,none,0,58,6.5,36,58,6.5,30,none,19442,0,0,6,1,0,None,Mid,0,0
+23,sales,manager,17,github copilot,5,44,6.9,45,45,7.3,42,github copilot,18931,2.272727273,0.4,3,1,0.5,Low,Senior,8329.6,0
+24,marketing,developer,3,chatgpt,30,25,6.5,38,26,7,31,chatgpt,3247,4,0.5,7,1.1,0.1,High,Mid,811.8,0
+25,support,designer,16,notion ai,15,32,6.6,36,32,6.9,28,notion ai,689,0,0.3,8,1,0,Medium,Senior,0,0
+26,finance,analyst,11,none,0,65,7.4,37,75,9.4,35,none,19618,15.38461538,2,2,1.2,0,None,Senior,1275.2,0
+27,sales,designer,16,midjourney,7,51,8.7,51,57,8.7,49,midjourney,3505,11.76470588,0,2,1.1,1.7,Low,Senior,297.9,0
+28,engineering,executive,9,none,0,60,7.3,47,60,8,41,none,2399,0,0.7,6,1,0,None,Mid,0,0
+29,engineering,manager,0,chatgpt,6,42,8.1,43,42,8.4,44,chatgpt,1767,0,0.3,-1,1,0,Low,Junior,0,0
+30,hr,analyst,17,chatgpt,21,60,7.1,42,60,7.1,36,chatgpt,18412,0,0,6,1,0,Medium,Senior,0,0
+31,hr,analyst,17,none,0,64,8.5,37,64,8.7,34,none,11894,0,0.2,3,1,0,None,Senior,0,0
+32,marketing,executive,13,notion ai,7,33,8.7,37,33,9.3,38,notion ai,4056,0,0.6,-1,1,0,Low,Senior,0,0
+33,sales,executive,14,github copilot,9,43,7.3,44,43,8,42,github copilot,4390,0,0.7,2,1,0,Low,Senior,0,0
+34,sales,developer,11,midjourney,24,43,8.3,48,46,8.3,48,midjourney,9338,6.976744186,0,0,1,0.3,Medium,Senior,1338.4,0
+35,support,manager,3,none,0,18,6.5,48,18,6.554483333,46,none,15002,0,0.054483333,2,1,0,None,Mid,0,0
+36,support,manager,2,notion ai,6,58,6.5,41,58,6.5,35,notion ai,11127,0,0,6,1,0,Low,Junior,0,0
+37,support,designer,11,notion ai,14,60,6.4,40,60,6.4,37,notion ai,9292,0,0,3,1,0,Medium,Senior,0,0
+38,hr,developer,6,github copilot,23,58,7.1,45,61,7.4,46,github copilot,11055,5.172413793,0.3,-1,1,0.2,Medium,Mid,2137.3,0
+39,sales,developer,10,copilot,22,58,8.2,41,61,8.7,36,copilot,10753,5.172413793,0.5,5,1.1,0.2,Medium,Mid,2078.9,0
+40,sales,developer,0,copilot,14,57,8.3,51,59,8.9,52,copilot,8933,3.50877193,0.6,-1,1,0.3,Medium,Junior,2545.9,0
+41,engineering,developer,5,none,0,55,7.6,44,55,7.7,37,none,10733,0,0.1,7,1,0,None,Mid,0,0
+42,hr,manager,14,none,0,40,8.8,51,40,8.8,50,none,11516,0,0,1,1,0,None,Senior,0,0
+43,finance,manager,14,none,0,53,8.7,46,53,8.9,45,none,3112,0,0.2,1,1,0,None,Senior,0,0
+44,hr,developer,10,chatgpt,15,40,6.5,42,41,6.5,38,chatgpt,16287,2.5,0,4,1,0.2,Medium,Mid,6514.8,0
+45,finance,designer,1,midjourney,6,48,7,50,51,7,42,midjourney,17659,6.25,0,8,1,1,Low,Junior,2825.4,0
+46,engineering,analyst,8.5,midjourney,21,46,6.5,45,46,6.6,41,midjourney,12706,0,0.1,4,1,0,Medium,Mid,0,0
+47,marketing,analyst,1,notion ai,8,25,7.6,45,25,7.8,41,notion ai,8726,0,0.2,4,1,0,Low,Junior,0,0
+48,sales,designer,3,midjourney,18,29,8.5,49,29,8.5,50,midjourney,15041,0,0,-1,1,0,Medium,Mid,0,0
+49,engineering,developer,16,none,0,30,6.7,44,30,7,41,none,3652,0,0.3,3,1,0,None,Senior,0,0
+50,sales,manager,2,github copilot,3,37,7.8,39,39,7.8,35,github copilot,2085,5.405405405,0,4,1,1.8,Low,Junior,385.7,0
+51,support,analyst,12,copilot,7,30,8,37,30,8,31,copilot,4443,0,0,6,1,0,Low,Senior,0,0
+52,marketing,executive,8,chatgpt,0,63,7.7,47,63,8.2,48,chatgpt,19957,0,0.5,-1,1,0,None,Mid,0,0
+53,marketing,executive,6,github copilot,12,42,7,43,51,7,40,github copilot,1521,21.42857143,0,3,1.2,1.8,Medium,Mid,71,0
+54,engineering,designer,14,notion ai,10,29,7.3,39,29,7.7,38,notion ai,12153,0,0.4,1,1,0,Low,Senior,0,0
+55,marketing,developer,10,midjourney,26,50,7.2,48,58,7.2,48,midjourney,11305,16,0,0,1.1,0.6,High,Mid,706.6,0
+56,finance,analyst,1,chatgpt,16,29,6.2,44,31,6.3,38,chatgpt,13917,6.896551724,0.1,6,1.1,0.4,Medium,Junior,2018,0
+57,marketing,developer,14,chatgpt,31,26,6.2,50,26,6.2,45,chatgpt,8489,0,0,5,1,0,High,Senior,0,1
+58,sales,analyst,13,notion ai,24,27,7.4,50,27,7.7,42,notion ai,10192,0,0.3,8,1,0,Medium,Senior,0,0
+59,sales,designer,10,chatgpt,15,36,6.3,39,39,6.6,34,chatgpt,13490,8.333333333,0.3,5,1.1,0.6,Medium,Mid,1618.8,0
+60,sales,designer,2,chatgpt,8,53,8.2,50,55,8.9,47,chatgpt,7373,3.773584906,0.7,3,1.1,0.5,Low,Junior,1953.8,0
+61,sales,executive,16,chatgpt,3,27,7.9,43,27,7.9,36,chatgpt,6175,0,0,7,1,0,Low,Senior,0,0
+62,finance,developer,11,chatgpt,10,60,8.1,44,60,8.3,41,chatgpt,661,0,0.2,3,1,0,Low,Senior,0,0
+63,hr,executive,14,chatgpt,13,63,7.4,48,63,7.9,48,chatgpt,4797,0,0.5,0,1,0,Medium,Senior,0,0
+64,support,developer,15,github copilot,24,47,7.9,44,47,8.1,43,github copilot,1495,0,0.2,1,1,0,Medium,Senior,0,0
+65,engineering,executive,4,github copilot,14,46,8.5,45,46,9.1,43,github copilot,12034,0,0.6,2,1,0,Medium,Mid,0,0
+66,sales,manager,5,none,0,23,6,39,23,6,36,none,8129,0,0,3,1,0,None,Mid,0,0
+67,marketing,manager,4,copilot,9,27,6.5,36,27,6.589,35,copilot,1516,0,0.089,1,1,0,Low,Mid,0,0
+68,sales,manager,2,midjourney,5,43,7.9,51,43,8,46,midjourney,9029,0,0.1,5,1,0,Low,Junior,0,0
+69,marketing,manager,0,chatgpt,3,35,5.8,50,40,5.9,47,chatgpt,17762,14.28571429,0.1,3,1.1,4.8,Low,Junior,1243.3,0
+70,support,analyst,5,chatgpt,16,25,6,38,33,6.7,35,chatgpt,9768,32,0.7,3,1.3,2,Medium,Mid,305.2,0
+71,support,manager,14,midjourney,4,28,7.3,44,28,7.6,40,midjourney,12685,0,0.3,4,1,0,Low,Senior,0,0
+72,support,designer,1,chatgpt,14,59,5.8,39,59,6.1,34,chatgpt,6831,0,0.3,5,1,0,Medium,Junior,0,0
+73,marketing,designer,2,copilot,19,35,7.4,40,48,7.9,32,copilot,9071,37.14285714,0.5,8,1.3,2,Medium,Junior,244.2,0
+74,sales,analyst,16,notion ai,13,45,7,42,45,7.3,34,notion ai,7708,0,0.3,8,1,0,Medium,Senior,0,0
+75,support,manager,11,notion ai,3,57,8.7,40,57,8.7,34,notion ai,5776,0,0,6,1,0,Low,Senior,0,0
+76,finance,manager,17,chatgpt,6,31,8.7,39,44,9.1,32,chatgpt,18946,41.93548387,0.4,7,1.3,7,Low,Senior,451.8,0
+77,marketing,manager,14,github copilot,7,30,8.3,50,30,8.3,48,github copilot,16948,0,0,2,1,0,Low,Senior,0,0
+78,marketing,executive,11,notion ai,4,23,7.9,37,23,8.5,34,notion ai,16716,0,0.6,3,1,0,Low,Senior,0,0
+79,sales,developer,15,chatgpt,30,30,8.8,50,31,9.6,47,chatgpt,8506,3.333333333,0.8,3,1.1,0.1,High,Senior,2551.8,0
+80,marketing,executive,7,notion ai,0,31,6.5,37,34,6.9165,31,notion ai,3068,9.677419355,0.4165,6,1.1,0,None,Mid,317,0
+81,marketing,developer,13,midjourney,32,51,8.8,48,57,9,41,midjourney,2527,11.76470588,0.2,7,1.1,0.4,High,Senior,214.8,0
+82,support,manager,16,none,0,68,8.7,48,68,8.7,43,none,3195,0,0,5,1,0,None,Senior,0,0
+83,sales,manager,7,chatgpt,3,42,8.1,39,42,8.1,36,chatgpt,15922,0,0,3,1,0,Low,Mid,0,0
+84,support,executive,14,none,0,50,7.9,45,53,8.6,44,none,5758,6,0.7,1,1.1,0,None,Senior,959.7,0
+85,support,executive,13,copilot,4,45,6.9,48,46,6.9,49,copilot,7236,2.222222222,0,-1,1,0.6,Low,Senior,3256.2,0
+86,sales,developer,17,github copilot,29,51,7.6,45,51,7.8,38,github copilot,891,0,0.2,7,1,0,High,Senior,0,0
+87,engineering,designer,6,chatgpt,16,43,8.2,48,45,8.8,45,chatgpt,14486,4.651162791,0.6,3,1.1,0.3,Medium,Mid,3114.5,0
+88,support,developer,2,midjourney,25,60,5.7,50,66,6.4,43,midjourney,13166,10,0.7,7,1.1,0.4,Medium,Junior,1316.6,0
+89,finance,executive,11,chatgpt,13,54,8.4,44,54,8.7,36,chatgpt,6392,0,0.3,8,1,0,Medium,Senior,0,0
+90,finance,executive,2,github copilot,8,47,6.3,43,47,6.6,41,github copilot,4061,0,0.3,2,1,0,Low,Junior,0,0
+91,marketing,analyst,13,chatgpt,8,29,6.6,38,29,7,35,chatgpt,6684,0,0.4,3,1,0,Low,Senior,0,0
+92,finance,executive,14,none,0,61,6.5,51,61,7.3,49,none,19983,0,0.8,2,1,0,None,Senior,0,0
+93,marketing,analyst,13,midjourney,17,66,6.2,50,80,6.6,50,midjourney,8892,21.21212121,0.4,0,1.2,1.2,Medium,Senior,419.2,0
+94,engineering,designer,6,midjourney,11,60,7.4,49,60,7.7,50,midjourney,13567,0,0.3,-1,1,0,Medium,Mid,0,0
+95,sales,developer,9,chatgpt,13,65,7,51,65,7.162666667,45,chatgpt,15765,0,0.162666667,6,1,0,Medium,Mid,0,0
+96,sales,developer,11,chatgpt,24,38,9,44,38,9,42,chatgpt,19988,0,0,2,1,0,Medium,Senior,0,0
+97,sales,analyst,3,notion ai,23,49,7.4,49,49,7.7,46,notion ai,2954,0,0.3,3,1,0,Medium,Mid,0,0
+98,finance,developer,8,copilot,18,41,6.3,40,41,7,36,copilot,12337,0,0.7,4,1,0,Medium,Mid,0,0
+99,engineering,executive,5,chatgpt,8,27,7.8,46,27,8.5,40,chatgpt,14539,0,0.7,6,1,0,Low,Mid,0,0
+100,finance,manager,15,notion ai,9,32,8.9,38,33,9.7,32,notion ai,19615,3.125,0.8,6,1,0.3,Low,Senior,6276.8,0
+101,finance,analyst,1,none,0,59,7.8,40,64,8.1,35,none,11465,8.474576271,0.3,5,1.1,0,None,Junior,1352.9,0
+102,engineering,developer,7,midjourney,10,54,6.1,48,57,6.7,46,midjourney,10262,5.555555556,0.6,2,1.1,0.6,Low,Mid,1847.2,0
+103,engineering,analyst,10,midjourney,12,61,8.7,45,70,9.3,41,midjourney,5556,14.75409836,0.6,4,1.1,1.2,Medium,Mid,376.6,0
+104,engineering,analyst,12,none,0,45,8.5,48,45,8.9,46,none,15448,0,0.4,2,1,0,None,Senior,0,0
+105,engineering,manager,16,chatgpt,6,67,6.8,39,67,6.9,34,chatgpt,8610,0,0.1,5,1,0,Low,Senior,0,0
+106,sales,executive,7,notion ai,1,24,6,43,24,6.2,44,notion ai,14273,0,0.2,-1,1,0,Low,Mid,0,0
+107,hr,analyst,17,none,0,69,8,48,69,8.6,45,none,17912,0,0.6,3,1,0,None,Senior,0,0
+108,hr,developer,9,chatgpt,17,50,6.8,47,51,6.8,39,chatgpt,1002,2,0,8,1,0.1,Medium,Mid,501,0
+109,engineering,designer,13,midjourney,7,41,8.7,40,44,9.4,32,midjourney,7410,7.317073171,0.7,8,1.1,1,Low,Senior,1012.7,0
+110,hr,analyst,14,notion ai,13,37,7.3,45,37,7.3,43,notion ai,13185,0,0,2,1,0,Medium,Senior,0,0
+111,hr,analyst,5,notion ai,6,41,8.5,47,46,9,42,notion ai,706,12.19512195,0.5,5,1.1,2,Low,Mid,57.9,0
+112,engineering,manager,10,notion ai,3,38,7.3,43,38,8.1,36,notion ai,18368,0,0.8,7,1,0,Low,Mid,0,0
+113,hr,executive,12,none,0,26,6.6,44,26,7.1,41,none,16434,0,0.5,3,1,0,None,Senior,0,0
+114,finance,designer,0,midjourney,17,44,5.9,39,51,6.1,37,midjourney,17747,15.90909091,0.2,2,1.1,0.9,Medium,Junior,1115.5,0
+115,marketing,developer,5,chatgpt,24,40,7.5,42,43,8.2,35,chatgpt,19674,7.5,0.7,7,1.1,0.3,Medium,Mid,2623.2,0
+116,marketing,designer,8,none,0,29,8.2,37,31,8.2,34,none,9255,6.896551724,0,3,1,0,None,Mid,1342,0
+117,engineering,developer,7,chatgpt,37,48,8.2,41,48,8.2,34,chatgpt,12883,0,0,7,1,0,High,Mid,0,1
+118,sales,executive,10,github copilot,9,59,6.8,43,59,7.2,37,github copilot,18641,0,0.4,6,1,0,Low,Mid,0,0
+119,engineering,developer,8,github copilot,35,43,6.5,47,43,6.5,45,github copilot,15320,0,0,2,1,0,High,Mid,0,1
+120,sales,manager,16,copilot,5,39,6.4,42,46,6.4,37,copilot,8074,17.94871795,0,5,1.1,3.6,Low,Senior,449.8,0
+121,marketing,manager,8,github copilot,3,54,8.1,42,54,8.2,39,github copilot,6874,0,0.1,3,1,0,Low,Mid,0,0
+122,engineering,manager,13,none,0,47,6.4,43,47,7,35,none,2178,0,0.6,8,1,0,None,Senior,0,0
+123,support,manager,8,midjourney,9,70,7.5,51,70,7.8,49,midjourney,1559,0,0.3,2,1,0,Low,Mid,0,0
+124,finance,designer,15,notion ai,13,43,8.1,42,43,8.5,39,notion ai,16698,0,0.4,3,1,0,Medium,Senior,0,0
+125,hr,executive,0,chatgpt,2,54,8.3,40,54,8.4,37,chatgpt,10414,0,0.1,3,1,0,Low,Junior,0,0
+126,sales,developer,9,none,0,42,6.9,42,42,6.9,35,none,11317,0,0,7,1,0,None,Mid,0,0
+127,support,developer,7,none,0,21,6.6,48,21,7.4,41,none,11421,0,0.8,7,1,0,None,Mid,0,0
+128,hr,manager,17,midjourney,9,64,8.3,49,65,8.7,45,midjourney,10289,1.5625,0.4,4,1,0.2,Low,Senior,6585,0
+129,hr,manager,0,chatgpt,9,20,7.4,45,20,8.1,43,chatgpt,16812,0,0.7,2,1,0,Low,Junior,0,0
+130,engineering,analyst,8.5,chatgpt,24,58,6.5,38,58,6.5,38,chatgpt,11752,0,0,0,1,0,Medium,Mid,0,0
+131,hr,executive,0,chatgpt,8,32,8.3,40,34,8.3,39,chatgpt,3193,6.25,0,1,1,0.8,Low,Junior,510.9,0
+132,finance,designer,0,chatgpt,19,44,8,42,45,8.6,42,chatgpt,14431,2.272727273,0.6,0,1,0.1,Medium,Junior,6349.6,0
+133,support,developer,8,github copilot,37,42,6.6,50,42,7,47,github copilot,4127,0,0.4,3,1,0,High,Mid,0,1
+134,hr,analyst,12,none,0,56,6.8,44,65,6.8,40,none,16657,16.07142857,0,4,1.1,0,None,Senior,1036.4,0
+135,engineering,analyst,0,github copilot,13,44,7,50,47,7,47,github copilot,10673,6.818181818,0,3,1,0.5,Medium,Junior,1565.4,0
+136,finance,developer,12,chatgpt,26,40,8.4,37,40,9,37,chatgpt,18547,0,0.6,0,1,0,High,Senior,0,0
+137,marketing,designer,6,chatgpt,16,61,7.4,39,64,7.4,36,chatgpt,10730,4.918032787,0,3,1,0.3,Medium,Mid,2181.8,0
+138,support,analyst,1,chatgpt,11,46,7.6,47,46,7.866,40,chatgpt,16207,0,0.266,7,1,0,Medium,Junior,0,0
+139,hr,analyst,5,chatgpt,14,60,7.7,42,73,7.8,40,chatgpt,11994,21.66666667,0.1,2,1.2,1.5,Medium,Mid,553.6,0
+140,engineering,executive,8,chatgpt,7,32,6.5,36,32,6.6,28,chatgpt,1806,0,0.1,8,1,0,Low,Mid,0,0
+141,marketing,designer,13,chatgpt,17,34,8.2,48,43,9,48,chatgpt,7276,26.47058824,0.8,0,1.2,1.6,Medium,Senior,274.9,0
+142,marketing,analyst,17,midjourney,23,63,9.2,37,63,9.2,36,midjourney,9974,0,0,1,1,0,Medium,Senior,0,0
+143,sales,designer,14,none,0,59,7.4,44,59,7.4,43,none,8026,0,0,1,1,0,None,Senior,0,0
+144,finance,developer,1,github copilot,20,23,6.5,48,33,7.1,41,github copilot,6030,43.47826087,0.6,7,1.3,2.2,Medium,Junior,138.7,0
+145,hr,manager,8,github copilot,6,63,7.3,45,65,7.3,43,github copilot,4248,3.174603175,0,2,1,0.5,Low,Mid,1338.1,0
+146,engineering,analyst,11,none,0,50,8.7,42,50,8.9,43,none,14045,0,0.2,-1,1,0,None,Senior,0,0
+147,sales,executive,8,chatgpt,5,37,9.2,47,37,9.6,48,chatgpt,1163,0,0.4,-1,1,0,Low,Mid,0,0
+148,finance,developer,7,chatgpt,17,33,7.2,45,47,7.4,40,chatgpt,2498,42.42424242,0.2,5,1.3,2.5,Medium,Mid,58.9,0
+149,sales,designer,10,none,0,61,8.3,42,74,8.5,37,none,8494,21.31147541,0.2,5,1.2,0,None,Mid,398.6,0
+150,support,developer,2,chatgpt,13,34,7.2,41,34,7.3,41,chatgpt,18379,0,0.1,0,1,0,Medium,Junior,0,0
+151,finance,analyst,5,notion ai,19,33,7.4,38,42,7.7,31,notion ai,3804,27.27272727,0.3,7,1.2,1.4,Medium,Mid,139.5,0
+152,finance,designer,8,notion ai,15,48,6.7,45,48,7.1,38,notion ai,18737,0,0.4,7,1,0,Medium,Mid,0,0
+153,hr,manager,5,github copilot,4,42,6.4,38,42,6.8,35,github copilot,14308,0,0.4,3,1,0,Low,Mid,0,0
+154,finance,developer,8,github copilot,10,28,6.8,37,28,6.8,36,github copilot,7085,0,0,1,1,0,Low,Mid,0,0
+155,sales,analyst,6,midjourney,21,61,7.5,46,61,7.9,45,midjourney,18175,0,0.4,1,1,0,Medium,Mid,0,0
+156,finance,executive,8,chatgpt,12,29,6,41,31,6.7,40,chatgpt,12149,6.896551724,0.7,1,1.1,0.6,Medium,Mid,1761.6,0
+157,hr,designer,17,chatgpt,24,60,9.1,39,60,9.4,35,chatgpt,2136,0,0.3,4,1,0,Medium,Senior,0,0
+158,hr,developer,11,midjourney,15,55,6.5,51,55,7,49,midjourney,17582,0,0.5,2,1,0,Medium,Senior,0,0
+159,support,developer,7,copilot,33,38,6.5,40,38,6.8,34,copilot,5237,0,0.3,6,1,0,High,Mid,0,1
+160,sales,manager,7,chatgpt,7,22,7.4,38,24,7.573583333,35,chatgpt,15055,9.090909091,0.173583333,3,1.1,1.3,Low,Mid,1656,0
+161,marketing,manager,17,none,0,37,8.5,41,37,9.2,42,none,14377,0,0.7,-1,1,0,None,Senior,0,0
+162,marketing,executive,14,github copilot,12,65,6.5,46,68,6.5,39,github copilot,1354,4.615384615,0,7,1,0.4,Medium,Senior,293.4,0
+163,finance,executive,6,none,0,60,6.8,47,60,7,48,none,6355,0,0.2,-1,1,0,None,Mid,0,0
+164,support,analyst,10,midjourney,13,23,8.9,38,23,9,34,midjourney,7892,0,0.1,4,1,0,Medium,Mid,0,0
+165,engineering,analyst,15,notion ai,18,55,7,49,55,7.1,50,notion ai,14449,0,0.1,-1,1,0,Medium,Senior,0,0
+166,finance,executive,3,copilot,14,50,6.6,50,58,6.6,49,copilot,18591,16,0,1,1.1,1.1,Medium,Mid,1161.9,0
+167,support,executive,5,none,0,31,8.3,49,31,8.9,41,none,6291,0,0.6,8,1,0,None,Mid,0,0
+168,sales,designer,2,chatgpt,22,16,5.8,51,16,5.8,48,chatgpt,5431,0,0,3,1,0,Medium,Junior,0,0
+169,sales,manager,8,midjourney,6,54,7.3,51,60,7.6,43,midjourney,702,11.11111111,0.3,8,1.1,1.9,Low,Mid,63.2,0
+170,sales,analyst,9,chatgpt,24,50,7.1,43,50,7.5,38,chatgpt,11947,0,0.4,5,1,0,Medium,Mid,0,0
+171,sales,manager,13,github copilot,5,37,7.3,44,43,7.3,36,github copilot,13188,16.21621622,0,8,1.1,3.2,Low,Senior,813.3,0
+172,sales,manager,10,github copilot,2,51,6.9,39,51,7.6,33,github copilot,4889,0,0.7,6,1,0,Low,Mid,0,0
+173,support,executive,17,none,0,66,6.6,50,66,7.2,43,none,2827,0,0.6,7,1,0,None,Senior,0,0
+174,support,designer,11,none,0,46,7,44,46,7.2,40,none,8504,0,0.2,4,1,0,None,Senior,0,0
+175,hr,developer,11,chatgpt,20,48,6.2,47,50,6.4,40,chatgpt,19815,4.166666667,0.2,7,1,0.2,Medium,Senior,4755.6,0
+176,marketing,designer,12,chatgpt,5,40,8.4,42,40,8.4,36,chatgpt,8277,0,0,6,1,0,Low,Senior,0,0
+177,sales,designer,12,midjourney,22,30,7.3,38,30,7.8,31,midjourney,697,0,0.5,7,1,0,Medium,Senior,0,0
+178,engineering,manager,13,github copilot,7,37,7.5,42,37,7.5,34,github copilot,2430,0,0,8,1,0,Low,Senior,0,0
+179,support,designer,3,chatgpt,6,21,8.3,49,30,8.7,47,chatgpt,12274,42.85714286,0.4,2,1.3,7.1,Low,Mid,286.4,0
+180,engineering,analyst,12,notion ai,19,49,8.1,36,52,8.7,29,notion ai,15587,6.12244898,0.6,7,1.1,0.3,Medium,Senior,2545.9,0
+181,engineering,manager,7,copilot,9,22,5.9,38,25,5.9,33,copilot,9839,13.63636364,0,5,1.1,1.5,Low,Mid,721.5,0
+182,engineering,analyst,11,none,0,29,8.9,41,29,9.6,38,none,12089,0,0.7,3,1,0,None,Senior,0,0
+183,hr,developer,17,chatgpt,38,66,7.1,39,68,7.267,36,chatgpt,19395,3.03030303,0.167,3,1,0.1,High,Senior,6400.4,1
+184,support,manager,5,github copilot,3,19,6.1,42,33,6.8,43,github copilot,16208,73.68421053,0.7,-1,1.6,24.6,Low,Mid,220,0
+185,engineering,developer,17,copilot,30,44,8.7,49,44,8.7,49,copilot,17543,0,0,0,1,0,High,Senior,0,0
+186,sales,manager,4,midjourney,7,60,7.2,38,60,7.6,30,midjourney,3311,0,0.4,8,1,0,Low,Mid,0,0
+187,finance,executive,8,copilot,2,45,7.2,36,45,7.2,35,copilot,14743,0,0,1,1,0,Low,Mid,0,0
+188,engineering,designer,2,notion ai,10,18,7.4,44,21,7.4,38,notion ai,7046,16.66666667,0,6,1.1,1.7,Low,Junior,422.8,0
+189,hr,executive,9,chatgpt,3,36,7.6,51,49,7.736,47,chatgpt,2486,36.11111111,0.136,4,1.3,12,Low,Mid,68.8,0
+190,support,developer,2,none,0,44,6.4,50,46,6.4,42,none,8838,4.545454545,0,8,1,0,None,Junior,1944.4,0
+191,hr,designer,14,github copilot,22,68,8.9,41,70,9.2,38,github copilot,11911,2.941176471,0.3,3,1,0.1,Medium,Senior,4049.7,0
+192,engineering,manager,0,chatgpt,7,46,6.1,43,55,6.2,44,chatgpt,3411,19.56521739,0.1,-1,1.1,2.8,Low,Junior,174.3,0
+193,support,designer,6,notion ai,14,44,8.5,38,51,8.9,31,notion ai,2234,15.90909091,0.4,7,1.1,1.1,Medium,Mid,140.4,0
+194,finance,analyst,8.5,chatgpt,18,38,7.7,43,38,8.4,42,chatgpt,18727,0,0.7,1,1,0,Medium,Mid,0,0
+195,engineering,designer,16,chatgpt,17,51,8.8,37,52,9.085,36,chatgpt,9180,1.960784314,0.285,1,1,0.1,Medium,Senior,4681.8,0
+196,hr,analyst,4,none,0,45,7.8,47,47,7.8,47,none,19860,4.444444444,0,0,1,0,None,Mid,4468.5,0
+197,marketing,designer,3,github copilot,7,25,7.7,51,25,7.7,49,github copilot,18843,0,0,2,1,0,Low,Mid,0,0
+198,sales,analyst,11,midjourney,10,23,7,39,35,7.3,39,midjourney,6259,52.17391304,0.3,0,1.4,5.2,Low,Senior,120,0
+199,hr,developer,17,chatgpt,38,56,7.1,38,58,7.2,31,chatgpt,2885,3.571428571,0.1,7,1,0.1,High,Senior,807.8,1
+200,support,executive,16,midjourney,5,48,6.9,45,48,7,37,midjourney,11611,0,0.1,8,1,0,Low,Senior,0,0
+201,engineering,manager,8,chatgpt,5,36,8.5,36,36,8.5,31,chatgpt,5236,0,0,5,1,0,Low,Mid,0,0
+202,sales,designer,3,github copilot,17,57,8.1,50,57,8.3,44,github copilot,2302,0,0.2,6,1,0,Medium,Mid,0,0
+203,engineering,executive,1,none,0,58,6.9,48,58,7.7,47,none,8655,0,0.8,1,1,0,None,Junior,0,0
+204,support,manager,3,midjourney,4,57,6,48,57,6,44,midjourney,8620,0,0,4,1,0,Low,Mid,0,0
+205,engineering,manager,1,copilot,5,21,6.7,42,21,7.1,34,copilot,7116,0,0.4,8,1,0,Low,Junior,0,0
+206,marketing,analyst,14,github copilot,5,39,8.1,46,39,8.7,42,github copilot,14757,0,0.6,4,1,0,Low,Senior,0,0
+207,sales,developer,1,none,0,43,6.9,45,43,7.4,46,none,14986,0,0.5,-1,1,0,None,Junior,0,0
+208,sales,developer,3,copilot,26,35,8,37,38,8.1,33,copilot,17146,8.571428571,0.1,4,1.1,0.3,High,Mid,2000.4,0
+209,support,executive,5,midjourney,13,37,8.7,39,37,9.1,38,midjourney,14575,0,0.4,1,1,0,Medium,Mid,0,0
+210,marketing,developer,6,midjourney,20,20,6.4,44,20,7.1,43,midjourney,9708,0,0.7,1,1,0,Medium,Mid,0,0
+211,hr,designer,9,chatgpt,17,62,7.3,41,62,7.3,40,chatgpt,16871,0,0,1,1,0,Medium,Mid,0,0
+212,engineering,developer,11,chatgpt,27,67,7.3,43,67,7.5,35,chatgpt,12335,0,0.2,8,1,0,High,Senior,0,0
+213,finance,executive,2,notion ai,8,30,6.5,37,30,6.5,29,notion ai,13668,0,0,8,1,0,Low,Junior,0,0
+214,engineering,developer,12,chatgpt,37,26,6.7,42,26,6.8,36,chatgpt,2549,0,0.1,6,1,0,High,Senior,0,1
+215,engineering,designer,17,chatgpt,16,38,6.5,41,38,6.7,38,chatgpt,5923,0,0.2,3,1,0,Medium,Senior,0,0
+216,hr,analyst,7,none,0,49,8.5,48,63,9,46,none,15089,28.57142857,0.5,2,1.2,0,None,Mid,528.1,0
+217,engineering,executive,14,notion ai,3,65,7.5,49,65,7.5,42,notion ai,19992,0,0,7,1,0,Low,Senior,0,0
+218,marketing,analyst,0,midjourney,13,32,7,44,32,7.3,37,midjourney,7658,0,0.3,7,1,0,Medium,Junior,0,0
+219,marketing,analyst,2,notion ai,20,17,8.4,42,27,8.7,43,notion ai,10748,58.82352941,0.3,-1,1.4,2.9,Medium,Junior,182.7,0
+220,sales,analyst,7,notion ai,8,51,8.2,36,51,8.4,36,notion ai,7900,0,0.2,0,1,0,Low,Mid,0,0
+221,support,manager,3,chatgpt,4,24,7.3,49,26,7.3,43,chatgpt,10374,8.333333333,0,6,1.1,2.1,Low,Mid,1244.9,0
+222,finance,manager,15,github copilot,5,48,7.9,43,48,8,40,github copilot,15651,0,0.1,3,1,0,Low,Senior,0,0
+223,engineering,analyst,9,chatgpt,20,27,7.3,46,33,8,41,chatgpt,19139,22.22222222,0.7,5,1.2,1.1,Medium,Mid,861.3,0
+224,engineering,executive,8,github copilot,9,34,8.4,45,34,8.6,46,github copilot,1654,0,0.2,-1,1,0,Low,Mid,0,0
+225,hr,designer,13,midjourney,15,64,8.3,50,67,8.6,42,midjourney,4999,4.6875,0.3,8,1,0.3,Medium,Senior,1066.5,0
+226,support,designer,13,github copilot,9,60,8.2,38,61,8.8,35,github copilot,6795,1.666666667,0.6,3,1,0.2,Low,Senior,4077,0
+227,marketing,developer,9,github copilot,34,29,6.6,49,35,6.6,48,github copilot,12683,20.68965517,0,1,1.1,0.6,High,Mid,613,0
+228,finance,executive,4,github copilot,3,45,8.1,37,45,8.1,29,github copilot,13374,0,0,8,1,0,Low,Mid,0,0
+229,sales,manager,4,chatgpt,7,62,5.9,47,62,6.4,47,chatgpt,18532,0,0.5,0,1,0,Low,Mid,0,0
+230,marketing,analyst,5,github copilot,22,36,6.2,38,36,6.4,38,github copilot,6039,0,0.2,0,1,0,Medium,Mid,0,0
+231,support,developer,12,chatgpt,35,25,7.1,46,25,7.8,39,chatgpt,10137,0,0.7,7,1,0,High,Senior,0,1
+232,sales,designer,10,chatgpt,10,33,6.1,41,33,6.9,39,chatgpt,16086,0,0.8,2,1,0,Low,Mid,0,0
+233,hr,manager,14,chatgpt,5,70,7.3,48,70,7.3,46,chatgpt,3057,0,0,2,1,0,Low,Senior,0,0
+234,hr,manager,13,github copilot,5,39,8.6,49,49,8.8,44,github copilot,6092,25.64102564,0.2,5,1.2,5.1,Low,Senior,237.6,0
+235,engineering,analyst,6,midjourney,23,38,8.6,38,38,8.884,30,midjourney,16982,0,0.284,8,1,0,Medium,Mid,0,0
+236,support,designer,1,chatgpt,6,43,6.5,45,43,6.6,37,chatgpt,2700,0,0.1,8,1,0,Low,Junior,0,0
+237,finance,executive,6,github copilot,14,60,6.6,51,60,7.2,51,github copilot,14672,0,0.6,0,1,0,Medium,Mid,0,0
+238,sales,manager,5,notion ai,4,47,6.6,40,47,7.1,39,notion ai,3461,0,0.5,1,1,0,Low,Mid,0,0
+239,marketing,analyst,16,chatgpt,15,29,7.1,41,30,7.3,40,chatgpt,14707,3.448275862,0.2,1,1,0.2,Medium,Senior,4265,0
+240,support,executive,1,none,0,33,5.7,43,33,5.7,39,none,12469,0,0,4,1,0,None,Junior,0,0
+241,support,designer,2,copilot,20,18,8.4,42,18,8.4,41,copilot,3369,0,0,1,1,0,Medium,Junior,0,0
+242,hr,manager,4,github copilot,3,31,6.3,49,31,6.3,46,github copilot,17840,0,0,3,1,0,Low,Mid,0,0
+243,engineering,executive,4,notion ai,0,57,7,46,57,7.6,44,notion ai,14492,0,0.6,2,1,0,None,Mid,0,0
+244,engineering,executive,0,chatgpt,5,18,5.5,43,29,5.5,42,chatgpt,6199,61.11111111,0,1,1.4,12.2,Low,Junior,101.4,0
+245,sales,executive,7,notion ai,10,30,8.4,38,42,9,32,notion ai,4487,40,0.6,6,1.3,4,Low,Mid,112.2,0
+246,hr,manager,11,github copilot,3,53,8.2,39,55,8.6,31,github copilot,13946,3.773584906,0.4,8,1,1.3,Low,Senior,3695.7,0
+247,support,manager,3,none,0,59,8.5,51,59,9,50,none,1718,0,0.5,1,1,0,None,Mid,0,0
+248,finance,developer,12,chatgpt,17,55,8.4,51,58,8.6,47,chatgpt,5235,5.454545455,0.2,4,1,0.3,Medium,Senior,959.8,0
+249,hr,designer,14,copilot,8,52,7.1,41,65,7.5,36,copilot,11796,25,0.4,5,1.2,3.1,Low,Senior,471.8,0
+250,sales,analyst,10,notion ai,19,52,6.7,46,52,7.1,41,notion ai,5055,0,0.4,5,1,0,Medium,Mid,0,0
+251,sales,executive,9,chatgpt,0,64,8,42,73,8.5,42,chatgpt,9646,14.0625,0.5,0,1.1,0,None,Mid,685.9,0
+252,hr,developer,2,github copilot,20,17,6.7,44,20,6.9,43,github copilot,8550,17.64705882,0.2,1,1.1,0.9,Medium,Junior,484.5,0
+253,sales,analyst,13,midjourney,11,33,7.8,48,46,8,40,midjourney,13257,39.39393939,0.2,8,1.3,3.6,Medium,Senior,336.5,0
+254,hr,developer,15,none,0,54,6.3,36,62,6.7,28,none,17929,14.81481481,0.4,8,1.1,0,None,Senior,1210.2,0
+255,marketing,manager,9,github copilot,2,52,6.1,48,58,6.1,46,github copilot,7393,11.53846154,0,2,1.1,5.8,Low,Mid,640.7,0
+256,hr,executive,9,midjourney,9,55,7.6,50,56,7.8,45,midjourney,18577,1.818181818,0.2,5,1,0.2,Low,Mid,10217.4,0
+257,hr,analyst,11,none,0,37,7.7,43,37,8.5,43,none,14873,0,0.8,0,1,0,None,Senior,0,0
+258,sales,analyst,8,none,0,45,8.2,43,45,8.2,42,none,15065,0,0,1,1,0,None,Mid,0,0
+259,sales,analyst,0,chatgpt,13,50,5.9,41,50,5.9,36,chatgpt,3936,0,0,5,1,0,Medium,Junior,0,0
+260,engineering,analyst,4,midjourney,9,25,7.4,39,25,7.4,34,midjourney,9254,0,0,5,1,0,Low,Mid,0,0
+261,engineering,analyst,7,github copilot,14,28,6.4,38,31,6.8,30,github copilot,11177,10.71428571,0.4,8,1.1,0.8,Medium,Mid,1043.2,0
+262,marketing,developer,10,none,0,59,6.3,46,59,6.3,45,none,6395,0,0,1,1,0,None,Mid,0,0
+263,engineering,executive,11,copilot,1,67,7.3,38,67,7.7,39,copilot,17109,0,0.4,-1,1,0,Low,Senior,0,0
+264,hr,manager,0,chatgpt,6,53,6,41,55,6,40,chatgpt,16136,3.773584906,0,1,1,0.6,Low,Junior,4276,0
+265,sales,manager,10,midjourney,5,54,6.7,48,54,6.7,45,midjourney,7522,0,0,3,1,0,Low,Mid,0,0
+266,engineering,manager,4,github copilot,9,34,7.3,43,44,7.3,38,github copilot,9651,29.41176471,0,5,1.2,3.3,Low,Mid,328.1,0
+267,engineering,manager,14,none,0,60,7,42,60,7.1,40,none,6100,0,0.1,2,1,0,None,Senior,0,0
+268,marketing,developer,4,none,0,54,6,46,56,6.8,47,none,8496,3.703703704,0.8,-1,1.1,0,None,Mid,2293.9,0
+269,support,designer,11,notion ai,14,41,6.3,36,41,6.3,32,notion ai,9507,0,0,4,1,0,Medium,Senior,0,0
+270,marketing,executive,4,chatgpt,8,61,6.3,46,68,6.5,46,chatgpt,13446,11.47540984,0.2,0,1.1,1.4,Low,Mid,1171.7,0
+271,hr,analyst,16,notion ai,14,55,7.4,51,55,7.4,50,notion ai,5142,0,0,1,1,0,Medium,Senior,0,0
+272,sales,designer,16,chatgpt,12,33,8.2,41,35,8.3,39,chatgpt,11812,6.060606061,0.1,2,1,0.5,Medium,Senior,1949,0
+273,marketing,manager,11,chatgpt,3,50,6.9,42,50,7.7,38,chatgpt,8179,0,0.8,4,1,0,Low,Senior,0,0
+274,engineering,designer,10,none,0,34,7,47,34,7.7,43,none,8708,0,0.7,4,1,0,None,Mid,0,0
+275,sales,executive,14,chatgpt,5,53,7.2,42,53,7.2,37,chatgpt,19089,0,0,5,1,0,Low,Senior,0,0
+276,sales,analyst,5,github copilot,20,24,7.7,44,31,8,41,github copilot,11216,29.16666667,0.3,3,1.2,1.5,Medium,Mid,384.5,0
+277,engineering,analyst,11,none,0,51,7.4,46,64,9.1,41,none,17953,25.49019608,1.7,5,1.2,0,None,Senior,704.3,0
+278,marketing,executive,17,github copilot,2,44,8.6,46,47,8.6,46,github copilot,3944,6.818181818,0,0,1,3.4,Low,Senior,578.5,0
+279,engineering,executive,13,chatgpt,0,40,7.3,45,43,8.2,46,chatgpt,11257,7.5,0.9,-1,1.1,0,None,Senior,1500.9,0
+280,support,manager,1,none,0,37,7,40,37,7.7,32,none,14934,0,0.7,8,1,0,None,Junior,0,0
+281,sales,analyst,8,chatgpt,16,51,8,36,51,8.8,30,chatgpt,1560,0,0.8,6,1,0,Medium,Mid,0,0
+282,finance,designer,4,midjourney,17,20,7.4,37,20,8.2,38,midjourney,19211,0,0.8,-1,1,0,Medium,Mid,0,0
+283,finance,developer,0,none,0,35,6.1,50,35,6.7,50,none,3920,0,0.6,0,1,0,None,Junior,0,0
+284,hr,developer,2,none,0,41,6.2,39,50,6.46675,31,none,801,21.95121951,0.26675,8,1.2,0,None,Junior,36.5,0
+285,engineering,executive,5,notion ai,10,54,6.6,40,66,6.7,36,notion ai,12968,22.22222222,0.1,4,1.2,2.2,Low,Mid,583.6,0
+286,engineering,manager,4,github copilot,3,59,8.4,44,59,8.4,45,github copilot,17490,0,0,-1,1,0,Low,Mid,0,0
+287,hr,developer,4,chatgpt,13,54,7.3,46,56,7.3,38,chatgpt,1199,3.703703704,0,8,1,0.3,Medium,Mid,323.7,0
+288,hr,analyst,0,none,0,36,7.7,50,36,8.2,49,none,690,0,0.5,1,1,0,None,Junior,0,0
+289,hr,executive,16,none,0,68,7.3,36,68,7.9,31,none,10992,0,0.6,5,1,0,None,Senior,0,0
+290,sales,designer,13,copilot,13,36,7.4,38,37,8,32,copilot,17864,2.777777778,0.6,6,1,0.2,Medium,Senior,6431,0
+291,support,executive,11,chatgpt,0,64,6.4,51,64,7.1,49,chatgpt,3475,0,0.7,2,1,0,None,Senior,0,0
+292,engineering,designer,9,chatgpt,23,34,6.5,40,44,7.2,39,chatgpt,6602,29.41176471,0.7,1,1.2,1.3,Medium,Mid,224.5,0
+293,sales,executive,17,chatgpt,0,38,8.8,51,38,9.6,52,chatgpt,18068,0,0.8,-1,1,0,None,Senior,0,0
+294,hr,executive,10,midjourney,4,38,7.8,51,38,7.8,44,midjourney,2316,0,0,7,1,0,Low,Mid,0,0
+295,engineering,executive,1,github copilot,14,22,6.6,38,22,7.1,30,github copilot,1069,0,0.5,8,1,0,Medium,Junior,0,0
+296,sales,designer,17,none,0,67,8.8,39,69,9.1,35,none,5942,2.985074627,0.3,4,1,0,None,Senior,1990.6,0
+297,support,designer,10,midjourney,7,58,6.5,50,60,6.5,46,midjourney,2395,3.448275862,0,4,1,0.5,Low,Mid,694.6,0
+298,sales,executive,14,chatgpt,0,70,9.1,49,70,9.9,42,chatgpt,19617,0,0.8,7,1,0,None,Senior,0,0
+299,support,developer,10,notion ai,12,24,7,38,24,7.041333333,39,notion ai,4363,0,0.041333333,-1,1,0,Medium,Mid,0,0
+300,hr,manager,8,github copilot,2,57,7.4,39,57,7.4,35,github copilot,13413,0,0,4,1,0,Low,Mid,0,0
+301,support,manager,11,notion ai,8,52,7,49,52,7.307,46,notion ai,7955,0,0.307,3,1,0,Low,Senior,0,0
+302,engineering,manager,5,midjourney,4,30,6.1,50,40,6.6,46,midjourney,4514,33.33333333,0.5,4,1.3,8.3,Low,Mid,135.4,0
+303,hr,designer,12,none,0,33,6.4,51,33,6.8,45,none,11593,0,0.4,6,1,0,None,Senior,0,0
+304,engineering,designer,15,none,0,70,8.2,48,70,8.9,45,none,18570,0,0.7,3,1,0,None,Senior,0,0
+305,finance,developer,17,chatgpt,35,38,9,48,38,9,48,chatgpt,3509,0,0,0,1,0,High,Senior,0,1
+306,marketing,manager,9,chatgpt,7,36,8.3,50,36,8.3,50,chatgpt,17038,0,0,0,1,0,Low,Mid,0,0
+307,support,manager,7,midjourney,2,35,6.3,50,38,6.3,42,midjourney,11229,8.571428571,0,8,1.1,4.3,Low,Mid,1310,0
+308,marketing,executive,17,chatgpt,10,44,8,36,57,8,33,chatgpt,1909,29.54545455,0,3,1.2,3,Low,Senior,64.6,0
+309,marketing,designer,0,github copilot,24,40,5.8,47,45,5.8,46,github copilot,12749,12.5,0,1,1.1,0.5,Medium,Junior,1019.9,0
+310,support,manager,7,chatgpt,6,21,6,43,21,6.7,35,chatgpt,1284,0,0.7,8,1,0,Low,Mid,0,0
+311,hr,developer,5,notion ai,29,30,7.7,39,30,7.8,38,notion ai,8596,0,0.1,1,1,0,High,Mid,0,0
+312,finance,developer,4,chatgpt,30,43,7.3,42,43,7.5,36,chatgpt,8060,0,0.2,6,1,0,High,Mid,0,0
+313,engineering,manager,8,notion ai,4,48,6.4,37,48,6.4,32,notion ai,13033,0,0,5,1,0,Low,Mid,0,0
+314,sales,designer,14,none,0,43,6.3,37,43,6.3,38,none,7843,0,0,-1,1,0,None,Senior,0,0
+315,engineering,developer,9,chatgpt,27,46,8.5,41,46,9.1,38,chatgpt,7706,0,0.6,3,1,0,High,Mid,0,0
+316,sales,executive,0,chatgpt,1,52,5.6,49,53,6,42,chatgpt,6301,1.923076923,0.4,7,1,1.9,Low,Junior,3276.5,0
+317,engineering,developer,10,github copilot,10,25,7.3,37,28,7.8,35,github copilot,19690,12,0.5,2,1.1,1.2,Low,Mid,1640.8,0
+318,support,analyst,9,none,0,59,7.5,50,61,7.7,51,none,17421,3.389830508,0.2,-1,1,0,None,Mid,5139.2,0
+319,finance,analyst,17,chatgpt,22,30,6.7,50,43,6.7,44,chatgpt,6486,43.33333333,0,6,1.3,2,Medium,Senior,149.7,0
+320,sales,designer,17,github copilot,5,57,6.9,41,57,7.1,38,github copilot,18725,0,0.2,3,1,0,Low,Senior,0,0
+321,hr,manager,16,chatgpt,3,27,7.4,46,27,7.5,46,chatgpt,11147,0,0.1,0,1,0,Low,Senior,0,0
+322,engineering,designer,7,midjourney,17,49,8.1,50,49,8.7,51,midjourney,9216,0,0.6,-1,1,0,Medium,Mid,0,0
+323,engineering,designer,14,github copilot,24,70,7.7,37,70,8.06,36,github copilot,19834,0,0.36,1,1,0,Medium,Senior,0,0
+324,sales,designer,7,midjourney,24,51,7.8,39,51,8.2,32,midjourney,12823,0,0.4,7,1,0,Medium,Mid,0,0
+325,hr,designer,16,none,0,54,9.3,42,54,9.3,43,none,5280,0,0,-1,1,0,None,Senior,0,0
+326,hr,executive,11,chatgpt,7,43,8.4,43,48,8.9,41,chatgpt,2868,11.62790698,0.5,2,1.1,1.7,Low,Senior,246.6,0
+327,support,executive,7,none,0,32,7.2,50,32,7.9,44,none,12539,0,0.7,6,1,0,None,Mid,0,0
+328,support,developer,13,chatgpt,36,51,7.5,38,53,7.9,32,chatgpt,7155,3.921568627,0.4,6,1,0.1,High,Senior,1824.5,1
+329,support,analyst,3,none,0,52,7.5,49,52,7.8,41,none,8673,0,0.3,8,1,0,None,Mid,0,0
+330,support,designer,0,notion ai,15,21,7.5,50,21,8.3,44,notion ai,4995,0,0.8,6,1,0,Medium,Junior,0,0
+331,support,developer,0,none,0,36,7,48,36,7.5112,40,none,11393,0,0.5112,8,1,0,None,Junior,0,0
+332,support,analyst,15,chatgpt,13,36,8.2,44,42,8.2,38,chatgpt,13903,16.66666667,0,6,1.1,1.3,Medium,Senior,834.2,0
+333,finance,manager,13,chatgpt,2,63,6.2,37,64,6.2,35,chatgpt,13621,1.587301587,0,2,1,0.8,Low,Senior,8581.2,0
+334,hr,executive,15,github copilot,2,41,7.5,43,41,8,37,github copilot,11466,0,0.5,6,1,0,Low,Senior,0,0
+335,support,analyst,4,github copilot,5,32,6.5,43,32,7,36,github copilot,1353,0,0.5,7,1,0,Low,Mid,0,0
+336,hr,manager,8,chatgpt,2,24,6.3,51,24,6.3,46,chatgpt,17458,0,0,5,1,0,Low,Mid,0,0
+337,hr,analyst,1,github copilot,6,46,5.8,48,59,5.9,48,github copilot,18032,28.26086957,0.1,0,1.2,4.7,Low,Junior,638.1,0
+338,marketing,executive,17,chatgpt,10,50,8.2,51,59,9,44,chatgpt,10407,18,0.8,7,1.2,1.8,Low,Senior,578.2,0
+339,finance,executive,5,github copilot,6,24,7.3,51,24,7.3,45,github copilot,5277,0,0,6,1,0,Low,Mid,0,0
+340,support,developer,8,none,0,44,6.7,49,44,6.8,46,none,15838,0,0.1,3,1,0,None,Mid,0,0
+341,engineering,designer,0,github copilot,8,34,6.9,39,34,6.9,38,github copilot,2991,0,0,1,1,0,Low,Junior,0,0
+342,sales,analyst,8,chatgpt,9,57,7.4,36,57,8.10172619,31,chatgpt,15828,0,0.70172619,5,1,0,Low,Mid,0,0
+343,engineering,analyst,15,github copilot,15,46,6.8,48,58,6.8,48,github copilot,15099,26.08695652,0,0,1.2,1.7,Medium,Senior,578.8,0
+344,finance,manager,12,chatgpt,9,35,8.1,36,35,8.5,35,chatgpt,3551,0,0.4,1,1,0,Low,Senior,0,0
+345,sales,executive,8,none,0,53,8.2,37,53,8.2,30,none,16479,0,0,7,1,0,None,Mid,0,0
+346,finance,analyst,12,chatgpt,23,51,8.5,49,51,8.9,47,chatgpt,16888,0,0.4,2,1,0,Medium,Senior,0,0
+347,hr,executive,8,midjourney,0,28,7.7,50,35,8.3,48,midjourney,1376,25,0.6,2,1.2,0,None,Mid,55,0
+348,sales,analyst,10,none,0,23,7.5,47,23,7.6,46,none,4642,0,0.1,1,1,0,None,Mid,0,0
+349,hr,developer,3,none,0,53,5.8,49,53,6.1,46,none,15702,0,0.3,3,1,0,None,Mid,0,0
+350,engineering,designer,1,notion ai,16,36,6.4,44,36,6.5,43,notion ai,7466,0,0.1,1,1,0,Medium,Junior,0,0
+351,engineering,analyst,5,none,0,24,6,48,36,6,41,none,7579,50,0,7,1.3,0,None,Mid,151.6,0
+352,sales,executive,13,none,0,45,9,37,45,9.6,36,none,8487,0,0.6,1,1,0,None,Senior,0,0
+353,sales,developer,3,notion ai,35,48,6.1,37,48,6.1,37,notion ai,7299,0,0,0,1,0,High,Mid,0,1
+354,support,analyst,5,notion ai,23,53,6.2,41,53,6.7,38,notion ai,4965,0,0.5,3,1,0,Medium,Mid,0,0
+355,finance,manager,5,notion ai,4,33,8.4,42,33,8.4,38,notion ai,17519,0,0,4,1,0,Low,Mid,0,0
+356,support,designer,1,copilot,17,19,8.4,48,19,8.4,49,copilot,13917,0,0,-1,1,0,Medium,Junior,0,0
+357,finance,analyst,17,notion ai,11,33,7.4,42,42,8.7,38,notion ai,18577,27.27272727,1.3,4,1.2,2.5,Medium,Senior,681.2,0
+358,support,developer,12,github copilot,24,48,6.1,50,48,6.4,42,github copilot,8811,0,0.3,8,1,0,Medium,Senior,0,0
+359,hr,manager,8,chatgpt,8,60,5.9,51,60,6.1,50,chatgpt,17714,0,0.2,1,1,0,Low,Mid,0,0
+360,sales,developer,12,chatgpt,16,52,7.2,48,52,7.7,46,chatgpt,14598,0,0.5,2,1,0,Medium,Senior,0,0
+361,engineering,developer,10,chatgpt,35,29,6.4,44,29,6.4,40,chatgpt,5677,0,0,4,1,0,High,Mid,0,1
+362,finance,manager,0,chatgpt,9,54,5.6,41,62,5.6,35,chatgpt,14762,14.81481481,0,6,1.1,1.6,Low,Junior,996.4,0
+363,finance,developer,9,chatgpt,14,31,7.2,49,31,7.8,42,chatgpt,8808,0,0.6,7,1,0,Medium,Mid,0,0
+364,engineering,manager,14,notion ai,6,63,9,43,63,9.6,39,notion ai,6449,0,0.6,4,1,0,Low,Senior,0,0
+365,support,analyst,0,chatgpt,18,32,6.5,46,32,6.5,41,chatgpt,19722,0,0,5,1,0,Medium,Junior,0,0
+366,finance,manager,11,none,0,24,8,41,24,8.4,38,none,1650,0,0.4,3,1,0,None,Senior,0,0
+367,hr,manager,6,chatgpt,5,26,7.8,37,26,7.9,30,chatgpt,2431,0,0.1,7,1,0,Low,Mid,0,0
+368,sales,designer,14,chatgpt,14,36,7,36,36,7.6,34,chatgpt,9704,0,0.6,2,1,0,Medium,Senior,0,0
+369,engineering,manager,0,midjourney,5,47,7.5,40,47,8.2,32,midjourney,18548,0,0.7,8,1,0,Low,Junior,0,0
+370,sales,manager,16,notion ai,8,64,6.9,49,64,7.5,45,notion ai,1581,0,0.6,4,1,0,Low,Senior,0,0
+371,finance,analyst,16,chatgpt,22,53,6.7,44,56,7.3,41,chatgpt,17396,5.660377358,0.6,3,1.1,0.3,Medium,Senior,3073.3,0
+372,finance,designer,2,none,0,35,7.7,43,36,7.7,44,none,13907,2.857142857,0,-1,1,0,None,Junior,4867.4,0
+373,engineering,executive,11,none,0,34,6.4,49,41,7,46,none,8305,20.58823529,0.6,3,1.2,0,None,Senior,403.4,0
+374,hr,analyst,5,github copilot,24,61,8.7,48,61,9,45,github copilot,5737,0,0.3,3,1,0,Medium,Mid,0,0
+375,marketing,analyst,10,github copilot,17,53,6.6,39,53,6.6,32,github copilot,17443,0,0,7,1,0,Medium,Mid,0,0
+376,engineering,executive,2,none,0,42,7.4,40,44,7.6,41,none,13275,4.761904762,0.2,-1,1,0,None,Junior,2787.8,0
+377,marketing,manager,7,notion ai,6,51,7.1,48,51,7.8,45,notion ai,16744,0,0.7,3,1,0,Low,Mid,0,0
+378,support,developer,13,copilot,17,34,6.5,40,34,7.2,35,copilot,13684,0,0.7,5,1,0,Medium,Senior,0,0
+379,marketing,designer,13,none,0,27,6.2,41,28,6.2,37,none,3843,3.703703704,0,4,1,0,None,Senior,1037.6,0
+380,hr,developer,9,chatgpt,18,66,7.8,38,68,8.3,34,chatgpt,14000,3.03030303,0.5,4,1,0.2,Medium,Mid,4620,0
+381,support,executive,1,github copilot,13,41,8,40,48,8.6,35,github copilot,10162,17.07317073,0.6,5,1.1,1.3,Medium,Junior,595.2,0
+382,marketing,analyst,13,chatgpt,23,59,8.7,51,59,8.7,47,chatgpt,17464,0,0,4,1,0,Medium,Senior,0,0
+383,support,analyst,8,midjourney,20,51,7.3,37,51,7.5,34,midjourney,15625,0,0.2,3,1,0,Medium,Mid,0,0
+384,marketing,designer,2,notion ai,11,30,7.4,45,30,7.4,37,notion ai,8630,0,0,8,1,0,Medium,Junior,0,0
+385,hr,analyst,8.5,notion ai,18,35,7.9,51,35,8.1,48,notion ai,2179,0,0.2,3,1,0,Medium,Mid,0,0
+386,marketing,analyst,15,chatgpt,18,39,8.4,36,39,8.4,29,chatgpt,4006,0,0,7,1,0,Medium,Senior,0,0
+387,marketing,designer,1,chatgpt,8,49,7,46,52,7.5,40,chatgpt,13784,6.12244898,0.5,6,1.1,0.8,Low,Junior,2251.4,0
+388,marketing,designer,5,copilot,19,29,7.7,36,32,8.4,28,copilot,7753,10.34482759,0.7,8,1.1,0.5,Medium,Mid,749.5,0
+389,engineering,executive,11,midjourney,0,43,8.5,51,50,8.9,49,midjourney,19628,16.27906977,0.4,2,1.1,0,None,Senior,1205.7,0
+390,engineering,analyst,4,copilot,9,28,6.9,45,30,7.5,43,copilot,9935,7.142857143,0.6,2,1.1,0.8,Low,Mid,1390.9,0
+391,engineering,analyst,1,chatgpt,5,44,8,42,44,8.1,34,chatgpt,11810,0,0.1,8,1,0,Low,Junior,0,0
+392,hr,executive,15,none,0,61,8,37,70,8,34,none,13796,14.75409836,0,3,1.1,0,None,Senior,935.1,0
+393,support,manager,4,chatgpt,4,39,6.2,39,39,6.6,38,chatgpt,19025,0,0.4,1,1,0,Low,Mid,0,0
+394,finance,manager,14,none,0,63,6.3,40,63,6.4,34,none,13745,0,0.1,6,1,0,None,Senior,0,0
+395,marketing,manager,11,chatgpt,8,53,7.1,42,63,7.7,37,chatgpt,11651,18.86792453,0.6,5,1.2,2.4,Low,Senior,617.5,0
+396,marketing,executive,3,notion ai,5,30,7.3,37,30,7.3,34,notion ai,10957,0,0,3,1,0,Low,Mid,0,0
+397,hr,analyst,14,chatgpt,8,49,8.7,49,61,8.9,41,chatgpt,2979,24.48979592,0.2,8,1.2,3.1,Low,Senior,121.6,0
+398,marketing,executive,10,none,0,54,6.4,41,56,6.5,40,none,4952,3.703703704,0.1,1,1,0,None,Mid,1337,0
+399,engineering,executive,15,github copilot,0,62,8.7,36,62,9.4,33,github copilot,6381,0,0.7,3,1,0,None,Senior,0,0
+400,finance,manager,5,chatgpt,6,50,8.3,42,58,8.3,41,chatgpt,14569,16,0,1,1.1,2.7,Low,Mid,910.6,0
+401,sales,developer,13,github copilot,33,39,6.6,44,39,6.6,36,github copilot,3349,0,0,8,1,0,High,Senior,0,1
+402,marketing,analyst,17,chatgpt,14,70,8.9,40,71,8.9,37,chatgpt,7890,1.428571429,0,3,1,0.1,Medium,Senior,5523,0
+403,engineering,manager,11,chatgpt,5,57,9,40,58,9.53,41,chatgpt,12422,1.754385965,0.53,-1,1,0.4,Low,Senior,7080.5,0
+404,sales,developer,10,none,0,25,8.2,39,36,8.2,35,none,2989,44,0,4,1.3,0,None,Mid,67.9,0
+405,finance,developer,12,github copilot,12,39,8.5,51,52,8.5,43,github copilot,10323,33.33333333,0,8,1.2,2.8,Medium,Senior,309.7,0
+406,sales,designer,10,midjourney,6,27,7.4,51,27,8.8,49,midjourney,9707,0,1.4,2,1.1,0,Low,Mid,0,0
+407,engineering,analyst,15,notion ai,21,47,8.1,38,47,8.6,36,notion ai,10040,0,0.5,2,1,0,Medium,Senior,0,0
+408,support,developer,14,notion ai,32,35,7.1,44,47,7.1,38,notion ai,16864,34.28571429,0,6,1.2,1.1,High,Senior,491.9,0
+409,support,manager,14,chatgpt,6,44,8.7,40,47,8.8,40,chatgpt,5111,6.818181818,0.1,0,1.1,1.1,Low,Senior,749.6,0
+410,sales,designer,3,chatgpt,24,41,7.5,43,43,7.5,41,chatgpt,19723,4.87804878,0,2,1,0.2,Medium,Mid,4043.2,0
+411,hr,analyst,10,midjourney,17,26,7.7,44,26,8,44,midjourney,6378,0,0.3,0,1,0,Medium,Mid,0,0
+412,sales,executive,14,none,0,54,7,40,54,7.5,41,none,16847,0,0.5,-1,1,0,None,Senior,0,0
+413,marketing,manager,3,chatgpt,6,35,7.9,45,37,8.2,37,chatgpt,1351,5.714285714,0.3,8,1.1,1,Low,Mid,236.4,0
+414,marketing,developer,9,chatgpt,39,66,6.3,44,67,7,43,chatgpt,18571,1.515151515,0.7,1,1,0,High,Mid,12256.9,1
+415,support,developer,1,github copilot,30,16,8.3,37,16,9,31,github copilot,7333,0,0.7,6,1,0,High,Junior,0,0
+416,hr,manager,13,none,0,34,7.1,44,44,7.2,40,none,12438,29.41176471,0.1,4,1.2,0,None,Senior,422.9,0
+417,engineering,developer,3,chatgpt,39,59,6,46,59,6.6,41,chatgpt,2927,0,0.6,5,1,0,High,Mid,0,1
+418,marketing,designer,15,github copilot,13,51,7.6,39,51,8.1,39,github copilot,4500,0,0.5,0,1,0,Medium,Senior,0,0
+419,support,analyst,13,none,0,44,6.3,41,44,7,37,none,5552,0,0.7,4,1,0,None,Senior,0,0
+420,finance,designer,14,chatgpt,10,44,8.3,51,44,8.5,45,chatgpt,3238,0,0.2,6,1,0,Low,Senior,0,0
+421,support,developer,2,chatgpt,14,38,8.3,41,38,8.6,35,chatgpt,5887,0,0.3,6,1,0,Medium,Junior,0,0
+422,marketing,executive,7,notion ai,7,43,8.4,41,43,8.6,39,notion ai,8502,0,0.2,2,1,0,Low,Mid,0,0
+423,marketing,analyst,15,none,0,37,6.6,37,37,7.2,33,none,6036,0,0.6,4,1,0,None,Senior,0,0
+424,support,analyst,9,chatgpt,12,55,6.3,42,63,6.3,39,chatgpt,13979,14.54545455,0,3,1.1,1.2,Medium,Mid,961.1,0
+425,engineering,manager,3,github copilot,8,44,8.1,48,45,8.1,41,github copilot,4413,2.272727273,0,7,1,0.3,Low,Mid,1941.7,0
+426,sales,manager,8,github copilot,8,32,7.3,41,32,9.2,35,github copilot,17950,0,1.9,6,1.1,0,Low,Mid,0,0
+427,marketing,executive,1,github copilot,3,19,6.9,46,19,6.9,46,github copilot,11136,0,0,0,1,0,Low,Junior,0,0
+428,support,analyst,16,notion ai,24,47,7.8,49,54,8.1,44,notion ai,6226,14.89361702,0.3,5,1.1,0.6,Medium,Senior,418,0
+429,support,executive,12,github copilot,0,35,7.1,36,35,7.1,31,github copilot,3873,0,0,5,1,0,None,Senior,0,0
+430,hr,manager,3,github copilot,9,20,8.3,37,20,8.4,38,github copilot,12661,0,0.1,-1,1,0,Low,Mid,0,0
+431,sales,manager,10,github copilot,4,64,7.9,42,64,8.182,43,github copilot,2582,0,0.282,-1,1,0,Low,Mid,0,0
+432,finance,analyst,6,notion ai,19,38,7.4,36,38,7.4,34,notion ai,16781,0,0,2,1,0,Medium,Mid,0,0
+433,engineering,designer,11,copilot,8,60,6.9,50,61,7.4,47,copilot,15805,1.666666667,0.5,3,1,0.2,Low,Senior,9483,0
+434,finance,developer,9,none,0,46,8.6,36,46,8.6,34,none,10317,0,0,2,1,0,None,Mid,0,0
+435,sales,manager,6,chatgpt,5,32,5.8,36,45,5.8,31,chatgpt,11761,40.625,0,5,1.3,8.1,Low,Mid,289.5,0
+436,sales,manager,12,none,0,34,7.1,43,43,7.7,42,none,917,26.47058824,0.6,1,1.2,0,None,Senior,34.6,0
+437,sales,designer,6,none,0,50,7.5,39,51,8,34,none,9308,2,0.5,5,1,0,None,Mid,4654,0
+438,finance,designer,16,chatgpt,16,37,6.7,39,48,6.819,33,chatgpt,3767,29.72972973,0.119,6,1.2,1.9,Medium,Senior,126.7,0
+439,sales,executive,9,github copilot,3,39,6.2,48,39,6.9,44,github copilot,17709,0,0.7,4,1,0,Low,Mid,0,0
+440,support,executive,8,github copilot,1,48,8.4,37,50,9.1,33,github copilot,6245,4.166666667,0.7,4,1.1,4.2,Low,Mid,1498.8,0
+441,finance,developer,3,chatgpt,24,34,8.3,46,37,9.1,40,chatgpt,11838,8.823529412,0.8,6,1.1,0.4,Medium,Mid,1341.6,0
+442,sales,developer,3,github copilot,18,39,8.1,46,40,8.3,40,github copilot,912,2.564102564,0.2,6,1,0.1,Medium,Mid,355.7,0
+443,support,analyst,6,chatgpt,9,29,8.5,46,36,8.5,41,chatgpt,8043,24.13793103,0,5,1.2,2.7,Low,Mid,333.2,0
+444,hr,executive,0,chatgpt,10,35,7.2,51,35,7.6,47,chatgpt,8087,0,0.4,4,1,0,Low,Junior,0,0
+445,sales,manager,11,none,0,66,8.5,36,66,9,32,none,1228,0,0.5,4,1,0,None,Senior,0,0
+446,finance,executive,12,chatgpt,2,28,7.3,47,30,7.3,39,chatgpt,12157,7.142857143,0,8,1,3.6,Low,Senior,1702,0
+447,marketing,manager,9,none,0,44,7.9,45,44,8.5,41,none,6488,0,0.6,4,1,0,None,Mid,0,0
+448,sales,designer,14,copilot,20,66,9.2,44,66,9.2,38,copilot,19388,0,0,6,1,0,Medium,Senior,0,0
+449,marketing,executive,12,none,0,48,6.8,42,48,7,43,none,3467,0,0.2,-1,1,0,None,Senior,0,0
+450,support,designer,8,notion ai,23,61,7.1,39,61,7.2,36,notion ai,15027,0,0.1,3,1,0,Medium,Mid,0,0
+451,hr,developer,8,chatgpt,23,30,7.3,47,42,7.8,46,chatgpt,19670,40,0.5,1,1.3,1.7,Medium,Mid,491.8,0
+452,engineering,developer,14,notion ai,34,47,6.6,41,53,6.6,35,notion ai,16548,12.76595745,0,6,1.1,0.4,High,Senior,1296.3,0
+453,hr,analyst,9,chatgpt,20,40,6.2,49,40,6.8,45,chatgpt,18006,0,0.6,4,1,0,Medium,Mid,0,0
+454,sales,executive,9,github copilot,12,22,8.4,51,27,8.8,51,github copilot,18455,22.72727273,0.4,0,1.2,1.9,Medium,Mid,812,0
+455,marketing,designer,7,none,0,26,8.8,37,26,9.4,32,none,5573,0,0.6,5,1,0,None,Mid,0,0
+456,marketing,manager,15,chatgpt,7,30,7.5,42,30,7.614,37,chatgpt,5604,0,0.114,5,1,0,Low,Senior,0,0
+457,finance,developer,16,github copilot,13,27,6.6,37,27,7,34,github copilot,2643,0,0.4,3,1,0,Medium,Senior,0,0
+458,marketing,developer,4,midjourney,16,32,5.9,45,33,6.7,39,midjourney,7857,3.125,0.8,6,1.1,0.2,Medium,Mid,2514.2,0
+459,finance,manager,3,none,0,56,8.3,43,59,8.3,40,none,12543,5.357142857,0,3,1,0,None,Mid,2341.4,0
+460,support,designer,17,notion ai,20,39,7.7,43,39,7.8,44,notion ai,3940,0,0.1,-1,1,0,Medium,Senior,0,0
+461,engineering,designer,3,chatgpt,12,38,6.6,36,38,6.6,29,chatgpt,6144,0,0,7,1,0,Medium,Mid,0,0
+462,sales,executive,6,notion ai,14,40,7.2,48,40,7.2,46,notion ai,11018,0,0,2,1,0,Medium,Mid,0,0
+463,finance,executive,9,chatgpt,13,38,6.9,43,40,7.5,43,chatgpt,15052,5.263157895,0.6,0,1.1,0.4,Medium,Mid,2859.9,0
+464,engineering,analyst,17,midjourney,14,56,7.8,37,56,7.8,35,midjourney,3414,0,0,2,1,0,Medium,Senior,0,0
+465,marketing,developer,3,none,0,30,8.2,41,30,8.5,34,none,14084,0,0.3,7,1,0,None,Mid,0,0
+466,marketing,executive,9,midjourney,7,41,7.7,48,41,8,48,midjourney,12644,0,0.3,0,1,0,Low,Mid,0,0
+467,engineering,designer,0,none,0,47,7.6,36,49,7.9,34,none,14897,4.255319149,0.3,2,1,0,None,Junior,3500.8,0
+468,marketing,manager,17,chatgpt,9,70,7.4,40,70,7.6,40,chatgpt,9287,0,0.2,0,1,0,Low,Senior,0,0
+469,support,designer,4,midjourney,6,32,7.9,46,35,8.5,43,midjourney,14691,9.375,0.6,3,1.1,1.6,Low,Mid,1567,0
+470,support,developer,14,none,0,37,8.2,42,51,8.2,41,none,1228,37.83783784,0,1,1.3,0,None,Senior,32.5,0
+471,engineering,designer,16,chatgpt,13,66,6.7,48,66,6.7,40,chatgpt,18249,0,0,8,1,0,Medium,Senior,0,0
+472,finance,analyst,2,none,0,35,7.3,45,35,7.7,45,none,1198,0,0.4,0,1,0,None,Junior,0,0
+473,finance,developer,11,chatgpt,26,52,6.8,36,52,7.3,29,chatgpt,7686,0,0.5,7,1,0,High,Senior,0,0
+474,engineering,manager,1,notion ai,4,52,8,50,66,8.1,47,notion ai,15012,26.92307692,0.1,3,1.2,6.7,Low,Junior,557.6,0
+475,finance,analyst,0,none,0,17,6.8,37,17,7.5,29,none,14423,0,0.7,8,1,0,None,Junior,0,0
+476,finance,developer,16,notion ai,19,54,9.3,42,54,9.5,39,notion ai,17279,0,0.2,3,1,0,Medium,Senior,0,0
+477,support,manager,15,chatgpt,7,52,6.5,41,57,6.6,42,chatgpt,7900,9.615384615,0.1,-1,1.1,1.4,Low,Senior,821.6,0
+478,finance,analyst,4,notion ai,21,47,8,38,47,8,34,notion ai,4671,0,0,4,1,0,Medium,Mid,0,0
+479,hr,analyst,14,copilot,8,38,8.2,49,38,8.5,44,copilot,4860,0,0.3,5,1,0,Low,Senior,0,0
+480,sales,developer,2,none,0,28,7.9,45,28,8.4,46,none,3002,0,0.5,-1,1,0,None,Junior,0,0
+481,marketing,executive,6,github copilot,13,20,6.7,37,20,6.7,30,github copilot,17601,0,0,7,1,0,Medium,Mid,0,0
+482,hr,analyst,10,github copilot,24,59,7.5,45,59,7.5,39,github copilot,19666,0,0,6,1,0,Medium,Mid,0,0
+483,finance,analyst,9,midjourney,19,59,8.3,39,59,8.9,33,midjourney,5986,0,0.6,6,1,0,Medium,Mid,0,0
+484,support,manager,8,github copilot,2,22,6.6,38,22,6.7,33,github copilot,8835,0,0.1,5,1,0,Low,Mid,0,0
+485,engineering,designer,13,notion ai,9,60,6.8,42,62,7.249,39,notion ai,4991,3.333333333,0.449,3,1,0.4,Low,Senior,1497.3,0
+486,finance,developer,12,notion ai,15,49,7.2,43,50,8.2,42,notion ai,11630,2.040816327,1,1,1.1,0.1,Medium,Senior,5698.7,0
+487,support,developer,1,none,0,25,7.1,37,25,7.50565,30,none,8151,0,0.40565,7,1,0,None,Junior,0,0
+488,sales,executive,2,notion ai,14,23,6.4,45,23,7.1,40,notion ai,1667,0,0.7,5,1,0,Medium,Junior,0,0
+489,finance,executive,6,copilot,0,62,6.7,42,71,6.7,34,copilot,1562,14.51612903,0,8,1.1,0,None,Mid,107.6,0
+490,engineering,developer,17,chatgpt,34,67,7.2,43,67,7.7,35,chatgpt,19040,0,0.5,8,1,0,High,Senior,0,1
+491,support,executive,2,chatgpt,1,58,7.9,41,65,8.1,35,chatgpt,11674,12.06896552,0.2,6,1.1,12.1,Low,Junior,967.3,0
+492,support,manager,9,chatgpt,2,43,7.9,41,43,8.6,37,chatgpt,5229,0,0.7,4,1,0,Low,Mid,0,0
+493,support,developer,6,chatgpt,18,38,8.3,45,38,8.3,42,chatgpt,9848,0,0,3,1,0,Medium,Mid,0,0
+494,sales,executive,8,notion ai,0,28,8.8,36,28,9.2,30,notion ai,5834,0,0.4,6,1,0,None,Mid,0,0
+495,finance,developer,16,midjourney,17,55,7.7,39,55,8,38,midjourney,9424,0,0.3,1,1,0,Medium,Senior,0,0
+496,sales,designer,10,copilot,19,62,6.2,49,62,6.4,44,copilot,4830,0,0.2,5,1,0,Medium,Mid,0,0
+497,marketing,analyst,6,none,0,44,5.9,36,44,6.1,36,none,7301,0,0.2,0,1,0,None,Mid,0,0
+498,marketing,developer,13,none,0,54,7,39,63,7.5,38,none,5346,16.66666667,0.5,1,1.1,0,None,Senior,320.8,0
+499,finance,analyst,3,none,0,33,8.4,37,33,9.1,37,none,7231,0,0.7,0,1,0,None,Mid,0,0
+500,sales,executive,5,notion ai,4,38,7.3,46,38,7.3,43,notion ai,15868,0,0,3,1,0,Low,Mid,0,0
+501,engineering,analyst,9,copilot,10,37,6.8,48,37,6.8,43,copilot,17837,0,0,5,1,0,Low,Mid,0,0
+502,support,developer,6,github copilot,10,61,7,40,74,7.6,32,github copilot,3039,21.31147541,0.6,8,1.2,2.1,Low,Mid,142.6,0
+503,support,designer,12,chatgpt,19,30,7.9,45,30,7.9,37,chatgpt,7556,0,0,8,1,0,Medium,Senior,0,0
+504,finance,executive,13,github copilot,4,40,8.1,49,43,8.9,50,github copilot,12016,7.5,0.8,-1,1.1,1.9,Low,Senior,1602.1,0
+505,marketing,developer,3,none,0,61,6.1,44,61,6.5,36,none,11993,0,0.4,8,1,0,None,Mid,0,0
+506,marketing,executive,7,none,0,46,8.8,46,46,9.2,39,none,2042,0,0.4,7,1,0,None,Mid,0,0
+507,support,manager,8,chatgpt,6,40,7.3,50,40,7.3,51,chatgpt,14464,0,0,-1,1,0,Low,Mid,0,0
+508,finance,analyst,0,github copilot,21,38,5.9,47,38,5.9,48,github copilot,18075,0,0,-1,1,0,Medium,Junior,0,0
+509,sales,manager,3,none,0,25,8.3,45,25,8.3,37,none,6813,0,0,8,1,0,None,Mid,0,0
+510,marketing,developer,2,chatgpt,11,50,7.2,38,50,7.2,32,chatgpt,19565,0,0,6,1,0,Medium,Junior,0,0
+511,sales,designer,10,github copilot,13,40,8.6,43,40,9.4,39,github copilot,18424,0,0.8,4,1,0,Medium,Mid,0,0
+512,marketing,executive,7,none,0,56,7.3,38,56,8.7,34,none,14307,0,1.4,4,1.1,0,None,Mid,0,0
+513,marketing,analyst,0,github copilot,13,56,7.4,41,68,7.4,34,github copilot,10080,21.42857143,0,7,1.2,1.6,Medium,Junior,470.4,0
+514,hr,executive,8,chatgpt,10,35,8.1,51,35,8.1,49,chatgpt,18249,0,0,2,1,0,Low,Mid,0,0
+515,marketing,developer,8,copilot,15,51,6.9,39,54,7.6,33,copilot,9191,5.882352941,0.7,6,1.1,0.4,Medium,Mid,1562.5,0
+516,engineering,executive,6,none,0,26,8.6,43,26,8.6,41,none,7994,0,0,2,1,0,None,Mid,0,0
+517,finance,analyst,3,notion ai,10,31,7.2,46,31,7.2,46,notion ai,4812,0,0,0,1,0,Low,Mid,0,0
+518,finance,developer,12,chatgpt,29,54,8.3,41,60,8.3,35,chatgpt,1824,11.11111111,0,6,1.1,0.4,High,Senior,164.2,0
+519,sales,executive,16,github copilot,0,56,9.1,43,56,9.2,38,github copilot,3641,0,0.1,5,1,0,None,Senior,0,0
+520,marketing,designer,1,github copilot,21,34,8.5,36,35,9.3,34,github copilot,2310,2.941176471,0.8,2,1,0.1,Medium,Junior,785.4,0
+521,engineering,developer,4,notion ai,26,56,8.2,41,56,8.5,34,notion ai,7088,0,0.3,7,1,0,High,Mid,0,0
+522,sales,developer,11,midjourney,21,34,7,36,41,7,29,midjourney,19807,20.58823529,0,7,1.1,1,Medium,Senior,962.1,0
+523,hr,designer,7,chatgpt,20,36,8.7,36,36,8.8,30,chatgpt,5801,0,0.1,6,1,0,Medium,Mid,0,0
+524,sales,manager,5,none,0,60,7.6,43,60,7.7,44,none,15985,0,0.1,-1,1,0,None,Mid,0,0
+525,sales,analyst,7,chatgpt,19,49,7.4,51,59,8.3,46,chatgpt,12214,20.40816327,0.9,5,1.2,1.1,Medium,Mid,598.5,0
+526,marketing,manager,17,github copilot,6,56,8.4,50,56,8.4,47,github copilot,5248,0,0,3,1,0,Low,Senior,0,0
+527,hr,executive,2,chatgpt,0,34,6.5,42,34,7,37,chatgpt,9935,0,0.5,5,1,0,None,Junior,0,0
+528,sales,designer,11,github copilot,21,33,7.2,38,35,7.2,31,github copilot,4209,6.060606061,0,7,1,0.3,Medium,Senior,694.5,0
+529,engineering,manager,2,copilot,4,49,7.3,41,49,7.3,41,copilot,13616,0,0,0,1,0,Low,Junior,0,0
+530,engineering,developer,5,copilot,35,25,8.1,50,25,8.2,48,copilot,10076,0,0.1,2,1,0,High,Mid,0,1
+531,finance,executive,1,chatgpt,12,58,6.5,44,59,7,42,chatgpt,10650,1.724137931,0.5,2,1,0.1,Medium,Junior,6177,0
+532,hr,executive,11,notion ai,1,56,7.3,42,67,8.1,42,notion ai,19956,19.64285714,0.8,0,1.2,19.6,Low,Senior,1015.9,0
+533,hr,manager,1,chatgpt,9,34,6.6,47,34,7.1,46,chatgpt,7030,0,0.5,1,1,0,Low,Junior,0,0
+534,finance,manager,5,midjourney,9,56,8.2,38,57,8.5,32,midjourney,10688,1.785714286,0.3,6,1,0.2,Low,Mid,5985.3,0
+535,sales,designer,16,none,0,50,7.7,49,53,8.2,42,none,15183,6,0.5,7,1.1,0,None,Senior,2530.5,0
+536,hr,analyst,2,github copilot,8,25,5.8,49,27,5.8,45,github copilot,1004,8,0,4,1.1,1,Low,Junior,125.5,0
+537,engineering,manager,1,copilot,3,46,6,48,46,6.7,40,copilot,1714,0,0.7,8,1,0,Low,Junior,0,0
+538,engineering,manager,7,github copilot,2,34,6,41,34,6,41,github copilot,2031,0,0,0,1,0,Low,Mid,0,0
+539,marketing,developer,11,chatgpt,28,59,7.5,46,60,7.6,46,chatgpt,1323,1.694915254,0.1,0,1,0.1,High,Senior,780.6,0
+540,hr,executive,3,github copilot,8,36,6,39,38,6.5,34,github copilot,17812,5.555555556,0.5,5,1.1,0.7,Low,Mid,3206.2,0
+541,sales,analyst,4,midjourney,24,20,7.4,49,28,7.4,43,midjourney,5529,40,0,6,1.3,1.7,Medium,Mid,138.2,0
+542,finance,developer,12,notion ai,12,60,8.9,48,68,9.6,42,notion ai,13928,13.33333333,0.7,6,1.1,1.1,Medium,Senior,1044.6,0
+543,finance,designer,14,chatgpt,12,65,8.8,38,66,9,34,chatgpt,17017,1.538461538,0.2,4,1,0.1,Medium,Senior,11061,0
+544,sales,designer,15,none,0,34,7.6,44,35,8.3,36,none,2605,2.941176471,0.7,8,1,0,None,Senior,885.7,0
+545,support,manager,9,copilot,7,61,8.9,45,62,9.5,39,copilot,4127,1.639344262,0.6,6,1,0.2,Low,Mid,2517.5,0
+546,marketing,manager,15,none,0,70,6.3,37,70,7.1,38,none,13472,0,0.8,-1,1,0,None,Senior,0,0
+547,finance,designer,11,notion ai,5,45,7.9,36,45,8.6,29,notion ai,2352,0,0.7,7,1,0,Low,Senior,0,0
+548,hr,manager,16,notion ai,7,66,8.1,50,66,8.202,51,notion ai,5410,0,0.102,-1,1,0,Low,Senior,0,0
+549,marketing,analyst,15,chatgpt,6,37,7.6,49,38,8.1375,48,chatgpt,11503,2.702702703,0.5375,1,1,0.5,Low,Senior,4256.1,0
+550,hr,manager,11,chatgpt,6,30,7.2,51,31,7.3,44,chatgpt,14343,3.333333333,0.1,7,1,0.6,Low,Senior,4302.9,0
+551,engineering,executive,7,none,0,48,7.2,37,48,7.2,34,none,12204,0,0,3,1,0,None,Mid,0,0
+552,marketing,manager,2,chatgpt,8,45,6.8,42,45,7.3,35,chatgpt,16261,0,0.5,7,1,0,Low,Junior,0,0
+553,finance,developer,15,none,0,36,8.4,45,36,9.2,38,none,6690,0,0.8,7,1,0,None,Senior,0,0
+554,marketing,analyst,12,copilot,8,62,6.5,36,62,7,32,copilot,18140,0,0.5,4,1,0,Low,Senior,0,0
+555,marketing,developer,7,chatgpt,33,47,6.4,41,47,7.1,42,chatgpt,6145,0,0.7,-1,1,0,High,Mid,0,1
+556,marketing,developer,4,chatgpt,36,53,6.2,49,53,6.8,41,chatgpt,10088,0,0.6,8,1,0,High,Mid,0,1
+557,support,executive,7,chatgpt,3,32,6.6,42,42,6.6,37,chatgpt,12329,31.25,0,5,1.2,10.4,Low,Mid,394.5,0
+558,marketing,analyst,11,none,0,54,7.6,44,54,7.6,40,none,8553,0,0,4,1,0,None,Senior,0,0
+559,hr,analyst,0,github copilot,5,50,5.8,50,50,5.9,43,github copilot,3830,0,0.1,7,1,0,Low,Junior,0,0
+560,engineering,analyst,5,github copilot,21,55,7.4,49,55,8.3,44,github copilot,19587,0,0.9,5,1,0,Medium,Mid,0,0
+561,sales,analyst,17,github copilot,12,53,7.2,43,60,7.5,41,github copilot,9162,13.20754717,0.3,2,1.1,1.1,Medium,Senior,693.7,0
+562,marketing,analyst,7,chatgpt,23,41,6.3,41,41,7.1,36,chatgpt,7614,0,0.8,5,1,0,Medium,Mid,0,0
+563,finance,executive,8,copilot,0,22,7.3,38,22,8.3,38,copilot,13823,0,1,0,1,0,None,Mid,0,0
+564,marketing,manager,0,chatgpt,6,45,5.6,43,56,5.8,39,chatgpt,1853,24.44444444,0.2,4,1.2,4.1,Low,Junior,75.8,0
+565,finance,developer,15,none,0,44,8.1,42,56,8.1,38,none,11475,27.27272727,0,4,1.2,0,None,Senior,420.8,0
+566,hr,analyst,11,github copilot,20,60,8.1,38,71,8.1,38,github copilot,11523,18.33333333,0,0,1.1,0.9,Medium,Senior,628.5,0
+567,finance,manager,5,github copilot,7,42,6.4,44,55,6.7,42,github copilot,1167,30.95238095,0.3,2,1.2,4.4,Low,Mid,37.7,0
+568,sales,manager,1,github copilot,9,37,5.7,47,46,5.8,41,github copilot,9837,24.32432432,0.1,6,1.2,2.7,Low,Junior,404.4,0
+569,engineering,developer,13,github copilot,22,46,7.2,37,46,7.2,31,github copilot,14159,0,0,6,1,0,Medium,Senior,0,0
+570,finance,executive,3,none,0,18,5.9,38,18,6.1,32,none,4219,0,0.2,6,1,0,None,Mid,0,0
+571,finance,designer,0,copilot,20,45,5.8,37,45,5.8,31,copilot,19629,0,0,6,1,0,Medium,Junior,0,0
+572,engineering,designer,17,chatgpt,7,38,7.1,48,38,7.8,49,chatgpt,7983,0,0.7,-1,1,0,Low,Senior,0,0
+573,sales,manager,12,notion ai,4,51,7,36,51,7,36,notion ai,1039,0,0,0,1,0,Low,Senior,0,0
+574,marketing,developer,1,chatgpt,21,46,7.1,39,46,7.1,37,chatgpt,5464,0,0,2,1,0,Medium,Junior,0,0
+575,finance,designer,8,chatgpt,20,25,7.9,40,28,7.9,33,chatgpt,5335,12,0,7,1.1,0.6,Medium,Mid,444.6,0
+576,engineering,manager,1,none,0,52,7.3,48,53,7.4,47,none,6542,1.923076923,0.1,1,1,0,None,Junior,3401.8,0
+577,hr,executive,8,midjourney,8,30,6.3,41,32,6.7,37,midjourney,15337,6.666666667,0.4,4,1.1,0.8,Low,Mid,2300.5,0
+578,engineering,designer,0,none,0,54,6,40,54,6.5,35,none,7812,0,0.5,5,1,0,None,Junior,0,0
+579,hr,manager,10,github copilot,3,46,8.6,36,46,8.8,30,github copilot,5820,0,0.2,6,1,0,Low,Mid,0,0
+580,sales,manager,2,copilot,2,50,7.3,38,50,7.8,33,copilot,13716,0,0.5,5,1,0,Low,Junior,0,0
+581,marketing,analyst,3,chatgpt,24,60,8.3,36,60,8.82475,35,chatgpt,3279,0,0.52475,1,1,0,Medium,Mid,0,0
+582,engineering,executive,17,chatgpt,1,50,7.5,46,50,7.9,42,chatgpt,17808,0,0.4,4,1,0,Low,Senior,0,0
+583,support,analyst,5,none,0,35,7.4,40,35,7.7761,37,none,2081,0,0.3761,3,1,0,None,Mid,0,0
+584,finance,developer,2,github copilot,21,16,7.2,40,16,7.3,32,github copilot,13177,0,0.1,8,1,0,Medium,Junior,0,0
+585,sales,analyst,10,none,0,53,7,51,53,7.6,49,none,6213,0,0.6,2,1,0,None,Mid,0,0
+586,engineering,analyst,14,midjourney,6,56,7.6,47,56,8.2,48,midjourney,17139,0,0.6,-1,1,0,Low,Senior,0,0
+587,finance,designer,4,chatgpt,23,59,7.2,46,59,7.7,41,chatgpt,5304,0,0.5,5,1,0,Medium,Mid,0,0
+588,engineering,manager,9,copilot,2,63,6.6,48,75,6.6,42,copilot,18722,19.04761905,0,6,1.1,9.5,Low,Mid,982.9,0
+589,hr,executive,11,notion ai,2,56,7,41,56,7,41,notion ai,10636,0,0,0,1,0,Low,Senior,0,0
+590,engineering,analyst,14,chatgpt,12,34,8.6,43,34,9.4,38,chatgpt,509,0,0.8,5,1,0,Medium,Senior,0,0
+591,support,executive,16,none,0,48,9,45,48,9,41,none,19755,0,0,4,1,0,None,Senior,0,0
+592,engineering,analyst,9,copilot,11,34,7,51,35,7,48,copilot,5624,2.941176471,0,3,1,0.3,Medium,Mid,1912.2,0
+593,engineering,developer,5,chatgpt,23,43,6.7,47,43,6.7,45,chatgpt,1515,0,0,2,1,0,Medium,Mid,0,0
+594,support,analyst,17,notion ai,7,45,6.9,36,45,7,36,notion ai,2693,0,0.1,0,1,0,Low,Senior,0,0
+595,sales,designer,12,none,0,35,8.1,39,35,8.1,31,none,8915,0,0,8,1,0,None,Senior,0,0
+596,engineering,manager,2,chatgpt,3,55,6.6,45,55,6.8,41,chatgpt,14050,0,0.2,4,1,0,Low,Junior,0,0
+597,support,developer,9,none,0,38,8.9,51,38,9.1,48,none,15012,0,0.2,3,1,0,None,Mid,0,0
+598,finance,analyst,13,chatgpt,20,39,7.1,46,42,7.8,46,chatgpt,4658,7.692307692,0.7,0,1.1,0.4,Medium,Senior,605.5,0
+599,hr,executive,5,midjourney,13,60,6.9,36,60,6.9,28,midjourney,7470,0,0,8,1,0,Medium,Mid,0,0
+600,hr,developer,2,midjourney,17,30,7.4,44,35,7.5,39,midjourney,7438,16.66666667,0.1,5,1.1,1,Medium,Junior,446.3,0
+601,engineering,developer,15,github copilot,37,41,8.7,46,41,9.1,42,github copilot,14272,0,0.4,4,1,0,High,Senior,0,1
+602,sales,analyst,6,github copilot,5,57,7.2,42,58,7.6,35,github copilot,18517,1.754385965,0.4,7,1,0.4,Low,Mid,10554.7,0
+603,sales,developer,13,midjourney,26,37,7.2,42,37,7.6,34,midjourney,10844,0,0.4,8,1,0,High,Senior,0,0
+604,finance,executive,8,github copilot,9,37,8.9,47,37,9.5,44,github copilot,7766,0,0.6,3,1,0,Low,Mid,0,0
+605,engineering,developer,14,midjourney,39,57,6.2,40,57,6.2,33,midjourney,9202,0,0,7,1,0,High,Senior,0,1
+606,hr,executive,2,chatgpt,8,24,8.3,42,24,8.9,35,chatgpt,884,0,0.6,7,1,0,Low,Junior,0,0
+607,sales,analyst,1,none,0,54,6,47,60,6.2,48,none,904,11.11111111,0.2,-1,1.1,0,None,Junior,81.4,0
+608,engineering,manager,1,midjourney,6,34,7.9,50,34,7.9,47,midjourney,8675,0,0,3,1,0,Low,Junior,0,0
+609,sales,developer,2,none,0,41,7.5,37,50,8.2,30,none,15658,21.95121951,0.7,7,1.2,0,None,Junior,713.3,0
+610,support,manager,17,chatgpt,4,54,7.4,49,56,7.8,44,chatgpt,13263,3.703703704,0.4,5,1,0.9,Low,Senior,3581,0
+611,sales,executive,13,notion ai,9,45,8.8,48,57,8.8,44,notion ai,18884,26.66666667,0,4,1.2,3,Low,Senior,708.1,0
+612,hr,developer,17,notion ai,26,45,6.4,39,45,6.4,35,notion ai,10360,0,0,4,1,0,High,Senior,0,0
+613,marketing,designer,9,github copilot,10,34,6.6,49,34,6.6,44,github copilot,6489,0,0,5,1,0,Low,Mid,0,0
+614,finance,manager,1,github copilot,2,30,7.3,49,31,7.7,50,github copilot,15606,3.333333333,0.4,-1,1,1.7,Low,Junior,4681.8,0
+615,finance,developer,0,chatgpt,14,23,7.2,51,23,7.2,49,chatgpt,18344,0,0,2,1,0,Medium,Junior,0,0
+616,hr,manager,3,midjourney,2,28,7.5,42,38,7.5,43,midjourney,4136,35.71428571,0,-1,1.2,17.9,Low,Mid,115.8,0
+617,sales,developer,13,copilot,37,68,6.2,51,71,6.2,47,copilot,11416,4.411764706,0,4,1,0.1,High,Senior,2587.6,1
+618,engineering,analyst,0,chatgpt,18,52,5.8,38,52,6.3,36,chatgpt,5309,0,0.5,2,1,0,Medium,Junior,0,0
+619,sales,manager,13,notion ai,6,43,6.5,37,43,7.1,38,notion ai,13956,0,0.6,-1,1,0,Low,Senior,0,0
+620,hr,designer,15,github copilot,5,33,6.8,45,33,7.4,38,github copilot,15944,0,0.6,7,1,0,Low,Senior,0,0
+621,finance,designer,13,chatgpt,22,59,7.5,37,60,7.5,35,chatgpt,6497,1.694915254,0,2,1,0.1,Medium,Senior,3833.2,0
+622,sales,executive,2,none,0,33,7.9,48,33,8.6,44,none,2548,0,0.7,4,1,0,None,Junior,0,0
+623,finance,developer,2,none,0,31,8.3,36,32,8.7,31,none,12838,3.225806452,0.4,5,1,0,None,Junior,3979.8,0
+624,engineering,manager,8,copilot,9,59,8.4,40,68,9.1,34,copilot,17600,15.25423729,0.7,6,1.1,1.7,Low,Mid,1153.8,0
+625,finance,executive,5,chatgpt,6,22,6.3,47,22,6.5,40,chatgpt,5044,0,0.2,7,1,0,Low,Mid,0,0
+626,finance,manager,12,midjourney,4,48,7.4,41,51,7.6,34,midjourney,5476,6.25,0.2,7,1.1,1.6,Low,Senior,876.2,0
+627,marketing,developer,1,copilot,31,46,6.1,41,46,6.1,35,copilot,13275,0,0,6,1,0,High,Junior,0,1
+628,marketing,designer,7,github copilot,9,59,6.6,51,59,6.6,43,github copilot,10515,0,0,8,1,0,Low,Mid,0,0
+629,support,analyst,1,copilot,6,27,7.1,44,27,7.298333333,43,copilot,3919,0,0.198333333,1,1,0,Low,Junior,0,0
+630,marketing,designer,3,copilot,19,61,5.9,39,61,6.5,39,copilot,14930,0,0.6,0,1,0,Medium,Mid,0,0
+631,finance,executive,14,notion ai,4,42,6.9,36,43,7.5,33,notion ai,7739,2.380952381,0.6,3,1,0.6,Low,Senior,3250.4,0
+632,hr,analyst,3,github copilot,8,53,8.5,41,53,9.3,42,github copilot,14989,0,0.8,-1,1,0,Low,Mid,0,0
+633,finance,executive,12,notion ai,0,29,7.5,50,41,8,49,notion ai,17133,41.37931034,0.5,1,1.3,0,None,Senior,414,0
+634,hr,developer,11,none,0,41,7.4,40,41,7.4,41,none,10857,0,0,-1,1,0,None,Senior,0,0
+635,hr,analyst,12,github copilot,17,36,6.1,45,36,6.1,44,github copilot,17654,0,0,1,1,0,Medium,Senior,0,0
+636,marketing,executive,13,midjourney,4,50,6.9,41,60,7.1,39,midjourney,4863,20,0.2,2,1.1,5,Low,Senior,243.2,0
+637,sales,developer,17,none,0,41,8.9,38,50,9.063,33,none,10676,21.95121951,0.163,5,1.2,0,None,Senior,486.4,0
+638,engineering,designer,5,github copilot,19,49,6.2,37,52,6.2,34,github copilot,17961,6.12244898,0,3,1,0.3,Medium,Mid,2933.6,0
+639,marketing,developer,10,github copilot,32,26,7.2,41,26,7.2,38,github copilot,8927,0,0,3,1,0,High,Mid,0,1
+640,marketing,manager,1,notion ai,7,53,5.6,48,55,5.9,49,notion ai,9080,3.773584906,0.3,-1,1,0.5,Low,Junior,2406.2,0
+641,sales,developer,4,notion ai,32,25,7.1,36,34,7.6,30,notion ai,5358,36,0.5,6,1.3,1.1,High,Mid,148.8,0
+642,engineering,developer,1,none,0,39,5.6,42,44,6.4,40,none,10540,12.82051282,0.8,2,1.1,0,None,Junior,822.1,0
+643,finance,manager,9,github copilot,4,34,8.4,42,34,8.9,34,github copilot,19698,0,0.5,8,1,0,Low,Mid,0,0
+644,support,executive,1,none,0,46,8,45,46,8.6,42,none,15754,0,0.6,3,1,0,None,Junior,0,0
+645,support,executive,10,chatgpt,7,60,7.3,48,60,8.8,48,chatgpt,11970,0,1.5,0,1.1,0,Low,Mid,0,0
+646,finance,developer,17,chatgpt,18,65,7.2,42,68,8,43,chatgpt,1752,4.615384615,0.8,-1,1.1,0.3,Medium,Senior,379.6,0
+647,marketing,manager,14,notion ai,2,53,7.3,50,53,9.1,43,notion ai,7496,0,1.8,7,1.1,0,Low,Senior,0,0
+648,engineering,manager,8,chatgpt,9,50,7.5,47,50,8.1,47,chatgpt,12673,0,0.6,0,1,0,Low,Mid,0,0
+649,marketing,designer,8,chatgpt,14,23,7,46,32,7.7,42,chatgpt,5173,39.13043478,0.7,4,1.3,2.8,Medium,Mid,132.2,0
+650,hr,executive,2,github copilot,14,43,7.5,45,46,8.2,46,github copilot,16281,6.976744186,0.7,-1,1.1,0.5,Medium,Junior,2333.6,0
+651,marketing,analyst,8,chatgpt,6,23,5.9,36,23,6,37,chatgpt,13551,0,0.1,-1,1,0,Low,Mid,0,0
+652,marketing,executive,13,chatgpt,3,69,6.6,50,69,6.6,43,chatgpt,7381,0,0,7,1,0,Low,Senior,0,0
+653,finance,executive,6,none,0,52,8,39,52,8,37,none,7449,0,0,2,1,0,None,Mid,0,0
+654,finance,designer,15,chatgpt,9,42,7,48,42,7,41,chatgpt,10021,0,0,7,1,0,Low,Senior,0,0
+655,finance,analyst,15,midjourney,13,48,8,42,49,8,39,midjourney,8517,2.083333333,0,3,1,0.2,Medium,Senior,4088.2,0
+656,support,designer,0,midjourney,9,46,6.7,51,46,6.7,46,midjourney,7441,0,0,5,1,0,Low,Junior,0,0
+657,hr,analyst,3,none,0,54,8.2,46,64,8.3,47,none,10709,18.51851852,0.1,-1,1.1,0,None,Mid,578.3,0
+658,finance,developer,3,chatgpt,27,24,8.5,44,24,8.8,40,chatgpt,18215,0,0.3,4,1,0,High,Mid,0,0
+659,engineering,analyst,6,none,0,26,8.5,40,26,9,34,none,10050,0,0.5,6,1,0,None,Mid,0,0
+660,support,designer,10,copilot,24,25,6.7,48,26,6.7,49,copilot,5137,4,0,-1,1,0.2,Medium,Mid,1284.2,0
+661,sales,executive,16,notion ai,6,40,6.9,37,40,7.3,30,notion ai,5354,0,0.4,7,1,0,Low,Senior,0,0
+662,engineering,analyst,8.5,notion ai,21,49,7.1,42,49,7.6,41,notion ai,10820,0,0.5,1,1,0,Medium,Mid,0,0
+663,engineering,analyst,6,none,0,53,5.8,45,56,6.1,46,none,19064,5.660377358,0.3,-1,1.1,0,None,Mid,3368,0
+664,finance,manager,3,github copilot,4,26,5.7,36,26,6.4,37,github copilot,5392,0,0.7,-1,1,0,Low,Mid,0,0
+665,sales,executive,5,midjourney,14,21,7.4,51,21,7.436,47,midjourney,7543,0,0.036,4,1,0,Medium,Mid,0,0
+666,sales,developer,6,copilot,21,30,7.4,42,33,7.4,38,copilot,17021,10,0,4,1.1,0.5,Medium,Mid,1702.1,0
+667,support,designer,17,midjourney,11,58,9.3,41,58,9.5,42,midjourney,19716,0,0.2,-1,1,0,Medium,Senior,0,0
+668,sales,developer,4,none,0,46,6.3,42,54,6.498916667,41,none,4664,17.39130435,0.198916667,1,1.1,0,None,Mid,268.2,0
+669,hr,executive,2,chatgpt,0,20,6.4,51,27,6.7,46,chatgpt,8441,35,0.3,5,1.3,0,None,Junior,241.2,0
+670,finance,analyst,6,none,0,43,6.1,49,44,6.2,41,none,14888,2.325581395,0.1,8,1,0,None,Mid,6401.8,0
+671,sales,analyst,13,chatgpt,14,65,8.9,48,65,8.9,47,chatgpt,6069,0,0,1,1,0,Medium,Senior,0,0
+672,support,executive,6,chatgpt,0,49,8.1,45,60,8.1,44,chatgpt,4800,22.44897959,0,1,1.2,0,None,Mid,213.8,0
+673,hr,analyst,4,chatgpt,7,38,8.2,38,39,8.3,37,chatgpt,6769,2.631578947,0.1,1,1,0.4,Low,Mid,2572.2,0
+674,marketing,analyst,8.5,github copilot,20,37,7.4,50,38,8.8,45,github copilot,4318,2.702702703,1.4,5,1.1,0.1,Medium,Mid,1597.7,0
+675,marketing,analyst,1,notion ai,6,53,7.1,38,64,7.4,36,notion ai,12515,20.75471698,0.3,2,1.2,3.5,Low,Junior,603,0
+676,hr,designer,5,chatgpt,14,40,7.1,42,40,7.1,40,chatgpt,12734,0,0,2,1,0,Medium,Mid,0,0
+677,support,designer,14,chatgpt,10,29,7.2,48,43,7.2,47,chatgpt,18790,48.27586207,0,1,1.3,4.8,Low,Senior,389.2,0
+678,hr,manager,9,none,0,34,7.7,37,41,8.254833333,29,none,6754,20.58823529,0.554833333,8,1.2,0,None,Mid,328.1,0
+679,finance,developer,6,none,0,63,7.2,36,63,7.2,29,none,17644,0,0,7,1,0,None,Mid,0,0
+680,finance,executive,8,none,0,59,7.1,44,72,7.8,44,none,7850,22.03389831,0.7,0,1.2,0,None,Mid,356.3,0
+681,marketing,executive,0,none,0,34,8.3,44,34,8.3,42,none,15683,0,0,2,1,0,None,Junior,0,0
+682,sales,executive,12,midjourney,8,36,9.1,42,39,9.6,36,midjourney,6738,8.333333333,0.5,6,1.1,1,Low,Senior,808.6,0
+683,support,manager,17,chatgpt,8,44,8.7,42,44,9.4,38,chatgpt,6590,0,0.7,4,1,0,Low,Senior,0,0
+684,marketing,designer,12,github copilot,11,59,8.4,38,60,8.4,33,github copilot,12137,1.694915254,0,5,1,0.2,Medium,Senior,7160.8,0
+685,sales,manager,17,midjourney,4,60,8.4,45,60,8.6,40,midjourney,13147,0,0.2,5,1,0,Low,Senior,0,0
+686,sales,executive,4,chatgpt,12,18,6.2,51,18,7,51,chatgpt,10411,0,0.8,0,1,0,Medium,Mid,0,0
+687,finance,developer,12,notion ai,15,38,6.3,50,38,6.9,48,notion ai,8972,0,0.6,2,1,0,Medium,Senior,0,0
+688,engineering,analyst,3,chatgpt,24,29,7.7,37,32,7.9,29,chatgpt,18771,10.34482759,0.2,8,1.1,0.4,Medium,Mid,1814.5,0
+689,engineering,designer,16,github copilot,13,43,8.5,46,43,9,38,github copilot,3766,0,0.5,8,1,0,Medium,Senior,0,0
+690,hr,designer,2,copilot,24,39,5.7,42,39,6.3,38,copilot,1166,0,0.6,4,1,0,Medium,Junior,0,0
+691,finance,manager,16,notion ai,5,34,9.1,44,46,9.2,43,notion ai,4688,35.29411765,0.1,1,1.3,7.1,Low,Senior,132.8,0
+692,sales,designer,10,notion ai,23,49,6.3,36,63,6.829,29,notion ai,17555,28.57142857,0.529,7,1.2,1.2,Medium,Mid,614.4,0
+693,support,executive,3,notion ai,0,61,6.5,48,61,6.7,46,notion ai,10661,0,0.2,2,1,0,None,Mid,0,0
+694,engineering,executive,1,chatgpt,12,37,7.6,49,44,7.9,41,chatgpt,11814,18.91891892,0.3,8,1.1,1.6,Medium,Junior,624.5,0
+695,sales,manager,15,chatgpt,3,34,6.8,39,34,7.6,39,chatgpt,13391,0,0.8,0,1,0,Low,Senior,0,0
+696,engineering,executive,17,none,0,35,6.5,51,35,7.1,47,none,5277,0,0.6,4,1,0,None,Senior,0,0
+697,engineering,developer,7,notion ai,39,45,6.8,41,45,6.9,42,notion ai,4400,0,0.1,-1,1,0,High,Mid,0,1
+698,engineering,manager,2,chatgpt,6,28,7.9,42,28,7.9,38,chatgpt,14216,0,0,4,1,0,Low,Junior,0,0
+699,support,developer,8,none,0,59,7.1,45,66,7.5,37,none,7481,11.86440678,0.4,8,1.1,0,None,Mid,630.5,0
+700,finance,analyst,5,chatgpt,6,55,7.7,42,55,8.2,43,chatgpt,6876,0,0.5,-1,1,0,Low,Mid,0,0
+701,support,developer,9,github copilot,31,49,7.7,45,51,8.1,39,github copilot,17407,4.081632653,0.4,6,1,0.1,High,Mid,4264.7,1
+702,marketing,analyst,9,chatgpt,7,46,6,37,46,6.8,34,chatgpt,19277,0,0.8,3,1,0,Low,Mid,0,0
+703,sales,analyst,12,midjourney,10,39,9.1,49,39,9.7,45,midjourney,19477,0,0.6,4,1,0,Low,Senior,0,0
+704,finance,developer,16,notion ai,24,28,6.4,39,28,6.6,39,notion ai,10660,0,0.2,0,1,0,Medium,Senior,0,0
+705,finance,manager,8,chatgpt,4,38,8.8,40,40,8.8,40,chatgpt,14624,5.263157895,0,0,1,1.3,Low,Mid,2778.6,0
+706,finance,executive,16,none,0,43,7.9,49,46,8.1,42,none,16782,6.976744186,0.2,7,1.1,0,None,Senior,2405.4,0
+707,finance,executive,8,github copilot,7,50,8.8,47,51,9.3,46,github copilot,10988,2,0.5,1,1,0.3,Low,Mid,5494,0
+708,support,analyst,8,chatgpt,13,59,6.2,36,59,6.6,32,chatgpt,5740,0,0.4,4,1,0,Medium,Mid,0,0
+709,finance,analyst,0,chatgpt,5,27,7,36,29,7.3,28,chatgpt,10953,7.407407407,0.3,8,1.1,1.5,Low,Junior,1478.7,0
+710,hr,manager,1,chatgpt,9,46,6.1,45,46,6.3,42,chatgpt,10978,0,0.2,3,1,0,Low,Junior,0,0
+711,sales,designer,15,chatgpt,20,55,6.4,38,55,6.4,36,chatgpt,12894,0,0,2,1,0,Medium,Senior,0,0
+712,finance,developer,0,notion ai,15,44,7.4,50,45,7.4,42,notion ai,19762,2.272727273,0,8,1,0.2,Medium,Junior,8695.3,0
+713,sales,analyst,9,none,0,39,6.6,50,39,6.9,50,none,4932,0,0.3,0,1,0,None,Mid,0,0
+714,hr,executive,17,copilot,6,40,8.1,45,40,8.1,39,copilot,14068,0,0,6,1,0,Low,Senior,0,0
+715,hr,manager,7,chatgpt,4,62,6.2,38,64,6.3,30,chatgpt,14678,3.225806452,0.1,8,1,0.8,Low,Mid,4550.2,0
+716,sales,developer,9,chatgpt,13,43,7,51,55,7.1,46,chatgpt,18160,27.90697674,0.1,5,1.2,2.1,Medium,Mid,650.7,0
+717,engineering,manager,1,chatgpt,4,44,7.9,47,44,8.2,47,chatgpt,802,0,0.3,0,1,0,Low,Junior,0,0
+718,marketing,developer,9,github copilot,37,40,7.2,43,40,7.2,39,github copilot,17522,0,0,4,1,0,High,Mid,0,1
+719,engineering,developer,7,midjourney,11,36,7.7,51,41,8.3,45,midjourney,555,13.88888889,0.6,6,1.1,1.3,Medium,Mid,40,0
+720,engineering,analyst,16,chatgpt,8,66,8.2,44,68,8.5,39,chatgpt,13513,3.03030303,0.3,5,1,0.4,Low,Senior,4459.3,0
+721,support,manager,14,midjourney,2,44,8.7,51,44,9.1,52,midjourney,9217,0,0.4,-1,1,0,Low,Senior,0,0
+722,engineering,manager,16,none,0,41,7.3,50,41,7.8,47,none,8650,0,0.5,3,1,0,None,Senior,0,0
+723,finance,executive,12,github copilot,7,32,8.2,49,32,8.2,49,github copilot,2625,0,0,0,1,0,Low,Senior,0,0
+724,support,executive,4,none,0,27,8.6,46,27,8.8,42,none,11979,0,0.2,4,1,0,None,Mid,0,0
+725,support,analyst,11,notion ai,19,66,8.2,47,71,9,42,notion ai,16245,7.575757576,0.8,5,1.1,0.4,Medium,Senior,2144.3,0
+726,hr,analyst,0,notion ai,23,45,7,36,45,7.5,31,notion ai,17248,0,0.5,5,1,0,Medium,Junior,0,0
+727,engineering,designer,4,copilot,20,40,7.6,51,40,8.4,50,copilot,7309,0,0.8,1,1,0,Medium,Mid,0,0
+728,hr,executive,7,github copilot,1,49,8.1,49,54,8.6,44,github copilot,5121,10.20408163,0.5,5,1.1,10.2,Low,Mid,501.9,0
+729,sales,developer,12,chatgpt,11,56,7.9,46,68,7.9,43,chatgpt,15534,21.42857143,0,3,1.2,1.9,Medium,Senior,724.9,0
+730,marketing,manager,8,github copilot,7,28,5.9,37,28,6.105,31,github copilot,14123,0,0.205,6,1,0,Low,Mid,0,0
+731,support,analyst,10,chatgpt,17,23,6.6,45,23,6.9,39,chatgpt,5626,0,0.3,6,1,0,Medium,Mid,0,0
+732,sales,manager,8,notion ai,5,58,7.9,37,64,8,32,notion ai,5622,10.34482759,0.1,5,1.1,2.1,Low,Mid,543.5,0
+733,sales,manager,12,chatgpt,2,58,6.9,50,58,6.9,46,chatgpt,18530,0,0,4,1,0,Low,Senior,0,0
+734,finance,designer,2,none,0,26,7.8,39,26,8.4,39,none,17802,0,0.6,0,1,0,None,Junior,0,0
+735,marketing,executive,16,midjourney,14,60,7.4,37,71,7.5,33,midjourney,19681,18.33333333,0.1,4,1.1,1.3,Medium,Senior,1073.5,0
+736,sales,analyst,4,github copilot,17,33,7.3,42,34,7.3,35,github copilot,6370,3.03030303,0,7,1,0.2,Medium,Mid,2102.1,0
+737,sales,manager,7,chatgpt,5,28,6.1,48,28,6.7,48,chatgpt,2031,0,0.6,0,1,0,Low,Mid,0,0
+738,marketing,analyst,13,none,0,56,6.7,50,58,7.3,51,none,8672,3.571428571,0.6,-1,1.1,0,None,Senior,2428.2,0
+739,marketing,developer,3,none,0,31,8.5,44,32,8.6,41,none,8173,3.225806452,0.1,3,1,0,None,Mid,2533.6,0
+740,sales,designer,10,midjourney,11,34,8.7,42,34,9.3,38,midjourney,7382,0,0.6,4,1,0,Medium,Mid,0,0
+741,marketing,developer,14,chatgpt,26,58,8.2,47,58,8.8,46,chatgpt,2406,0,0.6,1,1,0,High,Senior,0,0
+742,sales,analyst,6,github copilot,13,63,7.2,41,63,7.4,35,github copilot,3586,0,0.2,6,1,0,Medium,Mid,0,0
+743,sales,analyst,10,chatgpt,8,36,8,51,36,8,46,chatgpt,14003,0,0,5,1,0,Low,Mid,0,0
+744,finance,executive,4,chatgpt,0,25,7.3,50,25,7.3,50,chatgpt,8652,0,0,0,1,0,None,Mid,0,0
+745,engineering,manager,4,midjourney,3,25,7.4,45,26,7.7,40,midjourney,6250,4,0.3,5,1,1.3,Low,Mid,1562.5,0
+746,sales,manager,7,midjourney,5,46,6,36,49,6.1,37,midjourney,13272,6.52173913,0.1,-1,1.1,1.3,Low,Mid,2035,0
+747,hr,developer,9,notion ai,18,33,7.8,46,33,8.6,39,notion ai,10767,0,0.8,7,1,0,Medium,Mid,0,0
+748,support,designer,5,none,0,19,8.1,45,19,8.6,40,none,1562,0,0.5,5,1,0,None,Mid,0,0
+749,engineering,manager,14,notion ai,6,68,9.2,44,68,9.7,40,notion ai,18860,0,0.5,4,1,0,Low,Senior,0,0
+750,engineering,executive,8,github copilot,11,66,6.3,40,66,7.1,40,github copilot,18180,0,0.8,0,1,0,Medium,Mid,0,0
+751,engineering,developer,16,github copilot,19,68,8.5,51,75,8.688333333,50,github copilot,6729,10.29411765,0.188333333,1,1.1,0.5,Medium,Senior,653.7,0
+752,finance,developer,7,none,0,30,7.6,46,33,7.7,47,none,17009,10,0.1,-1,1.1,0,None,Mid,1700.9,0
+753,sales,executive,7,chatgpt,3,58,7.2,40,58,7.2,32,chatgpt,15647,0,0,8,1,0,Low,Mid,0,0
+754,finance,designer,8,none,0,63,6.3,41,75,6.8,38,none,5132,19.04761905,0.5,3,1.2,0,None,Mid,269.4,0
+755,sales,executive,1,none,0,45,6.8,44,45,6.9,37,none,6788,0,0.1,7,1,0,None,Junior,0,0
+756,finance,designer,14,chatgpt,20,42,7.3,48,42,7.5,44,chatgpt,4096,0,0.2,4,1,0,Medium,Senior,0,0
+757,finance,executive,17,notion ai,3,60,7.3,43,60,7.7,40,notion ai,11975,0,0.4,3,1,0,Low,Senior,0,0
+758,support,executive,2,none,0,47,7.8,43,47,8.5,42,none,6668,0,0.7,1,1,0,None,Junior,0,0
+759,hr,analyst,16,notion ai,21,55,8.4,49,60,8.6,46,notion ai,10295,9.090909091,0.2,3,1.1,0.4,Medium,Senior,1132.4,0
+760,finance,developer,3,none,0,37,7.4,43,39,8,37,none,8061,5.405405405,0.6,6,1.1,0,None,Mid,1491.3,0
+761,support,executive,3,none,0,37,8.5,36,37,8.5,36,none,8758,0,0,0,1,0,None,Mid,0,0
+762,marketing,executive,13,github copilot,7,64,7.2,36,66,7.7,33,github copilot,17116,3.125,0.5,3,1,0.4,Low,Senior,5477.1,0
+763,hr,manager,8,github copilot,3,43,6.6,43,43,6.6,39,github copilot,6871,0,0,4,1,0,Low,Mid,0,0
+764,finance,developer,8,none,0,26,7.9,40,26,8.6,32,none,14869,0,0.7,8,1,0,None,Mid,0,0
+765,engineering,manager,17,notion ai,4,49,6.9,44,49,6.9,38,notion ai,13410,0,0,6,1,0,Low,Senior,0,0
+766,marketing,developer,9,chatgpt,31,59,7.2,37,59,7.2,31,chatgpt,8443,0,0,6,1,0,High,Mid,0,1
+767,marketing,manager,3,chatgpt,3,53,6.3,51,53,6.3,48,chatgpt,12699,0,0,3,1,0,Low,Mid,0,0
+768,support,executive,11,notion ai,0,67,6.3,44,76,6.594166667,37,notion ai,16228,13.43283582,0.294166667,7,1.1,0,None,Senior,1208.1,0
+769,marketing,executive,7,none,0,27,8.3,47,36,8.5,45,none,7238,33.33333333,0.2,2,1.2,0,None,Mid,217.1,0
+770,hr,analyst,1,none,0,55,6.3,49,55,6.5,42,none,16413,0,0.2,7,1,0,None,Junior,0,0
+771,finance,manager,12,notion ai,5,58,7.5,43,59,7.5,38,notion ai,2972,1.724137931,0,5,1,0.3,Low,Senior,1723.8,0
+772,finance,designer,15,chatgpt,19,37,6.4,44,37,6.5,40,chatgpt,19623,0,0.1,4,1,0,Medium,Senior,0,0
+773,engineering,analyst,1,chatgpt,19,38,7.6,39,38,8.1,37,chatgpt,16179,0,0.5,2,1,0,Medium,Junior,0,0
+774,support,manager,10,none,0,43,7,36,56,7.4,36,none,2261,30.23255814,0.4,0,1.2,0,None,Mid,74.8,0
+775,engineering,manager,9,chatgpt,5,23,8.2,36,23,8.2,30,chatgpt,10667,0,0,6,1,0,Low,Mid,0,0
+776,marketing,analyst,14,chatgpt,13,65,7.4,40,65,7.9,36,chatgpt,11054,0,0.5,4,1,0,Medium,Senior,0,0
+777,engineering,executive,16,chatgpt,14,45,6.9,37,58,6.9,36,chatgpt,17760,28.88888889,0,1,1.2,2.1,Medium,Senior,614.8,0
+778,hr,manager,8,notion ai,4,58,7.4,51,58,7.7,46,notion ai,14777,0,0.3,5,1,0,Low,Mid,0,0
+779,finance,executive,17,none,0,55,6.7,49,69,6.7,41,none,4312,25.45454545,0,8,1.2,0,None,Senior,169.4,0
+780,marketing,analyst,8,chatgpt,13,37,7.2,43,50,7.5,38,chatgpt,18344,35.13513514,0.3,5,1.3,2.7,Medium,Mid,522.1,0
+781,engineering,executive,7,github copilot,7,25,7.3,45,25,7.3,41,github copilot,18617,0,0,4,1,0,Low,Mid,0,0
+782,support,developer,13,notion ai,27,43,8.9,46,43,9.7,46,notion ai,2105,0,0.8,0,1,0,High,Senior,0,0
+783,hr,designer,17,none,0,65,6.5,40,72,6.5,34,none,6122,10.76923077,0,6,1.1,0,None,Senior,568.5,0
+784,hr,manager,11,chatgpt,5,50,8.1,40,64,8.1,41,chatgpt,7267,28,0,-1,1.2,5.6,Low,Senior,259.5,0
+785,engineering,designer,13,copilot,17,26,6.7,37,26,6.7,38,copilot,12113,0,0,-1,1,0,Medium,Senior,0,0
+786,finance,executive,8,github copilot,5,64,7.3,42,69,8,38,github copilot,11089,7.8125,0.7,4,1.1,1.6,Low,Mid,1419.4,0
+787,engineering,manager,2,none,0,52,6.8,48,52,7.2,45,none,14418,0,0.4,3,1,0,None,Junior,0,0
+788,marketing,executive,6,github copilot,4,22,8.5,43,22,9,36,github copilot,13546,0,0.5,7,1,0,Low,Mid,0,0
+789,engineering,developer,16,chatgpt,26,48,7,45,58,7.7,40,chatgpt,3090,20.83333333,0.7,5,1.2,0.8,High,Senior,148.3,0
+790,hr,analyst,11,notion ai,19,48,6.3,48,48,7,48,notion ai,17947,0,0.7,0,1,0,Medium,Senior,0,0
+791,engineering,manager,8,midjourney,9,63,6.9,36,74,7.4,31,midjourney,4824,17.46031746,0.5,5,1.1,1.9,Low,Mid,276.3,0
+792,finance,developer,14,chatgpt,29,61,6.5,37,61,6.5,36,chatgpt,11287,0,0,1,1,0,High,Senior,0,0
+793,support,developer,17,none,0,40,6.7,45,40,7.3,46,none,9611,0,0.6,-1,1,0,None,Senior,0,0
+794,sales,manager,12,chatgpt,8,55,7.8,51,55,7.8,45,chatgpt,5842,0,0,6,1,0,Low,Senior,0,0
+795,engineering,executive,7,notion ai,0,36,6,39,36,6.5,38,notion ai,16889,0,0.5,1,1,0,None,Mid,0,0
+796,finance,developer,13,github copilot,34,65,6.2,40,66,6.7,34,github copilot,9159,1.538461538,0.5,6,1,0,High,Senior,5953.3,1
+797,finance,designer,7,midjourney,18,55,8,48,56,8.5,43,midjourney,14543,1.818181818,0.5,5,1,0.1,Medium,Mid,7998.7,0
+798,support,developer,13,github copilot,14,43,7.2,37,43,7.5,37,github copilot,9337,0,0.3,0,1,0,Medium,Senior,0,0
+799,hr,executive,6,none,0,53,6.2,36,53,6.6,37,none,617,0,0.4,-1,1,0,None,Mid,0,0
+800,finance,executive,11,midjourney,8,62,6.8,44,62,7.5,39,midjourney,14417,0,0.7,5,1,0,Low,Senior,0,0
