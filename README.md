@@ -22,9 +22,6 @@ However, senior leaders still struggle with practical questions:
 - Which teams are using AI too much with low return?
 - Should we increase AI spending, optimize it, or reduce it?
 
-Without proper analysis, decisions are based on opinions.  
-This project turns raw employee data into clear business insights, so managers can make informed decisions.
-
 ---
 
 ## 2. Project Goal
@@ -46,68 +43,84 @@ This project turns raw employee data into clear business insights, so managers c
 ##  3. Dashboard Preview
 
 ### Executive Overview
-![Dashboard View 1](assets/dashboard1.png)
+<p align="center">
+  <img src="assets/dashboard1.png" width="900">
+</p>
 
 ### Team and Role Comparison
-![Dashboard View 2](assets/dashboard2.png)
+<p align="center">
+  <img src="assets/dashboard2.png" width="900">
+</p>
 
 ### Cost, ROI, and Risk View
-![Dashboard View 3](assets/dashboard3.png)
+<p align="center">
+  <img src="assets/dashboard3.png" width="900">
+</p>
 
 ---
 
 ## 4. Visualizations (Top Graphs)
 
 ### Productivity Change Distribution
-![Productivity Change Distribution](assets/visual1_productivity_distribution.png)
+<p align="center">
+  <img src="assets/visual1_productivity_distribution.png" width="700">
+</p>
 
 ### AI Efficiency by Role
-![AI Efficiency by Role](assets/visual2_ai_efficiency_by_role.png)
+<p align="center">
+  <img src="assets/visual2_ai_efficiency_by_role.png" width="700">
+</p>
 
 ### AI Usage Level vs Weighted Productivity
-![AI Usage Level vs Weighted Productivity](assets/visual3_usage_vs_productivity.png)
+<p align="center">
+  <img src="assets/visual3_usage_vs_productivity.png" width="700">
+</p>
 
 ### Work Hours Distribution Before vs After AI
-![Work Hours Distribution Before vs After AI](assets/visual4_distribution.png)
+<p align="center">
+  <img src="assets/visual4_distribution.png" width="700">
+</p>
 
 ### Over-Dependence by Team
-![Over-Dependence by Team](assets/visual5_overdependence_team.png)
+<p align="center">
+  <img src="assets/visual5_overdependence_team.png" width="700">
+</p>
 
 ---
 
 ## 5.  SQL Analysis (Queries + Image Section)
 
-This section shows the SQL logic and screenshot proof of execution.  
-Place your images inside `assets/sql/` using the same names below.
-
 ### Query 1: Role-wise Productivity Ranking
 
-![Query 1 SQL](assets/query1_role_productivity_sql.png)
+<p align="center">
+  <img src="assets/query1_role_productivity_sql.png" width="750">
+</p>
 
 **Business Insight:** Shows which role gets the highest productivity benefit from AI.
 
 ### Query 2: Tool Cost Efficiency
- 
-![Query 2 SQL](assets/query2_tool_cost_efficiency_sql.png)
+
+<p align="center">
+  <img src="assets/query2_tool_cost_efficiency_sql.png" width="750">
+</p>
 
 **Business Insight:** Helps identify high-impact tools that are also cost-efficient.
 
 ### Query 3: Net Workload Impact
 
-![Query 3 SQL](assets/query3_workload_impact_sql.png)
+<p align="center">
+  <img src="assets/query3_workload_impact_sql.png" width="750">
+</p>
 
 **Business Insight:** Measures whether AI is reducing workload while improving output.
 
 ### Query 4: Usage Intensity vs Productivity
- 
-![Query 4 SQL](assets/query4_usage_vs_productivity_sql.png)
+
+<p align="center">
+  <img src="assets/query4_usage_vs_productivity_sql.png" width="750">
+</p>
 
 **Business Insight:** Shows that balanced AI usage often gives better productivity return than excessive usage.
-
-### SQL Screenshot Checklist
-- Add one image for each SQL query.
-- Add one image for each SQL output table.
-- Keep image names exactly as written for direct rendering in GitHub.
 
 ---
 
@@ -149,12 +162,7 @@ Built new metrics that are easier for business users:
   Productivity gained per AI usage hour.
 - `cost_per_productivity_point`  
   Cost paid for each point of productivity gain.
-- `ai_over_dependence`  
-  Flag for high AI usage with weak productivity gain.
-- `ai_usage_level`  
-  Grouped as low, medium, and high usage for strategic comparison.
-- `experience_level`  
-  Grouped as junior, mid, and senior for people-level insights.
+
 
 ### Step 4: Exploratory Data Analysis (EDA)
 Performed layered analysis to understand data behavior:
@@ -239,7 +247,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 - Corrected inconsistent text labels.
 - Trimmed and standardized category values.
 - Fixed numeric ranges for realistic business behavior.
-- Verified clean output dataset for analysis and dashboard use.
 
 ### 9.2 Missing Value Strategy
 - Used business-aware imputation (role-based median or logic).
@@ -248,13 +255,9 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 
 ### 9.3 Feature Engineering Strategy
 - Converted raw columns into decision-ready KPIs.
-- Added usage bands and experience bands for easier segmentation.
-- Added efficiency and risk fields so leadership can balance gain and control.
 
 ### 9.4 Why This Processing Matters
 - Better data quality means better business decisions.
-- Clear engineered metrics make stakeholder communication easy.
-- Clean structure supports SQL, visuals, and dashboard consistency.
 
 ---
 
@@ -270,13 +273,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 ### Prescriptive Analysis
 - Proposed what teams should continue, optimize, or restrict.
 - Suggested policy actions for spending, training, and risk control.
-
-### Segment-Level Analysis
-- Team-wise performance
-- Role-wise performance
-- Tool-wise cost effectiveness
-- Experience-wise impact
-- AI usage intensity comparison
 
 ---
 
@@ -297,19 +293,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 - **High AI usage** gave lower gain (**4.28%**), showing diminishing returns.
 - Conclusion: balanced usage works better than excessive usage.
 
-### 11.4 Team-Level Insight
-- **Sales** showed strong productivity return with controlled cost.
-- **Engineering** had the highest average cost but lower productivity return.
-- Teams with higher over-dependence need governance support and better usage control.
-
-### 11.5 Role-Level Insight
-- **Analysts** showed the highest productivity gain.
-- **Developers** showed the highest time saved.
-- Improvement is visible across roles, but not equally distributed.
-
-### 8.6 Risk Insight
-- Overall over-dependence rate is around **4%**.
-- Risk is not large at company level yet, but early policy intervention is recommended.
 
 ---
 
@@ -323,12 +306,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 ### 12.2 Cost and ROI Strategy
 - Monitor `cost_per_productivity_point` monthly.
 - Continue tools with strong gain and stable outcomes.
-- Re-evaluate expensive tools with weak return.
-
-### 12.3 People and Capability Strategy
-- Train teams with low return instead of simply increasing tool access.
-- Help employees convert saved time into high-value work.
-- Build manager-level review practices for AI output quality.
 
 ### 12.4 Risk and Governance Strategy
 - Track `ai_over_dependence` as an operational risk KPI.
@@ -336,7 +313,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 - Add clear guidelines on where AI support is useful and where human review is mandatory.
 
 ---
-
 
 ## 13. Report Section
 - Dashboard PDF: [View Dashboard PDF](AI_ADOPTION_DASHBOARD_PDF.pdf)
@@ -363,10 +339,6 @@ This dataset supports before-vs-after analysis at employee, team, role, and tool
 ## 14.  Conclusion
 This project confirms that AI can improve business efficiency, but only with disciplined usage and smart governance.  
 The company saw better output, better quality, and reduced workload overall. At the same time, the analysis clearly shows that **higher AI usage does not always mean higher business return**.  
-The strongest strategy is balanced adoption, regular ROI tracking, and focused training for teams with weak performance.
-
-In simple terms:  
-**AI works best when it is managed as a business investment, not just a technology trend.**
 
 ---
 
@@ -374,9 +346,6 @@ In simple terms:
 - Add time-series tracking for monthly or quarterly AI impact trends.
 - Add employee sentiment and engagement scores.
 - Build predictive models for future productivity gain, over-dependence risk, and cost optimization.
-- Add department-specific policy simulation (what-if analysis).
-- Automate dashboard refresh from SQL pipeline.
-- Add benchmark comparison between AI users and non-AI users over time.
 
 ---
 
@@ -425,27 +394,7 @@ pip install pandas numpy matplotlib seaborn jupyter
 
 ---
 
-## 18.   What This Project Demonstrates
-
-This project shows practical Data Analyst skills that recruiters usually look for:
-
-- Business problem framing
-- Data cleaning and transformation
-- Feature engineering for KPI creation
-- SQL analysis for decision-making
-- Visual storytelling with dashboards
-- Converting analysis into actionable business recommendations
-
----
-
-## 19.  Limitations
-- Dataset is a project dataset, not a live enterprise production feed.
-- Results depend on recorded variables; external factors are not included.
-- Some output placeholders in visuals/report links should be replaced with final files before portfolio submission.
-
----
-
-## 20.  Author
+## 18.  Author
 - **Name:** Jyoti Gola
 - **Role:** Data Analyst
 - **GitHub:** [https://github.com/Jyoti7890](https://github.com/Jyoti7890)
